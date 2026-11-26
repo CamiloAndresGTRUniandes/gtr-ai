@@ -1,0 +1,45 @@
+{
+  "substitution": "Exact repository absolute path replaced with <checkout>",
+  "files": {
+    "writer-red/run.json": {
+      "raw_sha256": "7e410dbceaeb337d858cdf953b026a6646b0b917dd08cc3e0554f587c8102fc4",
+      "substitutions": 1
+    },
+    "writer-red/run-start.json": {
+      "raw_sha256": "97c97d5a10feacc2b5cce1e65ec857aed4c8a7bebe0e607240953e0b8fea324c",
+      "substitutions": 1
+    },
+    "writer-green-initial/run.json": {
+      "raw_sha256": "b78b374a4288d089c31ad9658f6d12c0585cc38c6cb7f495cb5c47e0907702de",
+      "substitutions": 1
+    },
+    "writer-green-initial/run-start.json": {
+      "raw_sha256": "2b09c267bdbef9b0285ab92d7d6d28f48c4f8aeee52795fe777b144201773b86",
+      "substitutions": 1
+    },
+    "writer-failed-backup-cookie/run.json": {
+      "raw_sha256": "9a9c13c1e6fc5fe3ae42442aba7314afc4a4473e675ecd57bf73c3346119e146",
+      "substitutions": 1
+    },
+    "writer-failed-backup-cookie/run-start.json": {
+      "raw_sha256": "21f67724b0fbe030439217bc1d1e2315a9e2891e33377624af7afcc4a677edb2",
+      "substitutions": 1
+    },
+    "writer-green/run.json": {
+      "raw_sha256": "e41d5c3d3277d05b5504d283656574ec9b835027a8d67ef80d677e691e88a72a",
+      "substitutions": 1
+    },
+    "writer-green/run-start.json": {
+      "raw_sha256": "8443b8fabb49106ac70ee87d6893275372dae066957238a0416fee3a5f2b76a4",
+      "substitutions": 1
+    },
+    "revision-green/run.json": {
+      "raw_sha256": "8ffe087884d296413236b35b9204cffc1716820773f9115f0043c76b32202c12",
+      "substitutions": 1
+    },
+    "revision-green/run-start.json": {
+      "raw_sha256": "a81894b8eb816ec74b4fed96676212b1a4b298d2a55c9038d7309232fc55ea8c",
+      "substitutions": 1
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "backend": "node:sqlite",
+  "paths": {
+    "source": "/tmp/gtr-crv-wp03-storage.pRLbUhdl/disk-1Bbakw/source.db",
+    "backup": "/tmp/gtr-crv-wp03-storage.pRLbUhdl/disk-1Bbakw/backup.db",
+    "restore": "/tmp/gtr-crv-wp03-storage.pRLbUhdl/disk-1Bbakw/restore.db"
+  },
+  "command": [
+    "/usr/bin/node",
+    "--disable-warning=ExperimentalWarning",
+    "/tmp/gtr-crv-wp03-storage.pRLbUhdl/source/probe.mjs",
+    "node:sqlite"
+  ],
+  "started": "2026-11-26T17:53:30.523Z",
+  "ended": "2026-11-26T17:53:30.557Z",
+  "durationMs": 34.240046,
+  "resources": {
+    "userCPUTime": 15038,
+    "systemCPUTime": 20051,
+    "maxRSS": 55100,
+    "sharedMemorySize": 0,
+    "unsharedDataSize": 0,
+    "unsharedStackSize": 0,
+    "minorPageFault": 3882,
+    "majorPageFault": 0,
+    "swappedOut": 0,
+    "fsRead": 0,
+    "fsWrite": 824,
+    "ipcSent": 0,
+    "ipcReceived": 0,
+    "signalsCount": 0,
+    "voluntaryContextSwitches": 91,
+    "involuntaryContextSwitches": 0
+  },
+  "cleanup": "All connections closed; database evidence retained"
+}

@@ -1,0 +1,21 @@
+{
+  "mode": "write",
+  "command": [
+    "/usr/bin/node",
+    "/tmp/gtr-crv-wp03-saver.Fph1O2WS/source/child.mjs",
+    "write"
+  ],
+  "pid": 29729,
+  "parentPid": 29722,
+  "started": "2026-11-26T17:54:47.369Z",
+  "ended": "2026-11-26T17:54:47.626Z",
+  "durationMs": 255.85472199999998,
+  "exit": 0,
+  "signal": null,
+  "timeout": false,
+  "error": null,
+  "stdout": "{\"mode\":\"write\",\"pid\":29729,\"parentPid\":29722,\"identity\":{\"rootVersion\":\"12.11.1\",\"saverVersion\":\"1.1.1\",\"rootResolved\":\"/tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3/lib/index.js\",\"transitiveResolved\":\"/tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3/lib/index.js\",\"constructorIdentical\":true,\"saverUsesRootConstructor\":true,\"bindingPath\":\"/tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3/build/Release/better_sqlite3.node\",\"bindingSha256\":\"2e5e2fc17e752c952da4c5f89b990e30909e31144e7fa22923cac756f4ffdc34\",\"saverEntry\":\"file:///tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/@langchain/langgraph-checkpoint-sqlite/dist/index.js\",\"saverSourceSha256\":\"a2ac19ed2f40b00785f1bb232d19c53116bd0947ccde6c0c8b1087b29ae7b145\"},\"capabilities\":{\"get\":\"function\",\"getTuple\":\"function\",\"close\":\"undefined\",\"dbClose\":\"function\"},\"filesDistinct\":true,\"connectionsDistinct\":true,\"marker\":{\"value\":\"independent-application-marker\"},\"applicationHasCheckpointTables\":false,\"checkpoint\":{\"v\":4,\"id\":\"00000000-0000-6000-8000-000000000013\",\"ts\":\"2026-01-01T00:00:00.000Z\",\"channel_values\":{\"state\":{\"task\":\"synthetic-T13\",\"status\":\"persisted\",\"count\":13}},\"channel_versions\":{\"state\":1},\"versions_seen\":{}},\"tuple\":{\"checkpoint\":{\"v\":4,\"id\":\"00000000-0000-6000-8000-000000000013\",\"ts\":\"2026-01-01T00:00:00.000Z\",\"channel_values\":{\"state\":{\"task\":\"synthetic-T13\",\"status\":\"persisted\",\"count\":13}},\"channel_versions\":{\"state\":1},\"versions_seen\":{}},\"config\":{\"configurable\":{\"thread_id\":\"thread-T13\",\"checkpoint_ns\":\"\",\"checkpoint_id\":\"00000000-0000-6000-8000-000000000013\"}},\"metadata\":{\"source\":\"input\",\"step\":0,\"parents\":{}},\"pendingWrites\":[[\"task-T13\",\"state\",{\"status\":\"pending\"}]]},\"config\":{\"configurable\":{\"thread_id\":\"thread-T13\",\"checkpoint_ns\":\"\",\"checkpoint_id\":\"00000000-0000-6000-8000-000000000013\"}},\"metadata\":{\"source\":\"input\",\"step\":0,\"parents\":{}},\"pendingWrites\":[[\"task-T13\",\"state\",{\"status\":\"pending\"}]],\"closed\":{\"checkpoint\":true,\"application\":true},\"activeResources\":[]}\n",
+  "stderr": "",
+  "limits": "Limit                     Soft Limit           Hard Limit           Units     \nMax cpu time              unlimited            unlimited            seconds   \nMax file size             unlimited            unlimited            bytes     \nMax data size             unlimited            unlimited            bytes     \nMax stack size            8388608              unlimited            bytes     \nMax core file size        0                    unlimited            bytes     \nMax resident set          unlimited            unlimited            bytes     \nMax processes             104153               104153               processes \nMax open files            1048576              1048576              files     \nMax locked memory         67108864             67108864             bytes     \nMax address space         unlimited            unlimited            bytes     \nMax file locks            unlimited            unlimited            locks     \nMax pending signals       104153               104153               signals   \nMax msgqueue size         819200               819200               bytes     \nMax nice priority         0                    0                    \nMax realtime priority     0                    0                    \nMax realtime timeout      unlimited            unlimited            us        \n",
+  "cleanup": "natural exit; explicit connection close asserted in stdout"
+}

@@ -1,0 +1,29 @@
+{
+  "substitution": "Exact repository absolute path replaced with <checkout>",
+  "files": {
+    "writer-red/run.json": {
+      "raw_sha256": "5093a106208da91a4af50f3e69d3c899852ca5fcd564e68f9103b8175f1533de",
+      "substitutions": 1
+    },
+    "writer-red/resources.txt": {
+      "raw_sha256": "cb6a2497b32d9612983e7eacef9a4189781b032bedb9c64599f85c8ced15c76e",
+      "substitutions": 1
+    },
+    "writer-green/run.json": {
+      "raw_sha256": "8b15906365d2dc67390ea8b01fe26c7d2ad3266705c5712840ac08d043846d4b",
+      "substitutions": 1
+    },
+    "writer-green/resources.txt": {
+      "raw_sha256": "c0e589e6ec2afc961ffca2cd63de17c91a80b5fff34dbbb8580b43335803848c",
+      "substitutions": 1
+    },
+    "revision-green/run.json": {
+      "raw_sha256": "29617c3b53ff7edb6d8db3a7c44dd8198292a2e3da827e36bc8701f601807b1f",
+      "substitutions": 1
+    },
+    "revision-green/resources.txt": {
+      "raw_sha256": "4dbe72431ce5a5492540503eff06864e437ee085c44104bd99b48551696fc87b",
+      "substitutions": 1
+    }
+  }
+}

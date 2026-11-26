@@ -28,11 +28,14 @@ Local WSL2 Apply on `spike/core-runtime-validation` from `2c7f74c1453474fde27658
 - [x] T4 (S5, S7) — Human approved checkpoint `9d73af9d` with limitations; authorization in L4.
 - [ ] T11 (S3, S4, S8, S13) — WP-02 initial direct ext4 diagnostics source `d06e9fab` (slice `bcac3689..d06e9fab`, 481 authored lines). Parent exact-revision lifecycle and 3/3 public checks passed; evidence is under `evidence/unblock/wsl2/20261126T175135Z-wp02-diagnostics-d06e9fab/`. Separate check was static only; high-risk RDD review due but exact-scope inspection blocked. Not complete.
 - [x] T12 (S3, S4, S10, S13) — WP-03 initial FTS5 and sqlite-vec reproduction using both pinned bindings; exact-revision public contracts 3/3 at `d8248978` (source slice `eb40dd6e..d8248978`); see `evidence/unblock/wsl2/20261126T174920Z-wp03-vector-d8248978/`. RDD assessed the source slice, review not due.
-- [ ] T5 (S3, S4, S8, S9, S13) — WP-02 lifecycle transport/task/tool/cancellation/resume coverage and feasible timeout comparison after T11; commit pending.
-- [ ] T13 (S3, S4, S10, S13) — WP-03 exact maintained SQLite saver compatibility and checkpoint survival across independent processes after T12; bounded writer; commit pending.
-- [ ] T14 (S3, S4, S10, S13) — WP-03 disk schema, failed migration rollback, integrity and tested backup/restore after T12; bounded writer; commit pending.
-- [ ] T8 (S3, S4, S10, S13) — Remaining WP-03 cross-process WAL/contention, crash, project-scoped retrieval and comparative benchmarks; commit pending.
-- [ ] T9 (S11, S13) — WP-04 after maintained SQLite saver prerequisite T13; protected workflow, recovery, and separate operation reconciliation; commit pending.
+- [ ] T15 (S3, S4, S8, S9, S13) — WP-02 actual deterministic model transport, structured task/result, streaming, cancellation and persisted resume; scoped writer; commit pending.
+- [ ] T5 (S3, S4, S8, S9, S13) — Complete WP-02 effective allow/deny tool policy, filesystem boundary, error/cleanup observation and feasible historical comparison after direct lifecycle; commit pending.
+- [x] T13 (S3, S4, S10, S13) — WP-03 exact maintained SQLite saver compatibility; source `9412b084` (slice `d0ed7004..9412b084`); public check 1/1. Exact local executable gate passed. Native RDD START remains unavailable; see `evidence/unblock/wsl2/20261126T175447Z-wp03-saver-9412b084/`.
+- [x] T14 (S3, S4, S10, S13) — WP-03 disk schema, failed migration rollback, integrity and tested backup/restore 2/2 at `d0ed7004` (slice `50aeaf80..d0ed7004`). RDD not due. See `evidence/unblock/wsl2/20261126T175416Z-wp03-storage-d0ed7004/`.
+- [ ] T16 (S3, S4, S10, S13) — WP-03 cross-process WAL, contention/busy timeout, pre/post-commit crash recovery; scoped writer; commit pending.
+- [ ] T8 (S3, S4, S10, S13) — Remaining WP-03 authorized-project retrieval with negative isolation and comparative benchmarks; commit pending.
+- [ ] T17 (S11, S13) — WP-04 local protected graph and real maintained saver: independent-process approve/reject, revision and artifact checks; scoped writer; commit pending.
+- [ ] T9 (S11, S13) — Remaining WP-04 workflow replay, races, cancellation/rework and independent failure-domain reconciliation; commit pending.
 - [ ] T6 (S12, S13) — WP-06 minimal integrated runtime, only when prerequisite evidence is sufficient; otherwise record blocker; commit pending.
 - [ ] T10 (S7, S13, S14) — Consolidate Apply deliverables and stop before Verify; commit pending.
 
@@ -724,3 +727,7 @@ At `d8248978`, the retained exact-revision run passed 3/3 public contracts. `bca
 ### L7 — Initial WP-02 result and proof gaps
 
 The real SDK created/disposed an isolated session and exited normally on direct ext4, with 17 ordered markers. The separate public self-test passed 3/3, including expected synthetic partial-output/timeout and exit-7 cases. Original timeout unreproduced in this run, no filesystem attribution. Independent Apply execution was unavailable (370 MiB external fixture, 256 MiB verifier limit, incompatible environment rules); static readback only. Exact-source RDD assessment is high (guard/config risk), review due. Inspect rejected abbreviated base and then intended-untracked combinations for the full exact base; no valid START, consent, or receipt. Keep this slice open; no disabling or substituting an accumulated review target.
+
+### L8 — WP-03 maintained saver and disk contract evidence
+
+T13 confirmed the same SQLite constructor and exact checkpoint round trip across three independent processes, including unchanged data on a wrong-thread query. T14 passed on both bindings: WAL, rollback, recovered migration, backup including committed WAL, integrity, and isolated restore. The maintained saver now meets the executable local prerequisite for WP-04; RDD review of the exact T13 slice is due but START is unavailable (`intendedUntracked` rejected; fresh ordinary run rejects empty `lineageId`). This is not a receipt. No progression into delivery or Verify is authorized.

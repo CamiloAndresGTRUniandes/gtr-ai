@@ -1,0 +1,36 @@
+{
+  "backend": "better-sqlite3",
+  "paths": {
+    "source": "/tmp/gtr-crv-wp03-storage.XAHiCq6D/disk-MbTXuY/source.db",
+    "backup": "/tmp/gtr-crv-wp03-storage.XAHiCq6D/disk-MbTXuY/backup.db",
+    "restore": "/tmp/gtr-crv-wp03-storage.XAHiCq6D/disk-MbTXuY/restore.db"
+  },
+  "command": [
+    "/usr/bin/node",
+    "--disable-warning=ExperimentalWarning",
+    "/tmp/gtr-crv-wp03-storage.XAHiCq6D/source/probe.mjs",
+    "better-sqlite3"
+  ],
+  "started": "2026-11-26T17:52:55.476Z",
+  "ended": "2026-11-26T17:52:55.513Z",
+  "durationMs": 36.502887,
+  "resources": {
+    "userCPUTime": 32705,
+    "systemCPUTime": 3633,
+    "maxRSS": 55488,
+    "sharedMemorySize": 0,
+    "unsharedDataSize": 0,
+    "unsharedStackSize": 0,
+    "minorPageFault": 3875,
+    "majorPageFault": 0,
+    "swappedOut": 0,
+    "fsRead": 0,
+    "fsWrite": 824,
+    "ipcSent": 0,
+    "ipcReceived": 0,
+    "signalsCount": 0,
+    "voluntaryContextSwitches": 96,
+    "involuntaryContextSwitches": 1
+  },
+  "cleanup": "All connections closed; database evidence retained"
+}

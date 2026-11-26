@@ -1,0 +1,9 @@
+✔ maintained saver persists exact checkpoint and pending writes across independent processes; wrong thread is unchanged no-result; application data stays separate (910.681729ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 958.697935

@@ -1,0 +1,1 @@
+timeout --signal=TERM --kill-after=5s 60s /bin/bash -c umask\ 077\;\ root=\$\(mktemp\ -d\ /tmp/gtr-crv-wp03-storage.XXXXXXXX\)\;\ exec\ env\ -i\ PATH=/usr/bin:/bin\ HOME=\"\$root/home\"\ XDG_CONFIG_HOME=\"\$root/config\"\ XDG_CACHE_HOME=\"\$root/cache\"\ TMPDIR=\"\$root\"\ unshare\ -Urn\ /usr/bin/node\ spikes/core-runtime-validation/platform/experiments/wp03-storage/run.mjs 
