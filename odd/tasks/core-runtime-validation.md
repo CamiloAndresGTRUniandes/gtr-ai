@@ -1,5 +1,5 @@
 # Core Runtime Validation
-Local WSL2 Apply on `spike/core-runtime-validation` from `2c7f74c1453474fde276581c656c17f5d8aa8197`. Current boundary: WP-01 only, then mandatory human review.
+Local WSL2 Apply on `spike/core-runtime-validation` from `2c7f74c1453474fde276581c656c17f5d8aa8197`. Current boundary: approved local Apply through WP-02/03 and gated WP-04/06; stop before Verify. Approved requirements and architecture: `docs/changes/core-runtime-validation/{SPEC,DESIGN,TASKS,ACCEPTANCE_MATRIX}.md`.
 
 ## Specs
 
@@ -11,15 +11,26 @@ Local WSL2 Apply on `spike/core-runtime-validation` from `2c7f74c1453474fde27658
 - S6: “Record actual execution evidence with source commit, exact versions, commands, timestamps, exit codes, raw logs, and limitations.” “Use canonical evidence directories and scoped SHA-256 manifests.” “Preserve failed experiments and blocked outcomes.” “Do not commit generated databases, node_modules, credentials, or experimental workspaces.”
 - S7: “After the intermediate checkpoint is approved, continue only with the remaining authorized local work packages.” WP-02 real Pi and simulated responses only, WP-03 binding alternatives with ADR-01 candidate, WP-04 durable approvals/reconciliation; “WP-06 may proceed only when its required Pi, SQLite, and LangGraph prerequisites have sufficient executable evidence.” “STOP and request explicit approval before entering Verify.”
 
+- S8 (WP-02): “Continue the staged diagnostics:” — “Direct Node.js startup”, “Package resolution”, “SDK import”, “SessionManager construction”, “Agent session configuration”, “Agent session creation”, “Deterministic simulated model transport”, “Actual runtime task execution”, “Tool execution”, “Session disposal”, “Normal process termination”. “Record independently observable timestamps, partial output, exit status, signals, and timeouts.” “If the original timeout cannot be reproduced, document that outcome explicitly. Do not present an unconfirmed filesystem hypothesis as an established root cause.”
+- S9 (WP-02): “Validate the real Pi SDK lifecycle using deterministic simulated model responses. The actual runtime, session lifecycle, event handling, and tools must not be mocked.” Include “Structured task submission”, “Structured agent results”, “Streaming events”, “Cancellation”, “Session persistence and resume”, “Allowed tool execution”, “Denied tool execution”, “Controlled filesystem boundary tests”, “Error propagation”, “Bounded execution”, and “Resource cleanup”. “Use isolated configuration directories and synthetic repositories.” “No real inference or provider authentication is authorized.” “Do not claim effective sandboxing unless the tested security boundary genuinely enforces it.” “Keep unsupported capabilities explicitly open.”
+- S10 (WP-03): “Use `better-sqlite3@12.11.1` as the first common-binding candidate.” Validate “FTS5 with better-sqlite3”, “sqlite-vec loading with better-sqlite3”, “Integer-compatible vector insertion”, “Nearest-neighbor retrieval”, “File-backed database behavior”, “Schema migrations”, “Failed migration recovery”, “WAL”, “Cross-process concurrency”, “Busy-timeout and contention handling”, “Crash recovery”, “Integrity checks”, “Backup and restore”, “Project-scoped retrieval and negative isolation tests”, and “Compatibility with the actual LangGraph checkpoint saver”. “Compare native node:sqlite where useful against equivalent workloads.” “Keep runtime data and workflow checkpoint responsibilities logically separated.” “Use reproducible benchmarks with raw observations and explicit workload definitions.” “The previously reported SQLite-vector successes must be reproduced with committed raw evidence.” “Preserve SPIKE-ADR-01 as Candidate.” “Do not introduce a custom checkpoint saver without separate authorization.”
+- S11 (WP-04): “Proceed after the required SQLite checkpoint prerequisites have sufficient evidence.” “Validate the actual LangGraph runtime using the maintained SQLite checkpoint saver and the approved experimental dependency baseline.” “Reproduce the corrected approve and reject cases from independent processes.” Cover “Persistent checkpoints”, “Protected phase transitions”, “Process termination and resume”, “Unexpected crashes”, “Replay behavior”, “Duplicate requests”, “Concurrent approvals”, “Revision-bound approval”, “Artifact digest validation”, “Incorrect workflow and phase rejection”, “Stale approval rejection”, “Cancellation”, “Bounded rework”, and “Durable final completion”. “Approval enforcement must be demonstrated through executable negative tests.” “Preserve the SPIKE-ADR-06 and SPIKE-ADR-07 principles.” “Use an independent local mock service or failure domain when evaluating external operation reconciliation.” “Test known success, known failure, and unknown outcomes.” “Reconcile uncertain outcomes before retry.” “Fail closed where reconciliation is inconclusive.” “Do not claim exactly-once behavior without a supporting external contract and executable evidence.”
+- S12 (WP-06): “Execute WP-06 only if the relevant Pi, SQLite, and LangGraph prerequisites have sufficient executable evidence.” Include “A synthetic task”, “Real Pi agent runtime execution”, “Deterministic simulated model responses”, “Structured agent results”, “Persistent workflow checkpoints”, “Explicit approval gates”, “Process termination and recovery”, “Rejected approval behavior”, “Durable final state”, and “Retrieval of the persisted result”. “If any mandatory prerequisite is missing, classify WP-06 as BLOCKED and explain why.” “Do not close SPK-020 based on this limited integration experiment.”
+- S13 (Evidence and governance): “Preserve the existing exact dependency pins and frozen lockfile.” “Reuse the approved offline native compilation procedure when required.” “Do not enable the default external binary download path.” “Do not modify historical evidence or archive manifests.” “For every experiment, record:” “Exact source revision”, “Environment metadata”, “Dependency and lockfile identity”, “Commands”, “Start and end timestamps”, “Duration”, “Standard output and standard error”, “Exit status”, “Termination signal”, “Timeout status”, “Assertion results”, “Raw measurements”, and “Limitations”. “Use canonical evidence directories and independent SHA-256 manifests.” “Review evidence for credentials and sensitive information before committing.”
+- S14 (RDD and stop): “Organize subsequent experimental work into independently attributable work units with clear commit boundaries.” “Confirm the review target identity.” “Confirm the relevant revision or digest.” “Ensure the review scope matches the intended change.” “Do not fabricate review receipts or consent.” “If RDD prevents progression, report the exact blocker and request a human decision.” “Do not silently disable the review mechanism.” “After executing the remaining authorized local work packages, prepare the consolidated English-language Apply deliverables.” “Present the consolidated findings in Spanish.” “Do not perform independent Verify automatically.” “Do not enter Archive.” “Do not modify accepted ADR statuses.” “STOP and request explicit human approval before entering Verify.”
+
 ## Tasks
 
 - [x] T1 (S1, S3) — Persist and structurally check the approved Research dossier; delegated documentation worker; six section bodies verified against the frozen Research packet; `b7a14591` (Research slice boundary, 404 authored lines).
 - [x] T2 (S2–S5) — Exact-pin platform and public contract tests; worker RED 0/4 and GREEN 4/4; parent and independent Apply checker confirmed GREEN 4/4. Source and reviewed lock: `e85b32ac` (platform slice).
 - [x] T3 (S2–S6) — Local WSL2 checks and evidence complete at the mandatory stop: initial checkpoint `146acb8a`, followed by the native result in this work unit. See `docs/changes/core-runtime-validation/WP-01_PLATFORM_REPORT.md`. Native OS matrix, pnpm CLI bootstrap, and independent Verify remain unverified.
 - [x] T7 (S4–S6) — GNU Make `4.3-4.1build2` confirmed after human installation. The single bounded offline build and native load passed; evidence `evidence/unblock/wsl2/20261126T173028Z-wp01-native-offline/`. No prebuild download or retry.
-- [ ] T4 (S5, S7) — Blocked pending explicit human approval of the refreshed WP-01 checkpoint. No continuation to other packages without approval.
-- [ ] T5 (S7) — Implement WP-02, WP-03, and WP-04 only after the checkpoint; bounded Apply delegation; commit pending.
-- [ ] T6 (S7) — Run or mark WP-06 blocked and present Apply report before Verify; bounded Apply delegation; commit pending.
+- [x] T4 (S5, S7) — Human approved checkpoint `9d73af9d` with limitations; authorization in L4.
+- [ ] T5 (S3, S4, S8, S9, S13) — WP-02 staged timeout diagnostics and real Pi lifecycle; bounded writer(s); commit pending.
+- [ ] T8 (S3, S4, S10, S13) — WP-03 FTS5/vector reproduction, persistence, isolation and maintained saver compatibility; bounded writer(s); commit pending.
+- [ ] T9 (S11, S13) — WP-04 after the maintained SQLite saver prerequisite; protected workflow, recovery, and separate operation reconciliation; commit pending.
+- [ ] T6 (S12, S13) — WP-06 minimal integrated runtime, only when prerequisite evidence is sufficient; otherwise record blocker; commit pending.
+- [ ] T10 (S7, S13, S14) — Consolidate Apply deliverables and stop before Verify; commit pending.
 
 ## Log
 
@@ -296,4 +307,404 @@ Research was preserved in `b7a14591`; the installed fixture used `e85b32ac` and 
 
 Human confirmation (verbatim): `this is tue output make    4.3-4.1build2`
 
-The exact Make package was verified. One offline Node-gyp build exited 0 in 47.57 s; the native smoke exited 0 with exact `{"sqlite":"3.53.2"}` stdout and empty stderr. The original failed probe and non-interactive `sudo` failure remain in evidence. Native RDD had also returned `identity-mismatch`; it produced no review result. No later package was started. The refreshed local checkpoint awaits explicit human approval.
+The exact Make package was verified. One offline Node-gyp build exited 0 in 47.57 s; the native smoke exited 0 with exact `{"sqlite":"3.53.2"}` stdout and empty stderr. The original failed probe and non-interactive `sudo` failure remain in evidence. Native RDD had also returned `identity-mismatch`; it produced no review result. No later package was started. The refreshed local checkpoint awaited explicit human approval.
+
+### L4 — WP-01 checkpoint approval and continuation (human, verbatim)
+
+# GTR-AI — WP-01 Checkpoint Approval and Core Runtime Continuation
+
+## 1. Human decision
+
+The refreshed WP-01 local platform checkpoint is APPROVED within its documented limitations.
+
+The evidence reported in commit `9d73af9d` is accepted as sufficient to proceed with the remaining authorized local WSL2 experiments.
+
+This approval does not constitute:
+
+- Full validation of SPK-001.
+- Independent Verify approval.
+- RDD review approval.
+- Production dependency approval.
+- Cross-platform compatibility approval.
+- Acceptance of SPIKE-ADR-01.
+- Authorization for production implementation.
+
+## 2. Authorized work packages
+
+Proceed with:
+
+- WP-02 — Pi Runtime Recovery.
+- WP-03 — SQLite Persistence.
+- WP-04 — LangGraph Workflow Runtime.
+
+WP-06 — Minimal Integrated Runtime Experiment is authorized only if the required prerequisites have sufficient executable evidence.
+
+WP-05 remote CI execution remains unauthorized.
+
+Preserve all original specifications, acceptance criteria, security boundaries, and evidence requirements from the Core Runtime Validation Master Prompt and the previous Apply Authorization.
+
+## 3. Accepted experimental platform baseline
+
+Continue using the experimentally resolved baseline:
+
+- Node.js 24.22.3.
+- npm 11.19.1.
+- TypeScript 7.0.2.
+- @types/node 24.19.4.
+- pnpm 12.23.0.
+- @earendil-works/pi-coding-agent 1.6.1.
+- @langchain/core 1.5.1.
+- @langchain/langgraph 1.7.5.
+- @langchain/langgraph-checkpoint-sqlite 1.1.1.
+- better-sqlite3 12.11.1.
+- sqlite-vec 0.1.9.
+- Zod 4.6.7.
+
+These versions remain experimental.
+
+Preserve the existing exact dependency pins and frozen lockfile.
+
+Do not upgrade, substitute, or override dependencies without a documented technical reason and the required authorization.
+
+## 4. WP-01 residual requirements
+
+Retain the following as open follow-up items:
+
+- Native Windows x64 validation.
+- Native Linux validation outside WSL2.
+- Native macOS ARM64 validation.
+- Automatic offline pnpm bootstrap.
+- Reproducible native addon build automation.
+- Independent verification.
+- Evaluation of deprecated or unmaintained transitive dependencies.
+
+Preserve the original failed installation and native loading evidence.
+
+Do not replace historical failures with the successful follow-up results.
+
+Reuse the approved offline native compilation procedure when required.
+
+Do not enable the default external binary download path.
+
+Any repeated native build must be attributable to a specific experimental need and remain within the previously authorized local compilation and resource boundaries.
+
+## 5. WP-02 — Pi Runtime Recovery
+
+Prioritize WP-02.
+
+The successful isolated SDK import narrows the investigation but does not establish the root cause of the original timeout.
+
+Continue the staged diagnostics:
+
+1. Direct Node.js startup.
+2. Package resolution.
+3. SDK import.
+4. SessionManager construction.
+5. Agent session configuration.
+6. Agent session creation.
+7. Deterministic simulated model transport.
+8. Actual runtime task execution.
+9. Tool execution.
+10. Session disposal.
+11. Normal process termination.
+
+Record independently observable timestamps, partial output, exit status, signals, and timeouts.
+
+Compare native WSL2 filesystem behavior against the original mounted-filesystem execution only where required and feasible.
+
+If the original timeout cannot be reproduced, document that outcome explicitly. Do not present an unconfirmed filesystem hypothesis as an established root cause.
+
+Validate the real Pi SDK lifecycle using deterministic simulated model responses.
+
+The actual runtime, session lifecycle, event handling, and tools must not be mocked.
+
+Include:
+
+- Structured task submission.
+- Structured agent results.
+- Streaming events.
+- Cancellation.
+- Session persistence and resume.
+- Allowed tool execution.
+- Denied tool execution.
+- Controlled filesystem boundary tests.
+- Error propagation.
+- Bounded execution.
+- Resource cleanup.
+
+Use isolated configuration directories and synthetic repositories.
+
+No real inference or provider authentication is authorized.
+
+Do not claim effective sandboxing unless the tested security boundary genuinely enforces it.
+
+Keep unsupported capabilities explicitly open.
+
+## 6. WP-03 — SQLite Persistence
+
+Use `better-sqlite3@12.11.1` as the first common-binding candidate.
+
+The successful native build and single resolved dependency are favorable evidence, but they do not establish full persistence compatibility.
+
+Validate:
+
+- FTS5 with better-sqlite3.
+- sqlite-vec loading with better-sqlite3.
+- Integer-compatible vector insertion.
+- Nearest-neighbor retrieval.
+- File-backed database behavior.
+- Schema migrations.
+- Failed migration recovery.
+- WAL.
+- Cross-process concurrency.
+- Busy-timeout and contention handling.
+- Crash recovery.
+- Integrity checks.
+- Backup and restore.
+- Project-scoped retrieval and negative isolation tests.
+- Compatibility with the actual LangGraph checkpoint saver.
+
+Compare native node:sqlite where useful against equivalent workloads.
+
+Do not assume that one dependency version requires sharing a database file or connection.
+
+Keep runtime data and workflow checkpoint responsibilities logically separated.
+
+Use reproducible benchmarks with raw observations and explicit workload definitions.
+
+The previously reported SQLite-vector successes must be reproduced with committed raw evidence.
+
+Preserve SPIKE-ADR-01 as Candidate.
+
+Do not introduce a custom checkpoint saver without separate authorization.
+
+## 7. WP-04 — LangGraph Workflow Runtime
+
+Proceed after the required SQLite checkpoint prerequisites have sufficient evidence.
+
+Validate the actual LangGraph runtime using the maintained SQLite checkpoint saver and the approved experimental dependency baseline.
+
+Reproduce the corrected approve and reject cases from independent processes.
+
+Extend the experiments to cover:
+
+- Persistent checkpoints.
+- Protected phase transitions.
+- Process termination and resume.
+- Unexpected crashes.
+- Replay behavior.
+- Duplicate requests.
+- Concurrent approvals.
+- Revision-bound approval.
+- Artifact digest validation.
+- Incorrect workflow and phase rejection.
+- Stale approval rejection.
+- Cancellation.
+- Bounded rework.
+- Durable final completion.
+
+Approval enforcement must be demonstrated through executable negative tests.
+
+Preserve the SPIKE-ADR-06 and SPIKE-ADR-07 principles.
+
+Use an independent local mock service or failure domain when evaluating external operation reconciliation.
+
+Test known success, known failure, and unknown outcomes.
+
+Reconcile uncertain outcomes before retry.
+
+Fail closed where reconciliation is inconclusive.
+
+Do not claim exactly-once behavior without a supporting external contract and executable evidence.
+
+## 8. WP-06 — Conditional integration experiment
+
+Execute WP-06 only if the relevant Pi, SQLite, and LangGraph prerequisites have sufficient executable evidence.
+
+Use the actual foundational libraries to demonstrate the smallest integrated runtime flow.
+
+Include:
+
+- A synthetic task.
+- Real Pi agent runtime execution.
+- Deterministic simulated model responses.
+- Structured agent results.
+- Persistent workflow checkpoints.
+- Explicit approval gates.
+- Process termination and recovery.
+- Rejected approval behavior.
+- Durable final state.
+- Retrieval of the persisted result.
+
+If any mandatory prerequisite is missing, classify WP-06 as BLOCKED and explain why.
+
+Do not close SPK-020 based on this limited integration experiment.
+
+## 9. Receipt-Driven Development and Gentle AI
+
+Preserve the existing RDD governance mechanism.
+
+The previous `identity-mismatch` and the accumulated-branch review target remain unresolved review limitations.
+
+This checkpoint approval is not an RDD review receipt and does not authorize bypassing review enforcement.
+
+Organize subsequent experimental work into independently attributable work units with clear commit boundaries.
+
+Before requesting a review:
+
+- Identify the exact work unit.
+- Confirm the review target identity.
+- Confirm the relevant revision or digest.
+- Ensure the review scope matches the intended change.
+- Preserve the associated evidence and lineage.
+
+Do not claim that a review was executed, accepted, or completed unless the actual review mechanism reports that outcome.
+
+Do not fabricate review receipts or consent.
+
+If RDD prevents progression, report the exact blocker and request a human decision.
+
+Do not silently disable the review mechanism.
+
+## 10. Repository and execution governance
+
+Continue on the existing local branch:
+
+`spike/core-runtime-validation`
+
+Preserve the approved baseline and completed WP-01 commits.
+
+Use isolated worktrees or disposable experimental copies where appropriate.
+
+WP-02 and WP-03 may execute in parallel if their file ownership and runtime state are independent.
+
+WP-04 must respect the persistence prerequisites.
+
+WP-06 remains conditional.
+
+Do not allow parallel agents to modify the shared dependency manifest or lockfile concurrently.
+
+Do not modify historical evidence or archive manifests.
+
+Retain failed experiments, compiler warnings, blocked outcomes, and raw execution logs.
+
+Create local work-unit commits with attributable evidence.
+
+## 11. Evidence and resource requirements
+
+Maintain the previously approved evidence contract.
+
+For every experiment, record:
+
+- Exact source revision.
+- Environment metadata.
+- Dependency and lockfile identity.
+- Commands.
+- Start and end timestamps.
+- Duration.
+- Standard output and standard error.
+- Exit status.
+- Termination signal.
+- Timeout status.
+- Assertion results.
+- Raw measurements.
+- Limitations.
+
+Use canonical evidence directories and independent SHA-256 manifests.
+
+Review evidence for credentials and sensitive information before committing.
+
+Preserve the distinction between:
+
+- Actual runtime behavior.
+- Simulated model transport.
+- Reported results.
+- Reproduced results.
+- Independently verified results.
+
+Use bounded experiments.
+
+Avoid unnecessary dependency reinstallations and native rebuilds.
+
+Reuse existing validated artifacts where appropriate, without weakening reproducibility.
+
+## 12. Authorization boundaries
+
+The following operations remain unauthorized:
+
+- Additional system package installation.
+- Global package installation.
+- Unapproved external binary downloads.
+- Real provider inference.
+- Provider credential access.
+- Native Windows or macOS execution.
+- GitHub Actions workflow changes.
+- Hosted CI execution.
+- Remote Git pushes.
+- Pull Request creation.
+- Artifact publication.
+- Production implementation.
+- Production dependency selection.
+- Changes to accepted ADR statuses.
+- Destructive cleanup.
+- Git history rewriting.
+- Pull Request merging.
+
+The previously approved Make installation does not grant authorization for additional system packages.
+
+Request separate approval for operations outside the existing authorization scope.
+
+## 13. Apply completion and mandatory stop
+
+After executing the remaining authorized local work packages, prepare the consolidated English-language Apply deliverables.
+
+Include:
+
+- WP-02 Pi diagnostic report.
+- WP-03 SQLite persistence report.
+- WP-04 LangGraph workflow report.
+- WP-06 integration report or explicit blocker.
+- Updated acceptance matrix.
+- Benchmark report.
+- Security observations.
+- Evidence manifests.
+- Exact experimental commits.
+- RDD review disposition.
+- Unresolved architecture risks.
+- Recommended next actions.
+
+Present the consolidated findings in Spanish.
+
+Do not perform independent Verify automatically.
+
+Do not enter Archive.
+
+Do not modify accepted ADR statuses.
+
+STOP and request explicit human approval before entering Verify.
+
+## 14. Current phase control
+
+Research: APPROVED.
+
+WP-01 local checkpoint: APPROVED WITH DOCUMENTED LIMITATIONS.
+
+WP-02: AUTHORIZED.
+
+WP-03: AUTHORIZED.
+
+WP-04: AUTHORIZED SUBJECT TO PREREQUISITES.
+
+WP-06: CONDITIONALLY AUTHORIZED.
+
+WP-05 remote CI: NOT AUTHORIZED.
+
+Independent Verify: NOT AUTHORIZED.
+
+Archive: NOT AUTHORIZED.
+
+Remote publication: NOT AUTHORIZED.
+
+Production implementation: NOT AUTHORIZED.
+
+Proceed with the remaining authorized local Apply work packages.
