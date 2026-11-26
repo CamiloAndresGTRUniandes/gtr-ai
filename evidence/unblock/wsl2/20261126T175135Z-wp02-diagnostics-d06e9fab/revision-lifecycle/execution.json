@@ -1,0 +1,13 @@
+{
+  "command": [
+    "/usr/bin/node",
+    "/tmp/gtr-wp02-diagnostics-JTTKFx/probe.mjs",
+    "--lifecycle"
+  ],
+  "start": "2026-11-26T17:51:35.138Z",
+  "end": "2026-11-26T17:51:35.710Z",
+  "durationMs": 571.618223,
+  "status": 0,
+  "signal": null,
+  "timedOut": false
+}

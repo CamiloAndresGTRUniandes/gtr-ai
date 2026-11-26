@@ -1,0 +1,1 @@
+// Lifecycle implementation follows public-contract RED.

@@ -1,0 +1,14 @@
+{
+  "command": [
+    "/usr/bin/node",
+    "--test",
+    "--test-concurrency=1",
+    "/tmp/gtr-wp02-diagnostics-3ws2RD/self-test.mjs"
+  ],
+  "start": "2026-11-26T17:50:16.899Z",
+  "end": "2026-11-26T17:50:18.146Z",
+  "durationMs": 1246.885186,
+  "status": 0,
+  "signal": null,
+  "timedOut": false
+}

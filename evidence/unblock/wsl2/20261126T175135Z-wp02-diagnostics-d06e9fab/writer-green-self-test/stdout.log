@@ -1,0 +1,11 @@
+✔ real direct lifecycle has ordered flushed stages and observed natural exit (594.240881ms)
+✔ synthetic timeout retains exact partial streams and supervisor signal, not original reproduction (533.083007ms)
+✔ synthetic normal child retains exact streams and nonzero natural exit without timeout (51.309782ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1220.843012

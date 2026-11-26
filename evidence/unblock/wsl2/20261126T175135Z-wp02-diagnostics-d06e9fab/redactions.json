@@ -1,0 +1,85 @@
+{
+  "substitution": "Exact repository absolute path replaced with <checkout>",
+  "files": {
+    "wrapper/lifecycle.stdout": {
+      "substitutions": 2,
+      "raw_sha256": "547d22540368a1878b3e4a89882d4ea0f4bc3dfabcbdb604909d358146ad9de9"
+    },
+    "writer-red/inputs.json": {
+      "substitutions": 1,
+      "raw_sha256": "3e93a544b6eb144ac978c31319fc65f262b7e5c03ddd27befdb95ddb5e152ca8"
+    },
+    "writer-green-initial/inputs.json": {
+      "substitutions": 1,
+      "raw_sha256": "60920088628258b06225a3aa2adc5160c46dc3f8f68bc8a789ecde9879a26110"
+    },
+    "writer-green-initial/probes/synthetic-exit/results.json": {
+      "substitutions": 1,
+      "raw_sha256": "3492d8bfc7d2997dd63a6f83df3775c5f74b781c97549d86679b0e38ba853ef3"
+    },
+    "writer-green-initial/probes/synthetic-timeout/results.json": {
+      "substitutions": 1,
+      "raw_sha256": "5afb5fb83f07be96cdb8b0b573c94cd1e2190bc0333bee698e8ae70d9ca73507"
+    },
+    "writer-green-initial/probes/lifecycle/results.json": {
+      "substitutions": 1,
+      "raw_sha256": "5048a89d21a9dde26943ecb93ea58a1afe82bc4378dc2c9174a85e68016ba03d"
+    },
+    "writer-green-self-test/inputs.json": {
+      "substitutions": 2,
+      "raw_sha256": "e6c514ffc5cb6327d1ed13e19c3642d111627bc11d8cd6a84cab25a6f57fd67c"
+    },
+    "writer-green-self-test/probes/synthetic-exit/results.json": {
+      "substitutions": 2,
+      "raw_sha256": "448d18476011d490b08208a8c4bc3362c99e2bb5d52847a38346e2432c7df057"
+    },
+    "writer-green-self-test/probes/lifecycle/results.json": {
+      "substitutions": 2,
+      "raw_sha256": "7507515faaa4dd8b200e8a75f5df10f9638a7cb30b5ab8358bebc2fa16d0d8a2"
+    },
+    "writer-green-self-test/probes/synthetic-timeout/results.json": {
+      "substitutions": 2,
+      "raw_sha256": "3dccf3ff8caca5d94e7e1fb7ee6ec52b37c05641ccd281e210aecc6a7feb6155"
+    },
+    "writer-green-lifecycle/inputs.json": {
+      "substitutions": 2,
+      "raw_sha256": "351956b9fbee9898a6693aa7b6a0a97aed2770da0f2b29681fd24e944e099db1"
+    },
+    "writer-green-lifecycle/stdout.log": {
+      "substitutions": 2,
+      "raw_sha256": "6ee0c6a652df603acaac9768b881ec23b39bd16b34335b3798e230f3adf2b948"
+    },
+    "writer-green-lifecycle/probes/lifecycle/results.json": {
+      "substitutions": 2,
+      "raw_sha256": "0b84f254c4ce088797dfb10b58adcb6b3d32cedd5bb4460576ed5319846f741d"
+    },
+    "revision-lifecycle/inputs.json": {
+      "substitutions": 2,
+      "raw_sha256": "c44824de1436bc1dd6ee21123c7c60ac6315ab8658e816de512557ad80bb6c94"
+    },
+    "revision-lifecycle/stdout.log": {
+      "substitutions": 2,
+      "raw_sha256": "547d22540368a1878b3e4a89882d4ea0f4bc3dfabcbdb604909d358146ad9de9"
+    },
+    "revision-lifecycle/probes/lifecycle/results.json": {
+      "substitutions": 2,
+      "raw_sha256": "e5a7e31e43e2fd1e7aa7632b6339abd61e5851696053f8f08fc72df983ae07bf"
+    },
+    "revision-self-test/inputs.json": {
+      "substitutions": 2,
+      "raw_sha256": "86b9d8144a6513e7bf028925461cf3e8e02d821ca6df52aba05e691f27368426"
+    },
+    "revision-self-test/probes/lifecycle/results.json": {
+      "substitutions": 2,
+      "raw_sha256": "aeaf40e4eb36b10a91456aee8d0c98dd0015b6d1d7c9ea11bcff543bd0d7fafe"
+    },
+    "revision-self-test/probes/synthetic-exit/results.json": {
+      "substitutions": 2,
+      "raw_sha256": "1e4f2550cdd0a7bebbcd847caaf4368471d63b5783cf15a1829d8623e62bd4bf"
+    },
+    "revision-self-test/probes/synthetic-timeout/results.json": {
+      "substitutions": 2,
+      "raw_sha256": "dd972d506d9b678e978240c466c3c5a34cc812306d9f431f13148fb19231388a"
+    }
+  }
+}

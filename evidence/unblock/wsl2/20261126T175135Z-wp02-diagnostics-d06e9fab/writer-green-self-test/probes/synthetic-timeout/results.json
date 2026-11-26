@@ -1,0 +1,211 @@
+{
+  "cycle": "core-runtime-validation",
+  "kind": "synthetic-supervisor-test",
+  "directory": "/tmp/gtr-wp02-diagnostics-3ws2RD/probe-oz8MTg",
+  "command": [
+    "/usr/bin/node",
+    "/tmp/gtr-wp02-diagnostics-3ws2RD/child.mjs",
+    "--synthetic-timeout"
+  ],
+  "environment": {
+    "node": "v24.22.3",
+    "release": "6.6.114.1-microsoft-standard-WSL2",
+    "arch": "x64",
+    "filesystemType": 61267,
+    "cwd": "/tmp/gtr-wp02-diagnostics-3ws2RD/probe-oz8MTg/work",
+    "env": {
+      "PATH": "/usr/bin:/bin",
+      "HOME": "/tmp/gtr-wp02-diagnostics-3ws2RD/probe-oz8MTg/home",
+      "PI_CODING_AGENT_DIR": "/tmp/gtr-wp02-diagnostics-3ws2RD/probe-oz8MTg/app",
+      "PI_OFFLINE": "1",
+      "XDG_CONFIG_HOME": "/tmp/gtr-wp02-diagnostics-3ws2RD/probe-oz8MTg/config",
+      "XDG_CACHE_HOME": "/tmp/gtr-wp02-diagnostics-3ws2RD/probe-oz8MTg/cache",
+      "TMPDIR": "/tmp/gtr-wp02-diagnostics-3ws2RD/probe-oz8MTg/tmp"
+    }
+  },
+  "inputs": {
+    "cycle": "core-runtime-validation",
+    "sourceRevision": "bcac36894512ff76e39e581bec1d5ae1672adc87",
+    "sourceStatus": "?? ./",
+    "sources": {
+      "run.mjs": "992bdbb33fbdb467502d1258366a807e6e7a08b03927d7917a6f58df8611dfd5",
+      "probe.mjs": "cb80a73a2b5d018e31be3d9fa85c8407652aa68533a55a7766a02ead68152c8c",
+      "child.mjs": "97be83d0650f6d5038061bdf191c74c042331c69ea10fb8a99b08b4a1739b329",
+      "supervisor.mjs": "40c6a6b4b30841c74fbf920eacf8827679faa0fb05a84dfd547a242350625dd7",
+      "self-test.mjs": "4ab9bc14ab72daf69400d65f2e72744a2ef3c6f7b85de5bce93f1130e8d73100"
+    },
+    "lockSha256": "784b2200236df8f7f00a4caf439b48db29a528821b4be6128141d55d47929455",
+    "manifestSha256": "fdd4e21b1629985fbe9bd96c3575516176781d485d6d8309fbfa62da1c66c677",
+    "installed": {
+      "@earendil-works/pi-coding-agent": "1.6.1",
+      "@langchain/core": "1.5.1",
+      "@langchain/langgraph": "1.7.5",
+      "@langchain/langgraph-checkpoint-sqlite": "1.1.1",
+      "better-sqlite3": "12.11.1",
+      "sqlite-vec": "0.1.9",
+      "zod": "4.6.7",
+      "@types/node": "24.19.4",
+      "typescript": "7.0.2",
+      "pnpm": "12.23.0"
+    },
+    "fixture": "/tmp/gtr-crv-wp01.aATgmHbk/frozen",
+    "workspace": "/tmp/gtr-wp02-diagnostics-3ws2RD",
+    "filesystem": "ext4",
+    "filesystemType": 61267,
+    "node": "v24.22.3",
+    "versions": {
+      "node": "24.22.3",
+      "acorn": "8.18.0",
+      "ada": "4.0.0",
+      "amaro": "1.1.11",
+      "ares": "1.34.9",
+      "brotli": "1.2.1",
+      "cldr": "48.0",
+      "icu": "78.3",
+      "llhttp": "9.4.4",
+      "merve": "1.2.2",
+      "modules": "137",
+      "napi": "10",
+      "nbytes": "0.1.4",
+      "ncrypto": "0.0.1",
+      "nghttp2": "1.70.0",
+      "nghttp3": "",
+      "ngtcp2": "",
+      "openssl": "3.5.9",
+      "simdjson": "4.6.11",
+      "simdutf": "6.4.0",
+      "sqlite": "3.54.1",
+      "tz": "2026e",
+      "undici": "7.30.2",
+      "unicode": "17.0",
+      "uv": "1.52.1",
+      "uvwasi": "0.0.23",
+      "v8": "13.6.233.17-node.63",
+      "zlib": "1.3.2.1-motley-285e94b",
+      "zstd": "1.5.7"
+    },
+    "os": {
+      "release": "6.6.114.1-microsoft-standard-WSL2",
+      "arch": "x64",
+      "platform": "linux"
+    },
+    "networkNamespace": "net:[4026532503]",
+    "command": [
+      "/usr/bin/node",
+      "<checkout>/spikes/core-runtime-validation/platform/experiments/wp02-diagnostics/run.mjs",
+      "--self-test"
+    ],
+    "canonicalInvocation": [
+      "env",
+      "-i",
+      "PATH=/usr/bin:/bin",
+      "/usr/bin/timeout",
+      "45s",
+      "/usr/bin/unshare",
+      "-Urn",
+      "/usr/bin/node",
+      "<checkout>/spikes/core-runtime-validation/platform/experiments/wp02-diagnostics/run.mjs",
+      "--self-test"
+    ],
+    "limitations": [
+      "Local Apply only; not independent Verify",
+      "Read-only fixture resolution, not a fresh install",
+      "No transport, prompts, tools, persistence, or historical timeout reproduction"
+    ]
+  },
+  "startedAt": "2026-11-26T17:50:17.567Z",
+  "stdout": "synthetic partial stdout\n",
+  "stderr": "synthetic partial stderr\n",
+  "exitCode": null,
+  "signal": "SIGTERM",
+  "timedOut": true,
+  "spawnError": null,
+  "signalsSent": [
+    {
+      "signal": "SIGTERM",
+      "accepted": true,
+      "at": "2026-11-26T17:50:18.071Z"
+    }
+  ],
+  "observations": [
+    {
+      "event": "node-startup-before",
+      "at": "2026-11-26T17:50:17.568Z",
+      "elapsedMs": 0.27242299999999986
+    },
+    {
+      "event": "spawn",
+      "at": "2026-11-26T17:50:17.570Z",
+      "elapsedMs": 2.240945,
+      "pid": 27438
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T17:50:17.588Z",
+      "elapsedMs": 20.677639,
+      "text": "synthetic partial stdout\n"
+    },
+    {
+      "event": "stderr",
+      "at": "2026-11-26T17:50:17.588Z",
+      "elapsedMs": 20.790534,
+      "text": "synthetic partial stderr\n"
+    },
+    {
+      "event": "timeout",
+      "at": "2026-11-26T17:50:18.071Z",
+      "elapsedMs": 503.671511,
+      "childStatus": "Name:\tMainThread\nUmask:\t0022\nState:\tS (sleeping)\nTgid:\t27438\nNgid:\t0\nPid:\t27438\nPPid:\t27431\nTracerPid:\t0\nUid:\t0\t0\t0\t0\nGid:\t0\t0\t0\t0\nFDSize:\t64\nGroups:\t65534 65534 65534 65534 65534 65534 65534 65534 65534 65534 65534 0 \nNStgid:\t27438\nNSpid:\t27438\nNSpgid:\t27381\nNSsid:\t27381\nKthread:\t0\nVmPeak:\t 1407928 kB\nVmSize:\t 1407676 kB\nVmLck:\t       0 kB\nVmPin:\t       0 kB\nVmHWM:\t   49520 kB\nVmRSS:\t   49520 kB\nRssAnon:\t    9384 kB\nRssFile:\t   40136 kB\nRssShmem:\t       0 kB\nVmData:\t  574252 kB\nVmStk:\t     132 kB\nVmExe:\t   43728 kB\nVmLib:\t    4260 kB\nVmPTE:\t     548 kB\nVmSwap:\t       0 kB\nHugetlbPages:\t       0 kB\nCoreDumping:\t0\nTHP_enabled:\t1\nuntag_mask:\t0xffffffffffffffff\nThreads:\t7\nSigQ:\t0/104153\nSigPnd:\t0000000000000000\nShdPnd:\t0000000000000000\nSigBlk:\t0000000000000000\nSigIgn:\t0000000001001000\nSigCgt:\t0000000100004602\nCapInh:\t0000000000000000\nCapPrm:\t000001ffffffffff\nCapEff:\t000001ffffffffff\nCapBnd:\t000001ffffffffff\nCapAmb:\t0000000000000000\nNoNewPrivs:\t0\nSeccomp:\t0\nSeccomp_filters:\t0\nSpeculation_Store_Bypass:\tthread vulnerable\nSpeculationIndirectBranch:\tconditional enabled\nCpus_allowed:\tffff\nCpus_allowed_list:\t0-15\nMems_allowed:\t00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001\nMems_allowed_list:\t0\nvoluntary_ctxt_switches:\t4\nnonvoluntary_ctxt_switches:\t1\n",
+      "supervisorResourceUsage": {
+        "userCPUTime": 26065,
+        "systemCPUTime": 0,
+        "maxRSS": 52928,
+        "sharedMemorySize": 0,
+        "unsharedDataSize": 0,
+        "unsharedStackSize": 0,
+        "minorPageFault": 3761,
+        "majorPageFault": 0,
+        "swappedOut": 0,
+        "fsRead": 0,
+        "fsWrite": 0,
+        "ipcSent": 0,
+        "ipcReceived": 0,
+        "signalsCount": 0,
+        "voluntaryContextSwitches": 37,
+        "involuntaryContextSwitches": 1
+      }
+    },
+    {
+      "event": "signal-sent",
+      "at": "2026-11-26T17:50:18.071Z",
+      "elapsedMs": 503.815556,
+      "signal": "SIGTERM",
+      "accepted": true
+    },
+    {
+      "event": "exit",
+      "at": "2026-11-26T17:50:18.074Z",
+      "elapsedMs": 506.3807019999999,
+      "code": null,
+      "signal": "SIGTERM"
+    },
+    {
+      "event": "close",
+      "at": "2026-11-26T17:50:18.074Z",
+      "elapsedMs": 506.41747599999997,
+      "code": null,
+      "signal": "SIGTERM"
+    }
+  ],
+  "outputLimited": false,
+  "drainIncomplete": false,
+  "endedAt": "2026-11-26T17:50:18.074Z",
+  "durationMs": 506.4926019999999,
+  "assertions": [],
+  "status": "TIMEOUT",
+  "limitations": [
+    "No original timeout reproduction attempted; historical spawnSync case differs",
+    "No filesystem causality established",
+    "No simulated transport, prompt, tool policy or persistence validation"
+  ]
+}

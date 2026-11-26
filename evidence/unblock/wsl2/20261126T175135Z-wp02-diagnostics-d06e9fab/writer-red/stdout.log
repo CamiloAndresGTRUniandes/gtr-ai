@@ -1,0 +1,80 @@
+✖ real direct lifecycle has ordered flushed stages and observed natural exit (23.049636ms)
+✖ synthetic timeout retains exact partial streams and supervisor signal, not original reproduction (20.741288ms)
+✖ synthetic normal child retains exact streams and nonzero natural exit without timeout (20.594946ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 0
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 105.543182
+
+✖ failing tests:
+
+test at self-test.mjs:25:1
+✖ real direct lifecycle has ordered flushed stages and observed natural exit (23.049636ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  1 !== 0
+  
+      at TestContext.<anonymous> (file:///tmp/gtr-wp02-diagnostics-KQRUIx/self-test.mjs:27:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at self-test.mjs:51:1
+✖ synthetic timeout retains exact partial streams and supervisor signal, not original reproduction (20.741288ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + undefined
+  - 'core-runtime-validation'
+  
+      at checkEvidence (file:///tmp/gtr-wp02-diagnostics-KQRUIx/self-test.mjs:15:10)
+      at TestContext.<anonymous> (file:///tmp/gtr-wp02-diagnostics-KQRUIx/self-test.mjs:55:3)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: 'core-runtime-validation',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at self-test.mjs:67:1
+✖ synthetic normal child retains exact streams and nonzero natural exit without timeout (20.594946ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + undefined
+  - 'core-runtime-validation'
+  
+      at checkEvidence (file:///tmp/gtr-wp02-diagnostics-KQRUIx/self-test.mjs:15:10)
+      at TestContext.<anonymous> (file:///tmp/gtr-wp02-diagnostics-KQRUIx/self-test.mjs:71:3)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: 'core-runtime-validation',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

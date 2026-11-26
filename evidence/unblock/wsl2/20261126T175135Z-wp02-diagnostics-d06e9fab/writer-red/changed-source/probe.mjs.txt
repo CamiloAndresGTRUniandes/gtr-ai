@@ -1,0 +1,2 @@
+console.log(JSON.stringify({ status: 'NOT IMPLEMENTED' }));
+process.exitCode = 1;

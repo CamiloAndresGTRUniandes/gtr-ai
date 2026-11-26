@@ -1,0 +1,234 @@
+{
+  "cycle": "core-runtime-validation",
+  "kind": "real-sdk-lifecycle",
+  "directory": "/tmp/gtr-wp02-diagnostics-pyhpZX/probe-cqG9EX",
+  "command": [
+    "/usr/bin/node",
+    "/tmp/gtr-wp02-diagnostics-pyhpZX/child.mjs",
+    "--lifecycle"
+  ],
+  "environment": {
+    "node": "v24.22.3",
+    "release": "6.6.114.1-microsoft-standard-WSL2",
+    "arch": "x64",
+    "filesystemType": 61267,
+    "cwd": "/tmp/gtr-wp02-diagnostics-pyhpZX/probe-cqG9EX/work",
+    "env": {
+      "PATH": "/usr/bin:/bin",
+      "HOME": "/tmp/gtr-wp02-diagnostics-pyhpZX/probe-cqG9EX/home",
+      "PI_CODING_AGENT_DIR": "/tmp/gtr-wp02-diagnostics-pyhpZX/probe-cqG9EX/app",
+      "PI_OFFLINE": "1",
+      "XDG_CONFIG_HOME": "/tmp/gtr-wp02-diagnostics-pyhpZX/probe-cqG9EX/config",
+      "XDG_CACHE_HOME": "/tmp/gtr-wp02-diagnostics-pyhpZX/probe-cqG9EX/cache",
+      "TMPDIR": "/tmp/gtr-wp02-diagnostics-pyhpZX/probe-cqG9EX/tmp"
+    }
+  },
+  "inputs": {
+    "cycle": "core-runtime-validation",
+    "sourceRevision": "d824897821532a1d37ee21e0a68e5a2fc1685216",
+    "sourceStatus": "M ../../../../../odd/tasks/core-runtime-validation.md\n?? ./",
+    "sources": {
+      "run.mjs": "30f2ade0ddca0d680339423bdf62fd31a7459a88e86836134c66729b141e58ea",
+      "probe.mjs": "cb80a73a2b5d018e31be3d9fa85c8407652aa68533a55a7766a02ead68152c8c",
+      "child.mjs": "97be83d0650f6d5038061bdf191c74c042331c69ea10fb8a99b08b4a1739b329",
+      "supervisor.mjs": "40c6a6b4b30841c74fbf920eacf8827679faa0fb05a84dfd547a242350625dd7",
+      "self-test.mjs": "4ab9bc14ab72daf69400d65f2e72744a2ef3c6f7b85de5bce93f1130e8d73100"
+    },
+    "lockSha256": "784b2200236df8f7f00a4caf439b48db29a528821b4be6128141d55d47929455",
+    "installed": {
+      "@earendil-works/pi-coding-agent": "1.6.1",
+      "@langchain/core": "1.5.1",
+      "@langchain/langgraph": "1.7.5",
+      "@langchain/langgraph-checkpoint-sqlite": "1.1.1",
+      "better-sqlite3": "12.11.1",
+      "sqlite-vec": "0.1.9",
+      "zod": "4.6.7",
+      "@types/node": "24.19.4",
+      "typescript": "7.0.2",
+      "pnpm": "12.23.0"
+    },
+    "fixture": "/tmp/gtr-crv-wp01.aATgmHbk/frozen",
+    "workspace": "/tmp/gtr-wp02-diagnostics-pyhpZX",
+    "filesystem": "ext4",
+    "filesystemType": 61267,
+    "node": "v24.22.3",
+    "versions": {
+      "node": "24.22.3",
+      "acorn": "8.18.0",
+      "ada": "4.0.0",
+      "amaro": "1.1.11",
+      "ares": "1.34.9",
+      "brotli": "1.2.1",
+      "cldr": "48.0",
+      "icu": "78.3",
+      "llhttp": "9.4.4",
+      "merve": "1.2.2",
+      "modules": "137",
+      "napi": "10",
+      "nbytes": "0.1.4",
+      "ncrypto": "0.0.1",
+      "nghttp2": "1.70.0",
+      "nghttp3": "",
+      "ngtcp2": "",
+      "openssl": "3.5.9",
+      "simdjson": "4.6.11",
+      "simdutf": "6.4.0",
+      "sqlite": "3.54.1",
+      "tz": "2026e",
+      "undici": "7.30.2",
+      "unicode": "17.0",
+      "uv": "1.52.1",
+      "uvwasi": "0.0.23",
+      "v8": "13.6.233.17-node.63",
+      "zlib": "1.3.2.1-motley-285e94b",
+      "zstd": "1.5.7"
+    },
+    "os": {
+      "release": "6.6.114.1-microsoft-standard-WSL2",
+      "arch": "x64",
+      "platform": "linux"
+    },
+    "networkNamespace": "net:[4026532503]",
+    "command": [
+      "/usr/bin/node",
+      "<checkout>/spikes/core-runtime-validation/platform/experiments/wp02-diagnostics/run.mjs",
+      "--self-test"
+    ],
+    "limitations": [
+      "Local Apply only; not independent Verify",
+      "Read-only fixture resolution, not a fresh install",
+      "No transport, prompts, tools, persistence, or historical timeout reproduction"
+    ]
+  },
+  "startedAt": "2026-11-26T17:49:14.715Z",
+  "stdout": "{\"sequence\":0,\"stage\":\"node-startup\",\"phase\":\"after\",\"at\":\"2026-11-26T17:49:14.739Z\",\"elapsedMs\":0.26310900000000004,\"node\":\"v24.22.3\",\"pid\":26957}\n{\"sequence\":1,\"stage\":\"esm-resolution\",\"phase\":\"before\",\"at\":\"2026-11-26T17:49:14.740Z\",\"elapsedMs\":1.058762999999999}\n{\"sequence\":2,\"stage\":\"esm-resolution\",\"phase\":\"after\",\"at\":\"2026-11-26T17:49:14.742Z\",\"elapsedMs\":2.5928070000000005,\"resolved\":\"file:///tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/@earendil-works/pi-coding-agent/dist/index.js\"}\n{\"sequence\":3,\"stage\":\"sdk-import\",\"phase\":\"before\",\"at\":\"2026-11-26T17:49:14.742Z\",\"elapsedMs\":2.640079}\n{\"sequence\":4,\"stage\":\"sdk-import\",\"phase\":\"after\",\"at\":\"2026-11-26T17:49:15.716Z\",\"elapsedMs\":977.238141}\n{\"sequence\":5,\"stage\":\"exports-inspection\",\"phase\":\"before\",\"at\":\"2026-11-26T17:49:15.716Z\",\"elapsedMs\":977.30893}\n{\"sequence\":6,\"stage\":\"exports-inspection\",\"phase\":\"after\",\"at\":\"2026-11-26T17:49:15.716Z\",\"elapsedMs\":977.404403,\"exports\":[\"AgentSession\",\"AgentSessionRuntime\",\"ArminComponent\",\"AssistantMessageComponent\",\"BashExecutionComponent\",\"BorderedLoader\",\"BranchSummaryMessageComponent\",\"CONFIG_DIR_NAME\",\"CURRENT_SESSION_VERSION\",\"CompactionSummaryMessageComponent\",\"CredentialSynchronizationError\",\"CustomEditor\",\"CustomMessageComponent\",\"DEFAULT_COMPACTION_SETTINGS\",\"DEFAULT_MAX_BYTES\",\"DEFAULT_MAX_LINES\",\"DefaultPackageManager\",\"DefaultResourceLoader\",\"DynamicBorder\",\"ExtensionEditorComponent\",\"ExtensionInputComponent\",\"ExtensionRunner\",\"ExtensionSelectorComponent\",\"FooterComponent\",\"InteractiveMode\",\"LoginDialogComponent\",\"ModelRegistry\",\"ModelRuntime\",\"ModelSelectorComponent\",\"OAuthSelectorComponent\",\"ProjectTrustStore\",\"RpcClient\",\"SessionManager\",\"SessionSelectorComponent\",\"SettingsManager\",\"SettingsSelectorComponent\",\"ShowImagesSelectorComponent\",\"SkillInvocationMessageComponent\",\"Theme\",\"ThemeSelectorComponent\",\"ThinkingSelectorComponent\",\"ToolExecutionComponent\",\"TreeSelectorComponent\",\"UserMessageComponent\",\"UserMessageSelectorComponent\",\"VERSION\",\"VIRTUAL_MODEL_STATE_ENTRY\",\"buildContextEntries\",\"buildSessionContext\",\"buildSessionProjection\",\"calculateContextTokens\",\"collectEntriesForBranchSummary\",\"compact\",\"convertToLlm\",\"convertToPng\",\"copyToClipboard\",\"createAgentSession\",\"createAgentSessionFromServices\",\"createAgentSessionRuntime\",\"createAgentSessionServices\",\"createBashTool\",\"createBashToolDefinition\",\"createCodemodeExtension\",\"createCodingTools\",\"createEditTool\",\"createEditToolDefinition\",\"createEventBus\",\"createExtensionRuntime\",\"createFindTool\",\"createFindToolDefinition\",\"createGrepTool\",\"createGrepToolDefinition\",\"createLocalBashOperations\",\"createLocalPowerShellOperations\",\"createLsTool\",\"createLsToolDefinition\",\"createMcpExtension\",\"createPowerShellTool\",\"createPowerShellToolDefinition\",\"createReadOnlyTools\",\"createReadTool\",\"createReadToolDefinition\",\"createSyntheticSourceInfo\",\"createToolSearchExtension\",\"createWriteTool\",\"createWriteToolDefinition\",\"defineTool\",\"detectSupportedImageMimeTypeFromFile\",\"discoverAndLoadExtensions\",\"estimateTokens\",\"findCutPoint\",\"findTurnStartIndex\",\"formatDimensionNote\",\"formatReadLineRange\",\"formatSize\",\"formatSkillsForPrompt\",\"generateBranchSummary\",\"generateDiffString\",\"generateSummary\",\"generateSummaryWithUsage\",\"generateUnifiedPatch\",\"getAgentDir\",\"getDocsPath\",\"getExamplesPath\",\"getLanguageFromPath\",\"getLastAssistantUsage\",\"getLatestCompactionEntry\",\"getMarkdownTheme\",\"getPackageDir\",\"getPowerShellConfig\",\"getReadmePath\",\"getSelectListTheme\",\"getSettingsListTheme\",\"getShellConfig\",\"hasTrustRequiringProjectResources\",\"highlightCode\",\"initTheme\",\"isBashToolResult\",\"isEditToolResult\",\"isFindToolResult\",\"isGrepToolResult\",\"isLsToolResult\",\"isPowerShellToolResult\",\"isReadToolResult\",\"isToolCallEventType\",\"isWriteToolResult\",\"keyHint\",\"keyText\",\"loadProjectContextFiles\",\"loadSkills\",\"loadSkillsFromDir\",\"main\",\"migrateSessionEntries\",\"parseArgs\",\"parseFrontmatter\",\"parseSessionEntries\",\"parseSkillBlock\",\"prepareBranchEntries\",\"rawKeyHint\",\"readStoredCredential\",\"renderDiff\",\"resizeImage\",\"resolveCliModel\",\"resolveModelScopeWithDiagnostics\",\"runPrintMode\",\"runRpcMode\",\"serializeConversation\",\"sessionEntryToContextMessages\",\"shouldCompact\",\"stripFrontmatter\",\"truncateHead\",\"truncateLine\",\"truncateTail\",\"truncateToVisualLines\",\"withFileMutationQueue\",\"wrapRegisteredTool\",\"wrapRegisteredTools\"]}\n{\"sequence\":7,\"stage\":\"session-manager\",\"phase\":\"before\",\"at\":\"2026-11-26T17:49:15.717Z\",\"elapsedMs\":977.421107}\n{\"sequence\":8,\"stage\":\"session-manager\",\"phase\":\"after\",\"at\":\"2026-11-26T17:49:15.718Z\",\"elapsedMs\":978.499278}\n{\"sequence\":9,\"stage\":\"settings\",\"phase\":\"before\",\"at\":\"2026-11-26T17:49:15.718Z\",\"elapsedMs\":978.591427}\n{\"sequence\":10,\"stage\":\"settings\",\"phase\":\"after\",\"at\":\"2026-11-26T17:49:15.718Z\",\"elapsedMs\":978.986936}\n{\"sequence\":11,\"stage\":\"configuration\",\"phase\":\"before\",\"at\":\"2026-11-26T17:49:15.718Z\",\"elapsedMs\":979.023596}\n{\"sequence\":12,\"stage\":\"configuration\",\"phase\":\"after\",\"at\":\"2026-11-26T17:49:15.722Z\",\"elapsedMs\":983.07022,\"discovery\":\"host-owned-empty\",\"modelRefresh\":false}\n{\"sequence\":13,\"stage\":\"session-create\",\"phase\":\"before\",\"at\":\"2026-11-26T17:49:15.722Z\",\"elapsedMs\":983.11202}\n{\"sequence\":14,\"stage\":\"session-create\",\"phase\":\"after\",\"at\":\"2026-11-26T17:49:15.725Z\",\"elapsedMs\":986.00573,\"state\":{\"messages\":0,\"activeTools\":[],\"realSession\":true}}\n{\"sequence\":15,\"stage\":\"session-dispose\",\"phase\":\"before\",\"at\":\"2026-11-26T17:49:15.725Z\",\"elapsedMs\":986.055057}\n{\"sequence\":16,\"stage\":\"session-dispose\",\"phase\":\"after\",\"at\":\"2026-11-26T17:49:15.725Z\",\"elapsedMs\":986.26951}\n",
+  "stderr": "",
+  "exitCode": 0,
+  "signal": null,
+  "timedOut": false,
+  "spawnError": null,
+  "signalsSent": [],
+  "observations": [
+    {
+      "event": "node-startup-before",
+      "at": "2026-11-26T17:49:14.716Z",
+      "elapsedMs": 0.24856300000000076
+    },
+    {
+      "event": "spawn",
+      "at": "2026-11-26T17:49:14.718Z",
+      "elapsedMs": 2.3983600000000003,
+      "pid": 26957
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T17:49:14.740Z",
+      "elapsedMs": 24.647844,
+      "text": "{\"sequence\":0,\"stage\":\"node-startup\",\"phase\":\"after\",\"at\":\"2026-11-26T17:49:14.739Z\",\"elapsedMs\":0.26310900000000004,\"node\":\"v24.22.3\",\"pid\":26957}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T17:49:14.740Z",
+      "elapsedMs": 24.958989000000003,
+      "text": "{\"sequence\":1,\"stage\":\"esm-resolution\",\"phase\":\"before\",\"at\":\"2026-11-26T17:49:14.740Z\",\"elapsedMs\":1.058762999999999}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T17:49:14.742Z",
+      "elapsedMs": 26.531976999999998,
+      "text": "{\"sequence\":2,\"stage\":\"esm-resolution\",\"phase\":\"after\",\"at\":\"2026-11-26T17:49:14.742Z\",\"elapsedMs\":2.5928070000000005,\"resolved\":\"file:///tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/@earendil-works/pi-coding-agent/dist/index.js\"}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T17:49:14.742Z",
+      "elapsedMs": 26.603468999999997,
+      "text": "{\"sequence\":3,\"stage\":\"sdk-import\",\"phase\":\"before\",\"at\":\"2026-11-26T17:49:14.742Z\",\"elapsedMs\":2.640079}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T17:49:15.717Z",
+      "elapsedMs": 1001.283042,
+      "text": "{\"sequence\":4,\"stage\":\"sdk-import\",\"phase\":\"after\",\"at\":\"2026-11-26T17:49:15.716Z\",\"elapsedMs\":977.238141}\n{\"sequence\":5,\"stage\":\"exports-inspection\",\"phase\":\"before\",\"at\":\"2026-11-26T17:49:15.716Z\",\"elapsedMs\":977.30893}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T17:49:15.717Z",
+      "elapsedMs": 1001.438733,
+      "text": "{\"sequence\":6,\"stage\":\"exports-inspection\",\"phase\":\"after\",\"at\":\"2026-11-26T17:49:15.716Z\",\"elapsedMs\":977.404403,\"exports\":[\"AgentSession\",\"AgentSessionRuntime\",\"ArminComponent\",\"AssistantMessageComponent\",\"BashExecutionComponent\",\"BorderedLoader\",\"BranchSummaryMessageComponent\",\"CONFIG_DIR_NAME\",\"CURRENT_SESSION_VERSION\",\"CompactionSummaryMessageComponent\",\"CredentialSynchronizationError\",\"CustomEditor\",\"CustomMessageComponent\",\"DEFAULT_COMPACTION_SETTINGS\",\"DEFAULT_MAX_BYTES\",\"DEFAULT_MAX_LINES\",\"DefaultPackageManager\",\"DefaultResourceLoader\",\"DynamicBorder\",\"ExtensionEditorComponent\",\"ExtensionInputComponent\",\"ExtensionRunner\",\"ExtensionSelectorComponent\",\"FooterComponent\",\"InteractiveMode\",\"LoginDialogComponent\",\"ModelRegistry\",\"ModelRuntime\",\"ModelSelectorComponent\",\"OAuthSelectorComponent\",\"ProjectTrustStore\",\"RpcClient\",\"SessionManager\",\"SessionSelectorComponent\",\"SettingsManager\",\"SettingsSelectorComponent\",\"ShowImagesSelectorComponent\",\"SkillInvocationMessageComponent\",\"Theme\",\"ThemeSelectorComponent\",\"ThinkingSelectorComponent\",\"ToolExecutionComponent\",\"TreeSelectorComponent\",\"UserMessageComponent\",\"UserMessageSelectorComponent\",\"VERSION\",\"VIRTUAL_MODEL_STATE_ENTRY\",\"buildContextEntries\",\"buildSessionContext\",\"buildSessionProjection\",\"calculateContextTokens\",\"collectEntriesForBranchSummary\",\"compact\",\"convertToLlm\",\"convertToPng\",\"copyToClipboard\",\"createAgentSession\",\"createAgentSessionFromServices\",\"createAgentSessionRuntime\",\"createAgentSessionServices\",\"createBashTool\",\"createBashToolDefinition\",\"createCodemodeExtension\",\"createCodingTools\",\"createEditTool\",\"createEditToolDefinition\",\"createEventBus\",\"createExtensionRuntime\",\"createFindTool\",\"createFindToolDefinition\",\"createGrepTool\",\"createGrepToolDefinition\",\"createLocalBashOperations\",\"createLocalPowerShellOperations\",\"createLsTool\",\"createLsToolDefinition\",\"createMcpExtension\",\"createPowerShellTool\",\"createPowerShellToolDefinition\",\"createReadOnlyTools\",\"createReadTool\",\"createReadToolDefinition\",\"createSyntheticSourceInfo\",\"createToolSearchExtension\",\"createWriteTool\",\"createWriteToolDefinition\",\"defineTool\",\"detectSupportedImageMimeTypeFromFile\",\"discoverAndLoadExtensions\",\"estimateTokens\",\"findCutPoint\",\"findTurnStartIndex\",\"formatDimensionNote\",\"formatReadLineRange\",\"formatSize\",\"formatSkillsForPrompt\",\"generateBranchSummary\",\"generateDiffString\",\"generateSummary\",\"generateSummaryWithUsage\",\"generateUnifiedPatch\",\"getAgentDir\",\"getDocsPath\",\"getExamplesPath\",\"getLanguageFromPath\",\"getLastAssistantUsage\",\"getLatestCompactionEntry\",\"getMarkdownTheme\",\"getPackageDir\",\"getPowerShellConfig\",\"getReadmePath\",\"getSelectListTheme\",\"getSettingsListTheme\",\"getShellConfig\",\"hasTrustRequiringProjectResources\",\"highlightCode\",\"initTheme\",\"isBashToolResult\",\"isEditToolResult\",\"isFindToolResult\",\"isGrepToolResult\",\"isLsToolResult\",\"isPowerShellToolResult\",\"isReadToolResult\",\"isToolCallEventType\",\"isWriteToolResult\",\"keyHint\",\"keyText\",\"loadProjectContextFiles\",\"loadSkills\",\"loadSkillsFromDir\",\"main\",\"migrateSessionEntries\",\"parseArgs\",\"parseFrontmatter\",\"parseSessionEntries\",\"parseSkillBlock\",\"prepareBranchEntries\",\"rawKeyHint\",\"readStoredCredential\",\"renderDiff\",\"resizeImage\",\"resolveCliModel\",\"resolveModelScopeWithDiagnostics\",\"runPrintMode\",\"runRpcMode\",\"serializeConversation\",\"sessionEntryToContextMessages\",\"shouldCompact\",\"stripFrontmatter\",\"truncateHead\",\"truncateLine\",\"truncateTail\",\"truncateToVisualLines\",\"withFileMutationQueue\",\"wrapRegisteredTool\",\"wrapRegisteredTools\"]}\n{\"sequence\":7,\"stage\":\"session-manager\",\"phase\":\"before\",\"at\":\"2026-11-26T17:49:15.717Z\",\"elapsedMs\":977.421107}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T17:49:15.718Z",
+      "elapsedMs": 1002.421064,
+      "text": "{\"sequence\":8,\"stage\":\"session-manager\",\"phase\":\"after\",\"at\":\"2026-11-26T17:49:15.718Z\",\"elapsedMs\":978.499278}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T17:49:15.718Z",
+      "elapsedMs": 1002.551411,
+      "text": "{\"sequence\":9,\"stage\":\"settings\",\"phase\":\"before\",\"at\":\"2026-11-26T17:49:15.718Z\",\"elapsedMs\":978.591427}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T17:49:15.718Z",
+      "elapsedMs": 1002.898125,
+      "text": "{\"sequence\":10,\"stage\":\"settings\",\"phase\":\"after\",\"at\":\"2026-11-26T17:49:15.718Z\",\"elapsedMs\":978.986936}\n{\"sequence\":11,\"stage\":\"configuration\",\"phase\":\"before\",\"at\":\"2026-11-26T17:49:15.718Z\",\"elapsedMs\":979.023596}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T17:49:15.722Z",
+      "elapsedMs": 1007.0368419999999,
+      "text": "{\"sequence\":12,\"stage\":\"configuration\",\"phase\":\"after\",\"at\":\"2026-11-26T17:49:15.722Z\",\"elapsedMs\":983.07022,\"discovery\":\"host-owned-empty\",\"modelRefresh\":false}\n{\"sequence\":13,\"stage\":\"session-create\",\"phase\":\"before\",\"at\":\"2026-11-26T17:49:15.722Z\",\"elapsedMs\":983.11202}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T17:49:15.725Z",
+      "elapsedMs": 1009.9540639999999,
+      "text": "{\"sequence\":14,\"stage\":\"session-create\",\"phase\":\"after\",\"at\":\"2026-11-26T17:49:15.725Z\",\"elapsedMs\":986.00573,\"state\":{\"messages\":0,\"activeTools\":[],\"realSession\":true}}\n{\"sequence\":15,\"stage\":\"session-dispose\",\"phase\":\"before\",\"at\":\"2026-11-26T17:49:15.725Z\",\"elapsedMs\":986.055057}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T17:49:15.725Z",
+      "elapsedMs": 1010.1869229999999,
+      "text": "{\"sequence\":16,\"stage\":\"session-dispose\",\"phase\":\"after\",\"at\":\"2026-11-26T17:49:15.725Z\",\"elapsedMs\":986.26951}\n"
+    },
+    {
+      "event": "exit",
+      "at": "2026-11-26T17:49:15.737Z",
+      "elapsedMs": 1021.358576,
+      "code": 0,
+      "signal": null
+    },
+    {
+      "event": "close",
+      "at": "2026-11-26T17:49:15.737Z",
+      "elapsedMs": 1021.3705309999999,
+      "code": 0,
+      "signal": null
+    }
+  ],
+  "outputLimited": false,
+  "drainIncomplete": false,
+  "endedAt": "2026-11-26T17:49:15.737Z",
+  "durationMs": 1021.48214,
+  "assertions": [
+    {
+      "name": "ordered lifecycle markers",
+      "status": "PASS"
+    },
+    {
+      "name": "natural successful exit observed",
+      "status": "PASS"
+    },
+    {
+      "name": "complete streams without errors",
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS",
+  "limitations": [
+    "No original timeout reproduction attempted; historical spawnSync case differs",
+    "No filesystem causality established",
+    "No simulated transport, prompt, tool policy or persistence validation"
+  ]
+}
