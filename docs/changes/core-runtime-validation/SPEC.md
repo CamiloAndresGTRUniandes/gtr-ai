@@ -1,0 +1,11 @@
+# Core Runtime Validation — Spec
+
+> Frozen Research provenance: copied from the approved pre-Apply `RESEARCH_PACKET.md`, section `SPEC — Requirements for experiment results`. See [Research and original packet context](./RESEARCH.md). All dispositions and authorization statements are frozen at Research time, not subsequent experimental outcomes or changes to the later Apply approval.
+
+## Frozen Research section
+
+1. Report individual assertions as `PASS`, `FAIL`, `BLOCKED` or `NOT RUN`, and classify full spikes separately as `VALIDATED`, `PARTIAL` or `BLOCKED`. Unit successes cannot promote an ADR or close its parent spike.
+2. Match the exact runtime and resolved lock to each run. Distinguish actual runtime/tool execution, deterministic transport responses, documented APIs and unverified capabilities. A substitute runtime is not evidence for Pi or LangGraph.
+3. Protected transitions require a decision bound to workflow, phase, revision, digest, actor, decision and timestamp, and a stable approval/operation ID. Verify binding at execution, not just at UI or request acceptance. Reject modified artifacts, replay and invalid identity; deduplication is acceptable when the existing outcome is unambiguous. No effective sandbox or authenticated human boundary may be claimed if only the advertised tool list or a synthetic actor was exercised.
+4. Journal intent before external actions and reconcile by stable ID before retry across separate failure domains. A cancellation or crash after dispatch does not erase an operation or imply rollback. If reconciliation cannot establish a safe continuation, fail closed.
+5. Keep records in `evidence/unblock/<platform>/<run-id>/` for reviewed runs with a `cycle: core-runtime-validation` marker. Include `MANIFEST.md`, `SHA256SUMS`, `environment.json`, `results.json`, source/dependency artifacts and raw logs or explicitly redacted derivatives. Record commit and dirty flag, lock digest, actual architecture and filesystem, exact versions, command, UTC timestamps, elapsed time, stdout/stderr, exit/signal/timeout, assertions and raw performance samples. Preserve originals only in an authorized local location and only expose reviewed artifacts. Never rewrite historical manifests to cover inconsistencies.
