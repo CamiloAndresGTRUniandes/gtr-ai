@@ -1,0 +1,15 @@
+# Core Runtime Validation — Apply security observations
+
+**Scope:** local WSL2 experiments with synthetic data and simulated Pi model responses. No established production security boundary or platform-wide isolation claim follows.
+
+| Area | What was exercised | What remains open |
+|---|---|---|
+| Process and provider isolation | PATH-only/bootstrap or isolated `env -i`, private scratch/configuration, a separate Linux network namespace, simulated model transport, bounded test processes. | Not a filesystem/subprocess sandbox, proof of general absence of egress, or provider-authentication test. The dependency symlink is not an OS-enforced read-only mount. |
+| Pi tool policy | Real SDK tool dispatch. Only the intended read tool was available; unregistered write and synthetic out-of-root reads returned exact errors and did not mutate selected fixture contents. | Directory check and read are not atomic against concurrent mutation. Startup failures and general descendant cleanup were not covered. No tests used ambient secrets or host target files. See [WP-02](./WP-02_PI_RUNTIME_REPORT.md). |
+| Retrieval | FTS filtering before `LIMIT`; vec0 project partition before `k`. Tests distinguish full selected top-three from the attractive wrong-project global result. | Selected scope does not authenticate the caller or provide corpus-level non-interference. Shared BM25 statistics, timing, vector corpus attacks and production tenant threat models were not evaluated. See [WP-03](./WP-03_SQLITE_PERSISTENCE_REPORT.md). |
+| Workflow approval | T17's real graph rejects wrong workflow, phase, revision, digest and other invalid inputs and rechecks the artifact before the protected action. | Synthetic actor is not human authentication. Checkpoint and application writes are separate; cancellation is not rollback. T9 reconciles an independent synthetic effect before retry, but lacks per-attempt status attribution on repeated crashes. No exactly-once guarantee. See [WP-04](./WP-04_LANGGRAPH_WORKFLOW_REPORT.md). |
+| Dependencies and evidence | Offline compiled addon reused. Frozen lock verified. Scope-specific SHA-256 manifests and sensitivity scans protect evidence handling; benchmark inputs are synthetic. | Registry integrity and an advisory snapshot are not signatures, complete software provenance, or a security guarantee. Do not commit credentials, binaries, databases or private runtime state. |
+
+## Architecture follow-ups
+
+The [risk register](../../ARCHITECTURE_RISK_REGISTER.md) remains authoritative; no status was changed. Revisit R-05/R-15 (enforced tool boundaries and policy enforcement), R-18/R-21 (binding and portability), R-19/R-20 (historical Pi/vector reproduction limits), R-01/R-02/R-22/R-23 (native platform execution), R-09/R-10/R-16 (benchmark representativeness), and R-24 (provenance and immutable evidence). Prioritize an independently reproducible execution environment, threat-model-driven OS isolation, and explicit external-operation reconciliation before relying on these components for production. No ADR was promoted.
