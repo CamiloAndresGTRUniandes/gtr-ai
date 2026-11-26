@@ -1,0 +1,2 @@
+// RED scaffold: the public executable has not implemented the requested lifecycle yet.
+console.log(JSON.stringify({ type: 'not-implemented' }));

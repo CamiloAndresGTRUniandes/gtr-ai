@@ -1,0 +1,277 @@
+{
+  "inputs": {
+    "cycle": "core-runtime-validation",
+    "sourceRevision": "ab399dd5934f6ca50045efa2b6e6355b8ec33ab2",
+    "sourceStatus": "?? ./\n?? ../wp03-recovery/\n?? ../wp04-approval/",
+    "sources": {
+      "child.mjs": "c903476a0b72b819a7ae2343f3e4c4b86c6d4aa8654f2eaf20b8105524ef43ae",
+      "contract.test.mjs": "2393cfd1a02a9d3d9fb73939eab701f596ad2e59ced38c97faf5fa217aa3ee53",
+      "run.mjs": "6d09ac058b1c13c050c81005597fbccc0913aadc7b75588981697a3b29bcb134",
+      "transport.mjs": "6acff2440509989c6575fb803c7a0d974a8a839656cf5e70fae469ccca774ef9",
+      "../wp02-diagnostics/supervisor.mjs": "40c6a6b4b30841c74fbf920eacf8827679faa0fb05a84dfd547a242350625dd7"
+    },
+    "lockSha256": "784b2200236df8f7f00a4caf439b48db29a528821b4be6128141d55d47929455",
+    "manifestSha256": "fdd4e21b1629985fbe9bd96c3575516176781d485d6d8309fbfa62da1c66c677",
+    "installed": {
+      "@earendil-works/pi-coding-agent": "1.6.1",
+      "@langchain/core": "1.5.1",
+      "@langchain/langgraph": "1.7.5",
+      "@langchain/langgraph-checkpoint-sqlite": "1.1.1",
+      "better-sqlite3": "12.11.1",
+      "sqlite-vec": "0.1.9",
+      "zod": "4.6.7",
+      "@types/node": "24.19.4",
+      "typescript": "7.0.2",
+      "pnpm": "12.23.0"
+    },
+    "workspace": "/tmp/gtr-wp02-transport-73pnXQ",
+    "fixture": "/tmp/gtr-crv-wp01.aATgmHbk/frozen",
+    "filesystemType": 61267,
+    "node": "v24.22.3",
+    "versions": {
+      "node": "24.22.3",
+      "acorn": "8.18.0",
+      "ada": "4.0.0",
+      "amaro": "1.1.11",
+      "ares": "1.34.9",
+      "brotli": "1.2.1",
+      "cldr": "48.0",
+      "icu": "78.3",
+      "llhttp": "9.4.4",
+      "merve": "1.2.2",
+      "modules": "137",
+      "napi": "10",
+      "nbytes": "0.1.4",
+      "ncrypto": "0.0.1",
+      "nghttp2": "1.70.0",
+      "nghttp3": "",
+      "ngtcp2": "",
+      "openssl": "3.5.9",
+      "simdjson": "4.6.11",
+      "simdutf": "6.4.0",
+      "sqlite": "3.54.1",
+      "tz": "2026e",
+      "undici": "7.30.2",
+      "unicode": "17.0",
+      "uv": "1.52.1",
+      "uvwasi": "0.0.23",
+      "v8": "13.6.233.17-node.63",
+      "zlib": "1.3.2.1-motley-285e94b",
+      "zstd": "1.5.7"
+    },
+    "os": {
+      "release": "6.6.114.1-microsoft-standard-WSL2",
+      "platform": "linux",
+      "arch": "x64"
+    },
+    "networkNamespace": "net:[4026532233]",
+    "command": [
+      "env",
+      "-i",
+      "PATH=/usr/bin:/bin",
+      "timeout",
+      "60s",
+      "unshare",
+      "-Urn",
+      "node",
+      "<checkout>/spikes/core-runtime-validation/platform/experiments/wp02-transport/run.mjs"
+    ]
+  },
+  "command": [
+    "/usr/bin/node",
+    "/tmp/gtr-wp02-transport-73pnXQ/child.mjs",
+    "success",
+    "/tmp/gtr-wp02-transport-73pnXQ/success/sessions"
+  ],
+  "env": {
+    "PATH": "/usr/bin:/bin",
+    "HOME": "/tmp/gtr-wp02-transport-73pnXQ/success/home",
+    "PI_CODING_AGENT_DIR": "/tmp/gtr-wp02-transport-73pnXQ/success/app",
+    "XDG_CONFIG_HOME": "/tmp/gtr-wp02-transport-73pnXQ/success/config",
+    "XDG_CACHE_HOME": "/tmp/gtr-wp02-transport-73pnXQ/success/cache",
+    "PI_OFFLINE": "1"
+  },
+  "startedAt": "2026-11-26T18:01:09.213Z",
+  "stdout": "{\"type\":\"node-startup\",\"at\":\"2026-11-26T18:01:09.291Z\",\"elapsedMs\":0.2691950000000105}\n{\"type\":\"package-resolution\",\"at\":\"2026-11-26T18:01:09.292Z\",\"elapsedMs\":1.1397200000000112,\"resolved\":\"file:///tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/@earendil-works/pi-coding-agent/dist/index.js\"}\n{\"type\":\"sdk-import\",\"at\":\"2026-11-26T18:01:09.719Z\",\"elapsedMs\":427.649851}\n{\"type\":\"session-manager\",\"at\":\"2026-11-26T18:01:09.720Z\",\"elapsedMs\":429.02384}\n{\"type\":\"session-configuration\",\"at\":\"2026-11-26T18:01:09.728Z\",\"elapsedMs\":436.64985}\n{\"type\":\"session-create\",\"at\":\"2026-11-26T18:01:09.734Z\",\"elapsedMs\":442.72254100000004}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:01:09.737Z\",\"elapsedMs\":445.55100899999996,\"event\":{\"type\":\"agent_start\"}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:01:09.737Z\",\"elapsedMs\":445.89418299999994,\"event\":{\"type\":\"turn_start\"}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:01:09.737Z\",\"elapsedMs\":446.10657999999995,\"event\":{\"type\":\"message_start\",\"message\":{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-73pnXQ/success/work\\n</cwd>\"},\"timestamp\":1795716069735}}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:01:09.739Z\",\"elapsedMs\":448.261331,\"event\":{\"type\":\"message_end\",\"message\":{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-73pnXQ/success/work\\n</cwd>\"},\"timestamp\":1795716069735}}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:01:09.741Z\",\"elapsedMs\":449.883073,\"event\":{\"type\":\"message_start\",\"message\":{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716069735}}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:01:09.742Z\",\"elapsedMs\":450.72069500000003,\"event\":{\"type\":\"message_end\",\"message\":{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716069735}}}\n{\"type\":\"transport-request\",\"at\":\"2026-11-26T18:01:09.746Z\",\"elapsedMs\":454.53702200000004,\"calls\":1}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:01:09.746Z\",\"elapsedMs\":455.497535,\"event\":{\"type\":\"message_start\",\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:01:09.747Z\",\"elapsedMs\":455.69550399999997,\"event\":{\"type\":\"message_update\",\"assistantMessageEvent\":{\"type\":\"text_start\",\"contentIndex\":0,\"partial\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}},\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:01:09.747Z\",\"elapsedMs\":455.84761999999995,\"event\":{\"type\":\"message_update\",\"assistantMessageEvent\":{\"type\":\"text_delta\",\"contentIndex\":0,\"delta\":\"{\\\"version\\\":1,\\\"taskId\",\"partial\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}},\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:01:09.747Z\",\"elapsedMs\":456.01489399999997,\"event\":{\"type\":\"message_update\",\"assistantMessageEvent\":{\"type\":\"text_delta\",\"contentIndex\":0,\"delta\":\"\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\",\"partial\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}},\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:01:09.747Z\",\"elapsedMs\":456.10556,\"event\":{\"type\":\"message_update\",\"assistantMessageEvent\":{\"type\":\"text_end\",\"contentIndex\":0,\"content\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\",\"partial\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}},\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:01:09.747Z\",\"elapsedMs\":456.185054,\"event\":{\"type\":\"message_end\",\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1,\"thinkingLevel\":\"off\"}}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:01:09.747Z\",\"elapsedMs\":456.421439,\"event\":{\"type\":\"turn_end\",\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1,\"thinkingLevel\":\"off\"},\"toolResults\":[]}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:01:09.748Z\",\"elapsedMs\":456.606797,\"event\":{\"type\":\"agent_end\",\"messages\":[{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-73pnXQ/success/work\\n</cwd>\"},\"timestamp\":1795716069735},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716069735},{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1,\"thinkingLevel\":\"off\"}],\"willRetry\":false}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:01:09.748Z\",\"elapsedMs\":457.11369099999996,\"event\":{\"type\":\"agent_settled\",\"aborted\":false}}\n{\"type\":\"session-dispose\",\"at\":\"2026-11-26T18:01:09.748Z\",\"elapsedMs\":457.458601}\n{\"type\":\"result\",\"at\":\"2026-11-26T18:01:09.749Z\",\"elapsedMs\":457.63152199999996,\"realSession\":true,\"pid\":32441,\"calls\":1,\"context\":[{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-73pnXQ/success/work\\n</cwd>\"},\"timestamp\":1795716069735},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716069735}],\"before\":[],\"messages\":[{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-73pnXQ/success/work\\n</cwd>\"},\"timestamp\":1795716069735},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716069735},{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1,\"thinkingLevel\":\"off\"}],\"sessionFile\":\"/tmp/gtr-wp02-transport-73pnXQ/success/sessions/2026-11-26T18-01-09-720Z_01a21904-b957-7194-8d0c-417ceb4bd924.jsonl\",\"events\":[{\"type\":\"agent_start\"},{\"type\":\"turn_start\"},{\"type\":\"message_start\",\"message\":{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-73pnXQ/success/work\\n</cwd>\"},\"timestamp\":1795716069735}},{\"type\":\"message_end\",\"message\":{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-73pnXQ/success/work\\n</cwd>\"},\"timestamp\":1795716069735}},{\"type\":\"message_start\",\"message\":{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716069735}},{\"type\":\"message_end\",\"message\":{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716069735}},{\"type\":\"message_start\",\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}},{\"type\":\"message_update\",\"assistantMessageEvent\":{\"type\":\"text_start\",\"contentIndex\":0,\"partial\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}},\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}},{\"type\":\"message_update\",\"assistantMessageEvent\":{\"type\":\"text_delta\",\"contentIndex\":0,\"delta\":\"{\\\"version\\\":1,\\\"taskId\",\"partial\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}},\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}},{\"type\":\"message_update\",\"assistantMessageEvent\":{\"type\":\"text_delta\",\"contentIndex\":0,\"delta\":\"\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\",\"partial\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}},\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}},{\"type\":\"message_update\",\"assistantMessageEvent\":{\"type\":\"text_end\",\"contentIndex\":0,\"content\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\",\"partial\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}},\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}},{\"type\":\"message_end\",\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1,\"thinkingLevel\":\"off\"}},{\"type\":\"turn_end\",\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1,\"thinkingLevel\":\"off\"},\"toolResults\":[]},{\"type\":\"agent_end\",\"messages\":[{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-73pnXQ/success/work\\n</cwd>\"},\"timestamp\":1795716069735},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716069735},{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1,\"thinkingLevel\":\"off\"}],\"willRetry\":false},{\"type\":\"agent_settled\",\"aborted\":false}],\"deltas\":[\"{\\\"version\\\":1,\\\"taskId\",\"\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"],\"final\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1,\"thinkingLevel\":\"off\"},\"result\":{\"version\":1,\"taskId\":\"synthetic-1\",\"sum\":5},\"barriers\":[],\"rejected\":0,\"persistedFiles\":1,\"disposed\":true,\"resources\":{\"userCPUTime\":545325,\"systemCPUTime\":128540,\"maxRSS\":148104,\"sharedMemorySize\":0,\"unsharedDataSize\":0,\"unsharedStackSize\":0,\"minorPageFault\":26089,\"majorPageFault\":0,\"swappedOut\":0,\"fsRead\":0,\"fsWrite\":16,\"ipcSent\":0,\"ipcReceived\":0,\"signalsCount\":0,\"voluntaryContextSwitches\":829,\"involuntaryContextSwitches\":9}}\n",
+  "stderr": "",
+  "exitCode": 0,
+  "signal": null,
+  "timedOut": false,
+  "spawnError": null,
+  "signalsSent": [],
+  "observations": [
+    {
+      "event": "node-startup-before",
+      "at": "2026-11-26T18:01:09.214Z",
+      "elapsedMs": 0.2610410000000023
+    },
+    {
+      "event": "spawn",
+      "at": "2026-11-26T18:01:09.216Z",
+      "elapsedMs": 2.533508000000001,
+      "pid": 32441
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:09.292Z",
+      "elapsedMs": 78.22995,
+      "text": "{\"type\":\"node-startup\",\"at\":\"2026-11-26T18:01:09.291Z\",\"elapsedMs\":0.2691950000000105}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:09.292Z",
+      "elapsedMs": 78.75745500000001,
+      "text": "{\"type\":\"package-resolution\",\"at\":\"2026-11-26T18:01:09.292Z\",\"elapsedMs\":1.1397200000000112,\"resolved\":\"file:///tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/@earendil-works/pi-coding-agent/dist/index.js\"}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:09.719Z",
+      "elapsedMs": 505.40248399999996,
+      "text": "{\"type\":\"sdk-import\",\"at\":\"2026-11-26T18:01:09.719Z\",\"elapsedMs\":427.649851}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:09.720Z",
+      "elapsedMs": 506.663544,
+      "text": "{\"type\":\"session-manager\",\"at\":\"2026-11-26T18:01:09.720Z\",\"elapsedMs\":429.02384}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:09.728Z",
+      "elapsedMs": 514.336854,
+      "text": "{\"type\":\"session-configuration\",\"at\":\"2026-11-26T18:01:09.728Z\",\"elapsedMs\":436.64985}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:09.734Z",
+      "elapsedMs": 520.370214,
+      "text": "{\"type\":\"session-create\",\"at\":\"2026-11-26T18:01:09.734Z\",\"elapsedMs\":442.72254100000004}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:09.737Z",
+      "elapsedMs": 523.187468,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:01:09.737Z\",\"elapsedMs\":445.55100899999996,\"event\":{\"type\":\"agent_start\"}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:09.737Z",
+      "elapsedMs": 523.539894,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:01:09.737Z\",\"elapsedMs\":445.89418299999994,\"event\":{\"type\":\"turn_start\"}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:09.737Z",
+      "elapsedMs": 523.736039,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:01:09.737Z\",\"elapsedMs\":446.10657999999995,\"event\":{\"type\":\"message_start\",\"message\":{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-73pnXQ/success/work\\n</cwd>\"},\"timestamp\":1795716069735}}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:09.739Z",
+      "elapsedMs": 525.887966,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:01:09.739Z\",\"elapsedMs\":448.261331,\"event\":{\"type\":\"message_end\",\"message\":{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-73pnXQ/success/work\\n</cwd>\"},\"timestamp\":1795716069735}}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:09.741Z",
+      "elapsedMs": 527.498382,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:01:09.741Z\",\"elapsedMs\":449.883073,\"event\":{\"type\":\"message_start\",\"message\":{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716069735}}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:09.742Z",
+      "elapsedMs": 528.357025,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:01:09.742Z\",\"elapsedMs\":450.72069500000003,\"event\":{\"type\":\"message_end\",\"message\":{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716069735}}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:09.746Z",
+      "elapsedMs": 532.209489,
+      "text": "{\"type\":\"transport-request\",\"at\":\"2026-11-26T18:01:09.746Z\",\"elapsedMs\":454.53702200000004,\"calls\":1}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:09.747Z",
+      "elapsedMs": 533.128453,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:01:09.746Z\",\"elapsedMs\":455.497535,\"event\":{\"type\":\"message_start\",\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:09.747Z",
+      "elapsedMs": 533.303552,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:01:09.747Z\",\"elapsedMs\":455.69550399999997,\"event\":{\"type\":\"message_update\",\"assistantMessageEvent\":{\"type\":\"text_start\",\"contentIndex\":0,\"partial\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}},\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:09.747Z",
+      "elapsedMs": 533.451674,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:01:09.747Z\",\"elapsedMs\":455.84761999999995,\"event\":{\"type\":\"message_update\",\"assistantMessageEvent\":{\"type\":\"text_delta\",\"contentIndex\":0,\"delta\":\"{\\\"version\\\":1,\\\"taskId\",\"partial\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}},\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:09.747Z",
+      "elapsedMs": 533.616411,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:01:09.747Z\",\"elapsedMs\":456.01489399999997,\"event\":{\"type\":\"message_update\",\"assistantMessageEvent\":{\"type\":\"text_delta\",\"contentIndex\":0,\"delta\":\"\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\",\"partial\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}},\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:09.747Z",
+      "elapsedMs": 533.709213,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:01:09.747Z\",\"elapsedMs\":456.10556,\"event\":{\"type\":\"message_update\",\"assistantMessageEvent\":{\"type\":\"text_end\",\"contentIndex\":0,\"content\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\",\"partial\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}},\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:09.747Z",
+      "elapsedMs": 533.787526,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:01:09.747Z\",\"elapsedMs\":456.185054,\"event\":{\"type\":\"message_end\",\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1,\"thinkingLevel\":\"off\"}}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:09.748Z",
+      "elapsedMs": 534.142437,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:01:09.747Z\",\"elapsedMs\":456.421439,\"event\":{\"type\":\"turn_end\",\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1,\"thinkingLevel\":\"off\"},\"toolResults\":[]}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:09.748Z",
+      "elapsedMs": 534.182826,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:01:09.748Z\",\"elapsedMs\":456.606797,\"event\":{\"type\":\"agent_end\",\"messages\":[{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-73pnXQ/success/work\\n</cwd>\"},\"timestamp\":1795716069735},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716069735},{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1,\"thinkingLevel\":\"off\"}],\"willRetry\":false}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:09.748Z",
+      "elapsedMs": 534.711152,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:01:09.748Z\",\"elapsedMs\":457.11369099999996,\"event\":{\"type\":\"agent_settled\",\"aborted\":false}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:09.749Z",
+      "elapsedMs": 535.063999,
+      "text": "{\"type\":\"session-dispose\",\"at\":\"2026-11-26T18:01:09.748Z\",\"elapsedMs\":457.458601}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:09.749Z",
+      "elapsedMs": 535.315038,
+      "text": "{\"type\":\"result\",\"at\":\"2026-11-26T18:01:09.749Z\",\"elapsedMs\":457.63152199999996,\"realSession\":true,\"pid\":32441,\"calls\":1,\"context\":[{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-73pnXQ/success/work\\n</cwd>\"},\"timestamp\":1795716069735},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716069735}],\"before\":[],\"messages\":[{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-73pnXQ/success/work\\n</cwd>\"},\"timestamp\":1795716069735},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716069735},{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1,\"thinkingLevel\":\"off\"}],\"sessionFile\":\"/tmp/gtr-wp02-transport-73pnXQ/success/sessions/2026-11-26T18-01-09-720Z_01a21904-b957-7194-8d0c-417ceb4bd924.jsonl\",\"events\":[{\"type\":\"agent_start\"},{\"type\":\"turn_start\"},{\"type\":\"message_start\",\"message\":{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-73pnXQ/success/work\\n</cwd>\"},\"timestamp\":1795716069735}},{\"type\":\"message_end\",\"message\":{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-73pnXQ/success/work\\n</cwd>\"},\"timestamp\":1795716069735}},{\"type\":\"message_start\",\"message\":{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716069735}},{\"type\":\"message_end\",\"message\":{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716069735}},{\"type\":\"message_start\",\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}},{\"type\":\"message_update\",\"assistantMessageEvent\":{\"type\":\"text_start\",\"contentIndex\":0,\"partial\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}},\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}},{\"type\":\"message_update\",\"assistantMessageEvent\":{\"type\":\"text_delta\",\"contentIndex\":0,\"delta\":\"{\\\"version\\\":1,\\\"taskId\",\"partial\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}},\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}},{\"type\":\"message_update\",\"assistantMessageEvent\":{\"type\":\"text_delta\",\"contentIndex\":0,\"delta\":\"\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\",\"partial\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}},\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}},{\"type\":\"message_update\",\"assistantMessageEvent\":{\"type\":\"text_end\",\"contentIndex\":0,\"content\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\",\"partial\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}},\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1}},{\"type\":\"message_end\",\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1,\"thinkingLevel\":\"off\"}},{\"type\":\"turn_end\",\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1,\"thinkingLevel\":\"off\"},\"toolResults\":[]},{\"type\":\"agent_end\",\"messages\":[{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-73pnXQ/success/work\\n</cwd>\"},\"timestamp\":1795716069735},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716069735},{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1,\"thinkingLevel\":\"off\"}],\"willRetry\":false},{\"type\":\"agent_settled\",\"aborted\":false}],\"deltas\":[\"{\\\"version\\\":1,\\\"taskId\",\"\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"],\"final\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716069746,\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"sum\\\":5}\"}],\"stopReason\":\"stop\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"durationMs\":1,\"thinkingLevel\":\"off\"},\"result\":{\"version\":1,\"taskId\":\"synthetic-1\",\"sum\":5},\"barriers\":[],\"rejected\":0,\"persistedFiles\":1,\"disposed\":true,\"resources\":{\"userCPUTime\":545325,\"systemCPUTime\":128540,\"maxRSS\":148104,\"sharedMemorySize\":0,\"unsharedDataSize\":0,\"unsharedStackSize\":0,\"minorPageFault\":26089,\"majorPageFault\":0,\"swappedOut\":0,\"fsRead\":0,\"fsWrite\":16,\"ipcSent\":0,\"ipcReceived\":0,\"signalsCount\":0,\"voluntaryContextSwitches\":829,\"involuntaryContextSwitches\":9}}\n"
+    },
+    {
+      "event": "exit",
+      "at": "2026-11-26T18:01:09.760Z",
+      "elapsedMs": 546.624092,
+      "code": 0,
+      "signal": null
+    },
+    {
+      "event": "close",
+      "at": "2026-11-26T18:01:09.760Z",
+      "elapsedMs": 546.646582,
+      "code": 0,
+      "signal": null
+    }
+  ],
+  "outputLimited": false,
+  "drainIncomplete": false,
+  "endedAt": "2026-11-26T18:01:09.760Z",
+  "durationMs": 546.723672
+}

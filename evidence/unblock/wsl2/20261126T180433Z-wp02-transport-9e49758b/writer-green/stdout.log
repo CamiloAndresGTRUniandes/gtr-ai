@@ -1,0 +1,13 @@
+✔ structured request, delta/final lifecycle and durable separate-process resume (977.386415ms)
+✔ thrown transport failure propagates through real runtime (488.534976ms)
+✔ in-band transport failure propagates through real runtime (476.811557ms)
+✔ abort after observable stream barrier reaches transport signal and settles (507.318394ms)
+✔ invalid task and invalid structured result are rejected without acceptance (494.793667ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2993.515981

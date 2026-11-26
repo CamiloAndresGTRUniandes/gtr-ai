@@ -1,0 +1,1 @@
+{"source": "revision-green/wrapper/command", "bytes_sha256": "dc5d8be371cd6d4748bd5d99e0a0980b000b81e63e021990b79395efa33e6f19", "utf8": "env -i PATH=/usr/bin:/bin timeout 60s unshare -Urn node spikes/core-runtime-validation/platform/experiments/wp02-transport/run.mjs "}

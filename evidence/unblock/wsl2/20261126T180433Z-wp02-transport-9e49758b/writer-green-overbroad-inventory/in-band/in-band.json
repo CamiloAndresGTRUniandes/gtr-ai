@@ -1,0 +1,260 @@
+{
+  "inputs": {
+    "cycle": "core-runtime-validation",
+    "sourceRevision": "2e2f5a4e2ed103f75bd8a7ba378ac1526529ace9",
+    "sourceStatus": "?? ./\n?? ../wp03-recovery/",
+    "sources": {
+      "README.md": "a598af95d5405ccd22ee4a5f4c579dc8d461ad18e386e536d799ffd115aed8a3",
+      "child.mjs": "b459527a16c13c59230f0cbee6cf2610cd998d9c41f7de44b28c6972fd0ea39a",
+      "contract.test.mjs": "2393cfd1a02a9d3d9fb73939eab701f596ad2e59ced38c97faf5fa217aa3ee53",
+      "run.mjs": "6d09ac058b1c13c050c81005597fbccc0913aadc7b75588981697a3b29bcb134",
+      "transport.mjs": "6acff2440509989c6575fb803c7a0d974a8a839656cf5e70fae469ccca774ef9",
+      "../wp02-diagnostics/supervisor.mjs": "40c6a6b4b30841c74fbf920eacf8827679faa0fb05a84dfd547a242350625dd7"
+    },
+    "lockSha256": "784b2200236df8f7f00a4caf439b48db29a528821b4be6128141d55d47929455",
+    "manifestSha256": "fdd4e21b1629985fbe9bd96c3575516176781d485d6d8309fbfa62da1c66c677",
+    "installed": {
+      "@earendil-works/pi-coding-agent": "1.6.1",
+      "@langchain/core": "1.5.1",
+      "@langchain/langgraph": "1.7.5",
+      "@langchain/langgraph-checkpoint-sqlite": "1.1.1",
+      "better-sqlite3": "12.11.1",
+      "sqlite-vec": "0.1.9",
+      "zod": "4.6.7",
+      "@types/node": "24.19.4",
+      "typescript": "7.0.2",
+      "pnpm": "12.23.0"
+    },
+    "workspace": "/tmp/gtr-wp02-transport-fMeyK1",
+    "fixture": "/tmp/gtr-crv-wp01.aATgmHbk/frozen",
+    "filesystemType": 61267,
+    "node": "v24.22.3",
+    "versions": {
+      "node": "24.22.3",
+      "acorn": "8.18.0",
+      "ada": "4.0.0",
+      "amaro": "1.1.11",
+      "ares": "1.34.9",
+      "brotli": "1.2.1",
+      "cldr": "48.0",
+      "icu": "78.3",
+      "llhttp": "9.4.4",
+      "merve": "1.2.2",
+      "modules": "137",
+      "napi": "10",
+      "nbytes": "0.1.4",
+      "ncrypto": "0.0.1",
+      "nghttp2": "1.70.0",
+      "nghttp3": "",
+      "ngtcp2": "",
+      "openssl": "3.5.9",
+      "simdjson": "4.6.11",
+      "simdutf": "6.4.0",
+      "sqlite": "3.54.1",
+      "tz": "2026e",
+      "undici": "7.30.2",
+      "unicode": "17.0",
+      "uv": "1.52.1",
+      "uvwasi": "0.0.23",
+      "v8": "13.6.233.17-node.63",
+      "zlib": "1.3.2.1-motley-285e94b",
+      "zstd": "1.5.7"
+    },
+    "os": {
+      "release": "6.6.114.1-microsoft-standard-WSL2",
+      "platform": "linux",
+      "arch": "x64"
+    },
+    "networkNamespace": "net:[4026532233]",
+    "command": [
+      "env",
+      "-i",
+      "PATH=/usr/bin:/bin",
+      "timeout",
+      "60s",
+      "unshare",
+      "-Urn",
+      "node",
+      "<checkout>/spikes/core-runtime-validation/platform/experiments/wp02-transport/run.mjs"
+    ]
+  },
+  "command": [
+    "/usr/bin/node",
+    "/tmp/gtr-wp02-transport-fMeyK1/child.mjs",
+    "in-band",
+    "/tmp/gtr-wp02-transport-fMeyK1/in-band/sessions"
+  ],
+  "env": {
+    "PATH": "/usr/bin:/bin",
+    "HOME": "/tmp/gtr-wp02-transport-fMeyK1/in-band/home",
+    "PI_CODING_AGENT_DIR": "/tmp/gtr-wp02-transport-fMeyK1/in-band/app",
+    "XDG_CONFIG_HOME": "/tmp/gtr-wp02-transport-fMeyK1/in-band/config",
+    "XDG_CACHE_HOME": "/tmp/gtr-wp02-transport-fMeyK1/in-band/cache",
+    "PI_OFFLINE": "1"
+  },
+  "startedAt": "2026-11-26T18:02:53.032Z",
+  "stdout": "{\"type\":\"node-startup\",\"at\":\"2026-11-26T18:02:53.053Z\",\"elapsedMs\":0.3559630000000027}\n{\"type\":\"package-resolution\",\"at\":\"2026-11-26T18:02:53.055Z\",\"elapsedMs\":2.2248909999999995,\"resolved\":\"file:///tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/@earendil-works/pi-coding-agent/dist/index.js\"}\n{\"type\":\"sdk-import\",\"at\":\"2026-11-26T18:02:53.441Z\",\"elapsedMs\":388.301099}\n{\"type\":\"transport-import\",\"at\":\"2026-11-26T18:02:53.471Z\",\"elapsedMs\":417.777312}\n{\"type\":\"session-manager\",\"at\":\"2026-11-26T18:02:53.472Z\",\"elapsedMs\":419.125258}\n{\"type\":\"session-configuration\",\"at\":\"2026-11-26T18:02:53.479Z\",\"elapsedMs\":426.428973}\n{\"type\":\"session-create\",\"at\":\"2026-11-26T18:02:53.485Z\",\"elapsedMs\":432.190522}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:02:53.488Z\",\"elapsedMs\":434.954795,\"event\":{\"type\":\"agent_start\"}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:02:53.488Z\",\"elapsedMs\":435.32744,\"event\":{\"type\":\"turn_start\"}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:02:53.488Z\",\"elapsedMs\":435.4987,\"event\":{\"type\":\"message_start\",\"message\":{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-fMeyK1/in-band/work\\n</cwd>\"},\"timestamp\":1795716173487}}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:02:53.490Z\",\"elapsedMs\":437.480034,\"event\":{\"type\":\"message_end\",\"message\":{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-fMeyK1/in-band/work\\n</cwd>\"},\"timestamp\":1795716173487}}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:02:53.492Z\",\"elapsedMs\":439.027155,\"event\":{\"type\":\"message_start\",\"message\":{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716173486}}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:02:53.493Z\",\"elapsedMs\":439.860243,\"event\":{\"type\":\"message_end\",\"message\":{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716173486}}}\n{\"type\":\"transport-request\",\"at\":\"2026-11-26T18:02:53.496Z\",\"elapsedMs\":443.26291,\"calls\":1}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:02:53.497Z\",\"elapsedMs\":443.717895,\"event\":{\"type\":\"message_start\",\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716173496,\"content\":[],\"stopReason\":\"error\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"errorMessage\":\"synthetic in-band failure\",\"durationMs\":0}}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:02:53.497Z\",\"elapsedMs\":443.867621,\"event\":{\"type\":\"message_end\",\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716173496,\"content\":[],\"stopReason\":\"error\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"errorMessage\":\"synthetic in-band failure\",\"durationMs\":0,\"thinkingLevel\":\"off\"}}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:02:53.497Z\",\"elapsedMs\":444.269878,\"event\":{\"type\":\"turn_end\",\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716173496,\"content\":[],\"stopReason\":\"error\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"errorMessage\":\"synthetic in-band failure\",\"durationMs\":0,\"thinkingLevel\":\"off\"},\"toolResults\":[]}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:02:53.497Z\",\"elapsedMs\":444.461941,\"event\":{\"type\":\"agent_end\",\"messages\":[{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-fMeyK1/in-band/work\\n</cwd>\"},\"timestamp\":1795716173487},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716173486},{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716173496,\"content\":[],\"stopReason\":\"error\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"errorMessage\":\"synthetic in-band failure\",\"durationMs\":0,\"thinkingLevel\":\"off\"}],\"willRetry\":false}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:02:53.499Z\",\"elapsedMs\":446.274688,\"event\":{\"type\":\"agent_settled\",\"aborted\":false}}\n{\"type\":\"session-dispose\",\"at\":\"2026-11-26T18:02:53.500Z\",\"elapsedMs\":446.661065}\n{\"type\":\"result\",\"at\":\"2026-11-26T18:02:53.500Z\",\"elapsedMs\":446.850692,\"realSession\":true,\"pid\":33748,\"calls\":1,\"context\":[{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-fMeyK1/in-band/work\\n</cwd>\"},\"timestamp\":1795716173487},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716173486}],\"before\":[],\"messages\":[{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-fMeyK1/in-band/work\\n</cwd>\"},\"timestamp\":1795716173487},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716173486},{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716173496,\"content\":[],\"stopReason\":\"error\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"errorMessage\":\"synthetic in-band failure\",\"durationMs\":0,\"thinkingLevel\":\"off\"}],\"sessionFile\":\"/tmp/gtr-wp02-transport-fMeyK1/in-band/sessions/2026-11-26T18-02-53-472Z_01a21906-4e9f-75ac-ba1f-251047d7b3ce.jsonl\",\"events\":[{\"type\":\"agent_start\"},{\"type\":\"turn_start\"},{\"type\":\"message_start\",\"message\":{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-fMeyK1/in-band/work\\n</cwd>\"},\"timestamp\":1795716173487}},{\"type\":\"message_end\",\"message\":{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-fMeyK1/in-band/work\\n</cwd>\"},\"timestamp\":1795716173487}},{\"type\":\"message_start\",\"message\":{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716173486}},{\"type\":\"message_end\",\"message\":{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716173486}},{\"type\":\"message_start\",\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716173496,\"content\":[],\"stopReason\":\"error\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"errorMessage\":\"synthetic in-band failure\",\"durationMs\":0}},{\"type\":\"message_end\",\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716173496,\"content\":[],\"stopReason\":\"error\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"errorMessage\":\"synthetic in-band failure\",\"durationMs\":0,\"thinkingLevel\":\"off\"}},{\"type\":\"turn_end\",\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716173496,\"content\":[],\"stopReason\":\"error\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"errorMessage\":\"synthetic in-band failure\",\"durationMs\":0,\"thinkingLevel\":\"off\"},\"toolResults\":[]},{\"type\":\"agent_end\",\"messages\":[{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-fMeyK1/in-band/work\\n</cwd>\"},\"timestamp\":1795716173487},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716173486},{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716173496,\"content\":[],\"stopReason\":\"error\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"errorMessage\":\"synthetic in-band failure\",\"durationMs\":0,\"thinkingLevel\":\"off\"}],\"willRetry\":false},{\"type\":\"agent_settled\",\"aborted\":false}],\"deltas\":[],\"final\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716173496,\"content\":[],\"stopReason\":\"error\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"errorMessage\":\"synthetic in-band failure\",\"durationMs\":0,\"thinkingLevel\":\"off\"},\"result\":null,\"barriers\":[],\"rejected\":0,\"persistedFiles\":1,\"disposed\":true,\"resources\":{\"userCPUTime\":518498,\"systemCPUTime\":67803,\"maxRSS\":150172,\"sharedMemorySize\":0,\"unsharedDataSize\":0,\"unsharedStackSize\":0,\"minorPageFault\":26837,\"majorPageFault\":0,\"swappedOut\":0,\"fsRead\":0,\"fsWrite\":16,\"ipcSent\":0,\"ipcReceived\":0,\"signalsCount\":0,\"voluntaryContextSwitches\":797,\"involuntaryContextSwitches\":7}}\n",
+  "stderr": "",
+  "exitCode": 0,
+  "signal": null,
+  "timedOut": false,
+  "spawnError": null,
+  "signalsSent": [],
+  "observations": [
+    {
+      "event": "node-startup-before",
+      "at": "2026-11-26T18:02:53.032Z",
+      "elapsedMs": 0.013033000000177708
+    },
+    {
+      "event": "spawn",
+      "at": "2026-11-26T18:02:53.034Z",
+      "elapsedMs": 1.2156360000001314,
+      "pid": 33748
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:02:53.054Z",
+      "elapsedMs": 21.081959000000097,
+      "text": "{\"type\":\"node-startup\",\"at\":\"2026-11-26T18:02:53.053Z\",\"elapsedMs\":0.3559630000000027}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:02:53.055Z",
+      "elapsedMs": 22.891046000000188,
+      "text": "{\"type\":\"package-resolution\",\"at\":\"2026-11-26T18:02:53.055Z\",\"elapsedMs\":2.2248909999999995,\"resolved\":\"file:///tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/@earendil-works/pi-coding-agent/dist/index.js\"}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:02:53.441Z",
+      "elapsedMs": 409.02552400000013,
+      "text": "{\"type\":\"sdk-import\",\"at\":\"2026-11-26T18:02:53.441Z\",\"elapsedMs\":388.301099}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:02:53.471Z",
+      "elapsedMs": 438.4798290000001,
+      "text": "{\"type\":\"transport-import\",\"at\":\"2026-11-26T18:02:53.471Z\",\"elapsedMs\":417.777312}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:02:53.472Z",
+      "elapsedMs": 439.75268000000005,
+      "text": "{\"type\":\"session-manager\",\"at\":\"2026-11-26T18:02:53.472Z\",\"elapsedMs\":419.125258}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:02:53.480Z",
+      "elapsedMs": 447.05446300000017,
+      "text": "{\"type\":\"session-configuration\",\"at\":\"2026-11-26T18:02:53.479Z\",\"elapsedMs\":426.428973}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:02:53.485Z",
+      "elapsedMs": 452.84206200000017,
+      "text": "{\"type\":\"session-create\",\"at\":\"2026-11-26T18:02:53.485Z\",\"elapsedMs\":432.190522}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:02:53.488Z",
+      "elapsedMs": 455.565022,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:02:53.488Z\",\"elapsedMs\":434.954795,\"event\":{\"type\":\"agent_start\"}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:02:53.488Z",
+      "elapsedMs": 455.9256680000001,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:02:53.488Z\",\"elapsedMs\":435.32744,\"event\":{\"type\":\"turn_start\"}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:02:53.489Z",
+      "elapsedMs": 456.1026360000001,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:02:53.488Z\",\"elapsedMs\":435.4987,\"event\":{\"type\":\"message_start\",\"message\":{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-fMeyK1/in-band/work\\n</cwd>\"},\"timestamp\":1795716173487}}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:02:53.491Z",
+      "elapsedMs": 458.0773610000001,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:02:53.490Z\",\"elapsedMs\":437.480034,\"event\":{\"type\":\"message_end\",\"message\":{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-fMeyK1/in-band/work\\n</cwd>\"},\"timestamp\":1795716173487}}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:02:53.492Z",
+      "elapsedMs": 459.6229500000002,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:02:53.492Z\",\"elapsedMs\":439.027155,\"event\":{\"type\":\"message_start\",\"message\":{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716173486}}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:02:53.493Z",
+      "elapsedMs": 460.45823300000006,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:02:53.493Z\",\"elapsedMs\":439.860243,\"event\":{\"type\":\"message_end\",\"message\":{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716173486}}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:02:53.496Z",
+      "elapsedMs": 463.8698780000002,
+      "text": "{\"type\":\"transport-request\",\"at\":\"2026-11-26T18:02:53.496Z\",\"elapsedMs\":443.26291,\"calls\":1}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:02:53.497Z",
+      "elapsedMs": 464.3163320000001,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:02:53.497Z\",\"elapsedMs\":443.717895,\"event\":{\"type\":\"message_start\",\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716173496,\"content\":[],\"stopReason\":\"error\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"errorMessage\":\"synthetic in-band failure\",\"durationMs\":0}}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:02:53.497Z",
+      "elapsedMs": 464.45949100000007,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:02:53.497Z\",\"elapsedMs\":443.867621,\"event\":{\"type\":\"message_end\",\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716173496,\"content\":[],\"stopReason\":\"error\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"errorMessage\":\"synthetic in-band failure\",\"durationMs\":0,\"thinkingLevel\":\"off\"}}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:02:53.497Z",
+      "elapsedMs": 464.872566,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:02:53.497Z\",\"elapsedMs\":444.269878,\"event\":{\"type\":\"turn_end\",\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716173496,\"content\":[],\"stopReason\":\"error\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"errorMessage\":\"synthetic in-band failure\",\"durationMs\":0,\"thinkingLevel\":\"off\"},\"toolResults\":[]}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:02:53.498Z",
+      "elapsedMs": 465.07117100000005,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:02:53.497Z\",\"elapsedMs\":444.461941,\"event\":{\"type\":\"agent_end\",\"messages\":[{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-fMeyK1/in-band/work\\n</cwd>\"},\"timestamp\":1795716173487},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716173486},{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716173496,\"content\":[],\"stopReason\":\"error\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"errorMessage\":\"synthetic in-band failure\",\"durationMs\":0,\"thinkingLevel\":\"off\"}],\"willRetry\":false}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:02:53.499Z",
+      "elapsedMs": 466.892695,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:02:53.499Z\",\"elapsedMs\":446.274688,\"event\":{\"type\":\"agent_settled\",\"aborted\":false}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:02:53.500Z",
+      "elapsedMs": 467.35941300000013,
+      "text": "{\"type\":\"session-dispose\",\"at\":\"2026-11-26T18:02:53.500Z\",\"elapsedMs\":446.661065}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:02:53.500Z",
+      "elapsedMs": 467.45449900000017,
+      "text": "{\"type\":\"result\",\"at\":\"2026-11-26T18:02:53.500Z\",\"elapsedMs\":446.850692,\"realSession\":true,\"pid\":33748,\"calls\":1,\"context\":[{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-fMeyK1/in-band/work\\n</cwd>\"},\"timestamp\":1795716173487},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716173486}],\"before\":[],\"messages\":[{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-fMeyK1/in-band/work\\n</cwd>\"},\"timestamp\":1795716173487},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716173486},{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716173496,\"content\":[],\"stopReason\":\"error\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"errorMessage\":\"synthetic in-band failure\",\"durationMs\":0,\"thinkingLevel\":\"off\"}],\"sessionFile\":\"/tmp/gtr-wp02-transport-fMeyK1/in-band/sessions/2026-11-26T18-02-53-472Z_01a21906-4e9f-75ac-ba1f-251047d7b3ce.jsonl\",\"events\":[{\"type\":\"agent_start\"},{\"type\":\"turn_start\"},{\"type\":\"message_start\",\"message\":{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-fMeyK1/in-band/work\\n</cwd>\"},\"timestamp\":1795716173487}},{\"type\":\"message_end\",\"message\":{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-fMeyK1/in-band/work\\n</cwd>\"},\"timestamp\":1795716173487}},{\"type\":\"message_start\",\"message\":{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716173486}},{\"type\":\"message_end\",\"message\":{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716173486}},{\"type\":\"message_start\",\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716173496,\"content\":[],\"stopReason\":\"error\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"errorMessage\":\"synthetic in-band failure\",\"durationMs\":0}},{\"type\":\"message_end\",\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716173496,\"content\":[],\"stopReason\":\"error\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"errorMessage\":\"synthetic in-band failure\",\"durationMs\":0,\"thinkingLevel\":\"off\"}},{\"type\":\"turn_end\",\"message\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716173496,\"content\":[],\"stopReason\":\"error\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"errorMessage\":\"synthetic in-band failure\",\"durationMs\":0,\"thinkingLevel\":\"off\"},\"toolResults\":[]},{\"type\":\"agent_end\",\"messages\":[{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic structured sum experiment. No tools or external services.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-transport-fMeyK1/in-band/work\\n</cwd>\"},\"timestamp\":1795716173487},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"taskId\\\":\\\"synthetic-1\\\",\\\"operation\\\":\\\"sum\\\",\\\"operands\\\":[2,3]}\"}],\"timestamp\":1795716173486},{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716173496,\"content\":[],\"stopReason\":\"error\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"errorMessage\":\"synthetic in-band failure\",\"durationMs\":0,\"thinkingLevel\":\"off\"}],\"willRetry\":false},{\"type\":\"agent_settled\",\"aborted\":false}],\"deltas\":[],\"final\":{\"role\":\"assistant\",\"api\":\"synthetic-local\",\"provider\":\"synthetic\",\"model\":\"sum\",\"timestamp\":1795716173496,\"content\":[],\"stopReason\":\"error\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"errorMessage\":\"synthetic in-band failure\",\"durationMs\":0,\"thinkingLevel\":\"off\"},\"result\":null,\"barriers\":[],\"rejected\":0,\"persistedFiles\":1,\"disposed\":true,\"resources\":{\"userCPUTime\":518498,\"systemCPUTime\":67803,\"maxRSS\":150172,\"sharedMemorySize\":0,\"unsharedDataSize\":0,\"unsharedStackSize\":0,\"minorPageFault\":26837,\"majorPageFault\":0,\"swappedOut\":0,\"fsRead\":0,\"fsWrite\":16,\"ipcSent\":0,\"ipcReceived\":0,\"signalsCount\":0,\"voluntaryContextSwitches\":797,\"involuntaryContextSwitches\":7}}\n"
+    },
+    {
+      "event": "exit",
+      "at": "2026-11-26T18:02:53.511Z",
+      "elapsedMs": 479.0243750000002,
+      "code": 0,
+      "signal": null
+    },
+    {
+      "event": "close",
+      "at": "2026-11-26T18:02:53.512Z",
+      "elapsedMs": 479.0399980000002,
+      "code": 0,
+      "signal": null
+    }
+  ],
+  "outputLimited": false,
+  "drainIncomplete": false,
+  "endedAt": "2026-11-26T18:02:53.512Z",
+  "durationMs": 479.06365900000014
+}

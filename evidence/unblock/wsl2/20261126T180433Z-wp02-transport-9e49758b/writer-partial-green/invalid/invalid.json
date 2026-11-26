@@ -1,0 +1,181 @@
+{
+  "inputs": {
+    "cycle": "core-runtime-validation",
+    "sourceRevision": "ab399dd5934f6ca50045efa2b6e6355b8ec33ab2",
+    "sourceStatus": "?? ./\n?? ../wp03-recovery/\n?? ../wp04-approval/",
+    "sources": {
+      "child.mjs": "c903476a0b72b819a7ae2343f3e4c4b86c6d4aa8654f2eaf20b8105524ef43ae",
+      "contract.test.mjs": "2393cfd1a02a9d3d9fb73939eab701f596ad2e59ced38c97faf5fa217aa3ee53",
+      "run.mjs": "6d09ac058b1c13c050c81005597fbccc0913aadc7b75588981697a3b29bcb134",
+      "transport.mjs": "6acff2440509989c6575fb803c7a0d974a8a839656cf5e70fae469ccca774ef9",
+      "../wp02-diagnostics/supervisor.mjs": "40c6a6b4b30841c74fbf920eacf8827679faa0fb05a84dfd547a242350625dd7"
+    },
+    "lockSha256": "784b2200236df8f7f00a4caf439b48db29a528821b4be6128141d55d47929455",
+    "manifestSha256": "fdd4e21b1629985fbe9bd96c3575516176781d485d6d8309fbfa62da1c66c677",
+    "installed": {
+      "@earendil-works/pi-coding-agent": "1.6.1",
+      "@langchain/core": "1.5.1",
+      "@langchain/langgraph": "1.7.5",
+      "@langchain/langgraph-checkpoint-sqlite": "1.1.1",
+      "better-sqlite3": "12.11.1",
+      "sqlite-vec": "0.1.9",
+      "zod": "4.6.7",
+      "@types/node": "24.19.4",
+      "typescript": "7.0.2",
+      "pnpm": "12.23.0"
+    },
+    "workspace": "/tmp/gtr-wp02-transport-73pnXQ",
+    "fixture": "/tmp/gtr-crv-wp01.aATgmHbk/frozen",
+    "filesystemType": 61267,
+    "node": "v24.22.3",
+    "versions": {
+      "node": "24.22.3",
+      "acorn": "8.18.0",
+      "ada": "4.0.0",
+      "amaro": "1.1.11",
+      "ares": "1.34.9",
+      "brotli": "1.2.1",
+      "cldr": "48.0",
+      "icu": "78.3",
+      "llhttp": "9.4.4",
+      "merve": "1.2.2",
+      "modules": "137",
+      "napi": "10",
+      "nbytes": "0.1.4",
+      "ncrypto": "0.0.1",
+      "nghttp2": "1.70.0",
+      "nghttp3": "",
+      "ngtcp2": "",
+      "openssl": "3.5.9",
+      "simdjson": "4.6.11",
+      "simdutf": "6.4.0",
+      "sqlite": "3.54.1",
+      "tz": "2026e",
+      "undici": "7.30.2",
+      "unicode": "17.0",
+      "uv": "1.52.1",
+      "uvwasi": "0.0.23",
+      "v8": "13.6.233.17-node.63",
+      "zlib": "1.3.2.1-motley-285e94b",
+      "zstd": "1.5.7"
+    },
+    "os": {
+      "release": "6.6.114.1-microsoft-standard-WSL2",
+      "platform": "linux",
+      "arch": "x64"
+    },
+    "networkNamespace": "net:[4026532233]",
+    "command": [
+      "env",
+      "-i",
+      "PATH=/usr/bin:/bin",
+      "timeout",
+      "60s",
+      "unshare",
+      "-Urn",
+      "node",
+      "<checkout>/spikes/core-runtime-validation/platform/experiments/wp02-transport/run.mjs"
+    ]
+  },
+  "command": [
+    "/usr/bin/node",
+    "/tmp/gtr-wp02-transport-73pnXQ/child.mjs",
+    "invalid",
+    "/tmp/gtr-wp02-transport-73pnXQ/invalid/sessions"
+  ],
+  "env": {
+    "PATH": "/usr/bin:/bin",
+    "HOME": "/tmp/gtr-wp02-transport-73pnXQ/invalid/home",
+    "PI_CODING_AGENT_DIR": "/tmp/gtr-wp02-transport-73pnXQ/invalid/app",
+    "XDG_CONFIG_HOME": "/tmp/gtr-wp02-transport-73pnXQ/invalid/config",
+    "XDG_CACHE_HOME": "/tmp/gtr-wp02-transport-73pnXQ/invalid/cache",
+    "PI_OFFLINE": "1"
+  },
+  "startedAt": "2026-11-26T18:01:11.681Z",
+  "stdout": "{\"type\":\"node-startup\",\"at\":\"2026-11-26T18:01:11.761Z\",\"elapsedMs\":0.29875099999999577}\n{\"type\":\"package-resolution\",\"at\":\"2026-11-26T18:01:11.762Z\",\"elapsedMs\":1.3510789999999986,\"resolved\":\"file:///tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/@earendil-works/pi-coding-agent/dist/index.js\"}\n{\"type\":\"sdk-import\",\"at\":\"2026-11-26T18:01:12.127Z\",\"elapsedMs\":365.986914}\n{\"type\":\"session-manager\",\"at\":\"2026-11-26T18:01:12.128Z\",\"elapsedMs\":367.358862}\n{\"type\":\"session-configuration\",\"at\":\"2026-11-26T18:01:12.135Z\",\"elapsedMs\":374.64860300000004}\n{\"type\":\"session-create\",\"at\":\"2026-11-26T18:01:12.141Z\",\"elapsedMs\":380.202904}\n{\"type\":\"session-dispose\",\"at\":\"2026-11-26T18:01:12.142Z\",\"elapsedMs\":381.15695300000004}\n{\"type\":\"result\",\"at\":\"2026-11-26T18:01:12.142Z\",\"elapsedMs\":381.341808,\"realSession\":true,\"pid\":32504,\"calls\":0,\"before\":[],\"messages\":[],\"sessionFile\":\"/tmp/gtr-wp02-transport-73pnXQ/invalid/sessions/2026-11-26T18-01-12-128Z_01a21904-c2bf-77ea-806e-e5ffbb9b7436.jsonl\",\"events\":[],\"deltas\":[],\"final\":null,\"result\":null,\"barriers\":[],\"rejected\":2,\"persistedFiles\":0,\"disposed\":true,\"resources\":{\"userCPUTime\":491526,\"systemCPUTime\":91446,\"maxRSS\":144284,\"sharedMemorySize\":0,\"unsharedDataSize\":0,\"unsharedStackSize\":0,\"minorPageFault\":25180,\"majorPageFault\":0,\"swappedOut\":0,\"fsRead\":0,\"fsWrite\":8,\"ipcSent\":0,\"ipcReceived\":0,\"signalsCount\":0,\"voluntaryContextSwitches\":779,\"involuntaryContextSwitches\":14}}\n",
+  "stderr": "",
+  "exitCode": 0,
+  "signal": null,
+  "timedOut": false,
+  "spawnError": null,
+  "signalsSent": [],
+  "observations": [
+    {
+      "event": "node-startup-before",
+      "at": "2026-11-26T18:01:11.681Z",
+      "elapsedMs": 0.013829999999870779
+    },
+    {
+      "event": "spawn",
+      "at": "2026-11-26T18:01:11.683Z",
+      "elapsedMs": 1.413817999999992,
+      "pid": 32504
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:11.761Z",
+      "elapsedMs": 80.10901999999987,
+      "text": "{\"type\":\"node-startup\",\"at\":\"2026-11-26T18:01:11.761Z\",\"elapsedMs\":0.29875099999999577}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:11.762Z",
+      "elapsedMs": 81.05470999999989,
+      "text": "{\"type\":\"package-resolution\",\"at\":\"2026-11-26T18:01:11.762Z\",\"elapsedMs\":1.3510789999999986,\"resolved\":\"file:///tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/@earendil-works/pi-coding-agent/dist/index.js\"}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:12.127Z",
+      "elapsedMs": 445.762608,
+      "text": "{\"type\":\"sdk-import\",\"at\":\"2026-11-26T18:01:12.127Z\",\"elapsedMs\":365.986914}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:12.128Z",
+      "elapsedMs": 447.03834800000004,
+      "text": "{\"type\":\"session-manager\",\"at\":\"2026-11-26T18:01:12.128Z\",\"elapsedMs\":367.358862}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:12.135Z",
+      "elapsedMs": 454.34844299999986,
+      "text": "{\"type\":\"session-configuration\",\"at\":\"2026-11-26T18:01:12.135Z\",\"elapsedMs\":374.64860300000004}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:12.141Z",
+      "elapsedMs": 459.90767700000015,
+      "text": "{\"type\":\"session-create\",\"at\":\"2026-11-26T18:01:12.141Z\",\"elapsedMs\":380.202904}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:12.142Z",
+      "elapsedMs": 460.8002059999999,
+      "text": "{\"type\":\"session-dispose\",\"at\":\"2026-11-26T18:01:12.142Z\",\"elapsedMs\":381.15695300000004}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:01:12.142Z",
+      "elapsedMs": 461.012381,
+      "text": "{\"type\":\"result\",\"at\":\"2026-11-26T18:01:12.142Z\",\"elapsedMs\":381.341808,\"realSession\":true,\"pid\":32504,\"calls\":0,\"before\":[],\"messages\":[],\"sessionFile\":\"/tmp/gtr-wp02-transport-73pnXQ/invalid/sessions/2026-11-26T18-01-12-128Z_01a21904-c2bf-77ea-806e-e5ffbb9b7436.jsonl\",\"events\":[],\"deltas\":[],\"final\":null,\"result\":null,\"barriers\":[],\"rejected\":2,\"persistedFiles\":0,\"disposed\":true,\"resources\":{\"userCPUTime\":491526,\"systemCPUTime\":91446,\"maxRSS\":144284,\"sharedMemorySize\":0,\"unsharedDataSize\":0,\"unsharedStackSize\":0,\"minorPageFault\":25180,\"majorPageFault\":0,\"swappedOut\":0,\"fsRead\":0,\"fsWrite\":8,\"ipcSent\":0,\"ipcReceived\":0,\"signalsCount\":0,\"voluntaryContextSwitches\":779,\"involuntaryContextSwitches\":14}}\n"
+    },
+    {
+      "event": "exit",
+      "at": "2026-11-26T18:01:12.160Z",
+      "elapsedMs": 478.609414,
+      "code": 0,
+      "signal": null
+    },
+    {
+      "event": "close",
+      "at": "2026-11-26T18:01:12.160Z",
+      "elapsedMs": 478.617264,
+      "code": 0,
+      "signal": null
+    }
+  ],
+  "outputLimited": false,
+  "drainIncomplete": false,
+  "endedAt": "2026-11-26T18:01:12.160Z",
+  "durationMs": 478.66468299999997
+}

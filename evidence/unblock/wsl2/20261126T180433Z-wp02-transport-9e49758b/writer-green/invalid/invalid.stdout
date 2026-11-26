@@ -1,0 +1,9 @@
+{"type":"node-startup","at":"2026-11-26T18:03:30.972Z","elapsedMs":0.30181200000000175}
+{"type":"package-resolution","at":"2026-11-26T18:03:30.974Z","elapsedMs":1.959232,"resolved":"file:///tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/@earendil-works/pi-coding-agent/dist/index.js"}
+{"type":"sdk-import","at":"2026-11-26T18:03:31.387Z","elapsedMs":414.628006}
+{"type":"transport-import","at":"2026-11-26T18:03:31.414Z","elapsedMs":441.506946}
+{"type":"session-manager","at":"2026-11-26T18:03:31.415Z","elapsedMs":442.59301800000003}
+{"type":"session-configuration","at":"2026-11-26T18:03:31.421Z","elapsedMs":449.09900600000003}
+{"type":"session-create","at":"2026-11-26T18:03:31.426Z","elapsedMs":453.71443400000004}
+{"type":"session-dispose","at":"2026-11-26T18:03:31.427Z","elapsedMs":454.407009}
+{"type":"result","at":"2026-11-26T18:03:31.427Z","elapsedMs":454.596917,"realSession":true,"pid":34335,"calls":0,"before":[],"messages":[],"sessionFile":"/tmp/gtr-wp02-transport-JYkbdm/invalid/sessions/2026-11-26T18-03-31-415Z_01a21906-e2d6-7644-8e5b-fb1ed025860a.jsonl","events":[],"deltas":[],"final":null,"result":null,"barriers":[],"rejected":2,"persistedFiles":0,"disposed":true,"resources":{"userCPUTime":509718,"systemCPUTime":84953,"maxRSS":143368,"sharedMemorySize":0,"unsharedDataSize":0,"unsharedStackSize":0,"minorPageFault":25051,"majorPageFault":0,"swappedOut":0,"fsRead":0,"fsWrite":8,"ipcSent":0,"ipcReceived":0,"signalsCount":0,"voluntaryContextSwitches":784,"involuntaryContextSwitches":9}}

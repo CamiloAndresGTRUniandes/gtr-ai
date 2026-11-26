@@ -1,0 +1,9 @@
+{"type":"node-startup","at":"2026-11-26T18:02:54.013Z","elapsedMs":0.30206299999999686}
+{"type":"package-resolution","at":"2026-11-26T18:02:54.015Z","elapsedMs":1.9769649999999999,"resolved":"file:///tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/@earendil-works/pi-coding-agent/dist/index.js"}
+{"type":"sdk-import","at":"2026-11-26T18:02:54.434Z","elapsedMs":420.825396}
+{"type":"transport-import","at":"2026-11-26T18:02:54.464Z","elapsedMs":450.64016}
+{"type":"session-manager","at":"2026-11-26T18:02:54.465Z","elapsedMs":451.709919}
+{"type":"session-configuration","at":"2026-11-26T18:02:54.471Z","elapsedMs":457.884055}
+{"type":"session-create","at":"2026-11-26T18:02:54.476Z","elapsedMs":462.638522}
+{"type":"session-dispose","at":"2026-11-26T18:02:54.476Z","elapsedMs":463.297915}
+{"type":"result","at":"2026-11-26T18:02:54.476Z","elapsedMs":463.482135,"realSession":true,"pid":33775,"calls":0,"before":[],"messages":[],"sessionFile":"/tmp/gtr-wp02-transport-fMeyK1/invalid/sessions/2026-11-26T18-02-54-465Z_01a21906-5280-7459-be13-3491c0c27920.jsonl","events":[],"deltas":[],"final":null,"result":null,"barriers":[],"rejected":2,"persistedFiles":0,"disposed":true,"resources":{"userCPUTime":552528,"systemCPUTime":54006,"maxRSS":141708,"sharedMemorySize":0,"unsharedDataSize":0,"unsharedStackSize":0,"minorPageFault":24881,"majorPageFault":0,"swappedOut":0,"fsRead":0,"fsWrite":8,"ipcSent":0,"ipcReceived":0,"signalsCount":0,"voluntaryContextSwitches":750,"involuntaryContextSwitches":9}}

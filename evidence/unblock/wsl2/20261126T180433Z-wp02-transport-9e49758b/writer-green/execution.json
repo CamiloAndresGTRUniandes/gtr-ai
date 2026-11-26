@@ -1,0 +1,32 @@
+{
+  "command": [
+    "/usr/bin/node",
+    "--test",
+    "--test-concurrency=1",
+    "/tmp/gtr-wp02-transport-JYkbdm/contract.test.mjs"
+  ],
+  "startedAt": "2026-11-26T18:03:28.438Z",
+  "endedAt": "2026-11-26T18:03:31.459Z",
+  "durationMs": 3021.367677,
+  "exitCode": 0,
+  "signal": null,
+  "timedOut": false,
+  "supervisorResourceUsage": {
+    "userCPUTime": 13450,
+    "systemCPUTime": 20175,
+    "maxRSS": 55100,
+    "sharedMemorySize": 0,
+    "unsharedDataSize": 0,
+    "unsharedStackSize": 0,
+    "minorPageFault": 4303,
+    "majorPageFault": 0,
+    "swappedOut": 0,
+    "fsRead": 0,
+    "fsWrite": 96,
+    "ipcSent": 0,
+    "ipcReceived": 0,
+    "signalsCount": 0,
+    "voluntaryContextSwitches": 55,
+    "involuntaryContextSwitches": 2
+  }
+}
