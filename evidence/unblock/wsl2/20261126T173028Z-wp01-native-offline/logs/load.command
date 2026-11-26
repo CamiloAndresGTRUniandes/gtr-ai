@@ -1,0 +1,1 @@
+unshare -Urn -- timeout --kill-after=2s 12s env -i HOME=/tmp/gtr-crv-native.s2JFkNQp/home PATH=/usr/bin:/bin LANG=C.UTF-8 node --input-type=module -e import\ Database\ from\ \"better-sqlite3\"\;const\ db\ =\ new\ Database\(\":memory:\"\)\;try\{console.log\(JSON.stringify\(db.prepare\(\"SELECT\ sqlite_version\(\)\ AS\ sqlite\"\).get\(\)\)\)\;\}finally\{db.close\(\)\;\} 

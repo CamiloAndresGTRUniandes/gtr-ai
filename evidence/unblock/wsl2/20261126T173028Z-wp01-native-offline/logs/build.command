@@ -1,0 +1,1 @@
+unshare -Urn -- timeout --kill-after=5s 180s env -i HOME=/tmp/gtr-crv-native.s2JFkNQp/home PATH=/usr/bin:/bin LANG=C.UTF-8 node /usr/lib/node_modules/npm/node_modules/node-gyp/bin/node-gyp.js rebuild --release --nodedir=/usr --python=/usr/bin/python3 --jobs=2 

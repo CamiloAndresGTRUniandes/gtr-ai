@@ -15,9 +15,9 @@ Local WSL2 Apply on `spike/core-runtime-validation` from `2c7f74c1453474fde27658
 
 - [x] T1 (S1, S3) — Persist and structurally check the approved Research dossier; delegated documentation worker; six section bodies verified against the frozen Research packet; `b7a14591` (Research slice boundary, 404 authored lines).
 - [x] T2 (S2–S5) — Exact-pin platform and public contract tests; worker RED 0/4 and GREEN 4/4; parent and independent Apply checker confirmed GREEN 4/4. Source and reviewed lock: `e85b32ac` (platform slice).
-- [ ] T3 (S2–S6) — PARTIAL at the mandatory stop: audited lock and retained WP-01 results, but the shared native binding could not load. See `docs/changes/core-runtime-validation/WP-01_PLATFORM_REPORT.md`; native follow-up depends on T7.
-- [ ] T7 (S4–S6) — Blocked on human authorization for GNU Make `4.3-4.1build2` and a bounded offline build of the pinned addon with local Node headers. Do not use the default external prebuild download.
-- [ ] T4 (S5, S7) — Human review of the WP-01 checkpoint; no continuation to other packages without explicit authorization; no commit.
+- [x] T3 (S2–S6) — Local WSL2 checks and evidence complete at the mandatory stop: initial checkpoint `146acb8a`, followed by the native result in this work unit. See `docs/changes/core-runtime-validation/WP-01_PLATFORM_REPORT.md`. Native OS matrix, pnpm CLI bootstrap, and independent Verify remain unverified.
+- [x] T7 (S4–S6) — GNU Make `4.3-4.1build2` confirmed after human installation. The single bounded offline build and native load passed; evidence `evidence/unblock/wsl2/20261126T173028Z-wp01-native-offline/`. No prebuild download or retry.
+- [ ] T4 (S5, S7) — Blocked pending explicit human approval of the refreshed WP-01 checkpoint. No continuation to other packages without approval.
 - [ ] T5 (S7) — Implement WP-02, WP-03, and WP-04 only after the checkpoint; bounded Apply delegation; commit pending.
 - [ ] T6 (S7) — Run or mark WP-06 blocked and present Apply report before Verify; bounded Apply delegation; commit pending.
 
@@ -290,4 +290,10 @@ Proceed with WP-01
 
 ### L2 — Local platform checkpoint
 
-Research was preserved in `b7a14591`; the installed fixture used `e85b32ac` and the 224-entry verified npm lock. Script-disabled clean/frozen installs, strict TypeScript, seven ESM imports, built-in SQLite with sqlite-vec, and scoped pnpm workspace checks passed. The first inspection and pnpm bootstrap failures and the native addon failure are preserved, not replaced. The blocked native `better-sqlite3` build, missing Make, and the native review input-validation failure remain open. No WP-02, WP-03, WP-04, WP-06, CI or independent SDD Verify work started. Scope and authorization decisions remain with the human.
+Research was preserved in `b7a14591`; the installed fixture used `e85b32ac` and the 224-entry verified npm lock. Script-disabled clean/frozen installs, strict TypeScript, seven ESM imports, built-in SQLite with sqlite-vec, and scoped pnpm workspace checks passed. The first inspection and pnpm bootstrap failures and the native addon failure are preserved, not replaced. At that checkpoint, the native `better-sqlite3` build was blocked by missing Make. Native review input validation had failed. No WP-02, WP-03, WP-04, WP-06, CI or independent SDD Verify work started.
+
+### L3 — Human-installed prerequisite and offline follow-up
+
+Human confirmation (verbatim): `this is tue output make    4.3-4.1build2`
+
+The exact Make package was verified. One offline Node-gyp build exited 0 in 47.57 s; the native smoke exited 0 with exact `{"sqlite":"3.53.2"}` stdout and empty stderr. The original failed probe and non-interactive `sudo` failure remain in evidence. Native RDD had also returned `identity-mismatch`; it produced no review result. No later package was started. The refreshed local checkpoint awaits explicit human approval.

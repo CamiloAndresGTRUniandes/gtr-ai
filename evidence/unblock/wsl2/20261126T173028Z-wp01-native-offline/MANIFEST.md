@@ -1,0 +1,11 @@
+# WP-01 native build follow-up — WSL2
+
+**PASS (scoped):** one offline build of `better-sqlite3@12.11.1` succeeded; loading the addon and querying SQLite in memory returned `3.53.2`. The [initial failure and baseline evidence](../20261126T170622Z-wp01-e85b32ac/MANIFEST.md) remain unchanged.
+
+- Cycle: `core-runtime-validation`; run: `20261126T173028Z-wp01-native-offline`. Repository head at execution: `146acb8a7a3a63f1dd088ead29104f58ecdd5a37`; lab source: `e85b32ac3a6e332539db5a322c74aed98221c665`. Only the ODD tracking file was modified at execution start.
+- Inputs: [exact package manifest](../20261126T170622Z-wp01-e85b32ac/package.json) and [unchanged npm lock](../20261126T170622Z-wp01-e85b32ac/package-lock.json), SHA-256 `784b2200236df8f7f00a4caf439b48db29a528821b4be6128141d55d47929455`. The original script-disabled frozen copy was reused; its lock was compared byte-for-byte. No package override or install hook was used.
+- The non-interactive GNU Make install attempt failed before APT started (`sudo: a password is required`). That attempt is retained under `logs/make-install-attempt/`. The human subsequently installed the prerequisite; `dpkg-query` confirmed `4.3-4.1build2` before building.
+- `logs/build.command` and `logs/load.command` record the exact bounded commands. Both ran in an isolated network namespace with sanitized environment and a disposable home. The build used the local Node `24.22.3` headers, ABI `137`, npm-bundled `node-gyp` `12.4.0`, and GNU Make, with two jobs. It finished in `47.57 s` (410,076 KiB peak RSS), within the 180-second limit. Compiler warnings are retained in `logs/build.stderr.log`; the loader exited `0`, with exact JSON stdout and empty stderr.
+- `environment.json` records provenance, and `results.json` records measured results, limits and scope. `SHA256SUMS` covers this directory only and omits itself. Original streams were retained byte-for-byte; no compiled module, database, or dependencies are tracked.
+
+This result does not validate cross-platform build reproducibility, LangGraph saver behavior, the common binding under persistence workloads, or independent SDD Verify. No second build, default native binary download, later work package, or provider call was run. See the [checkpoint report](../../../../docs/changes/core-runtime-validation/WP-01_PLATFORM_REPORT.md).

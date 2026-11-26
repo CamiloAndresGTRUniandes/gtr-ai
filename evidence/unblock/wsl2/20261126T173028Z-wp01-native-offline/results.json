@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "scope": "One offline addon build and in-memory native load on WSL2 only",
+  "native_package": "better-sqlite3@12.11.1",
+  "sqlite_version": "3.53.2",
+  "build": {
+    "status": "PASS",
+    "exit": 0,
+    "timed_out": false,
+    "command_log": "logs/build.command",
+    "stdout_log": "logs/build.stdout.log",
+    "stderr_log": "logs/build.stderr.log",
+    "started_utc": "2026-11-26T17:30:28Z",
+    "ended_utc": "2026-11-26T17:31:16Z",
+    "elapsed": "0:47.57",
+    "max_rss_kib": 410076
+  },
+  "load": {
+    "status": "PASS",
+    "exit": 0,
+    "timed_out": false,
+    "command_log": "logs/load.command",
+    "stdout_log": "logs/load.stdout.log",
+    "stderr_log": "logs/load.stderr.log",
+    "started_utc": "2026-11-26T17:31:16Z",
+    "ended_utc": "2026-11-26T17:31:16Z",
+    "elapsed": "0:00.03",
+    "max_rss_kib": 49860
+  },
+  "prior_native_result": "FAIL (addon absent in the script-disabled fixture, retained in baseline run)",
+  "system_install_attempt": {
+    "exit": 1,
+    "status": "FAIL",
+    "result": "Non-interactive sudo required a password; no install started. Exact package later confirmed installed by the human.",
+    "stderr_log": "logs/make-install-attempt/stderr.log"
+  },
+  "not_run": [
+    "Second native build",
+    "LangGraph saver integration",
+    "Other operating systems",
+    "Independent SDD Verify"
+  ]
+}

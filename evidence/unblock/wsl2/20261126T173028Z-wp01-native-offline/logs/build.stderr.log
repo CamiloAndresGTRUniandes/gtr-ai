@@ -1,0 +1,72 @@
+gyp info it worked if it ends with ok
+gyp info using node-gyp@12.4.0
+gyp info using node@24.22.3 | linux | x64
+gyp info find Python using Python version 3.12.3 found at "/usr/bin/python3"
+gyp info spawn /usr/bin/python3
+gyp info spawn args [
+gyp info spawn args '/usr/lib/node_modules/npm/node_modules/node-gyp/gyp/gyp_main.py',
+gyp info spawn args 'binding.gyp',
+gyp info spawn args '-f',
+gyp info spawn args 'make',
+gyp info spawn args '-I',
+gyp info spawn args '/tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3/build/config.gypi',
+gyp info spawn args '-I',
+gyp info spawn args '/usr/lib/node_modules/npm/node_modules/node-gyp/addon.gypi',
+gyp info spawn args '-I',
+gyp info spawn args '/usr/include/node/common.gypi',
+gyp info spawn args '-Dlibrary=shared_library',
+gyp info spawn args '-Dvisibility=default',
+gyp info spawn args '-Dnode_root_dir=/usr',
+gyp info spawn args '-Dnode_gyp_dir=/usr/lib/node_modules/npm/node_modules/node-gyp',
+gyp info spawn args '-Dnode_lib_file=/usr/$(Configuration)/node.lib',
+gyp info spawn args '-Dmodule_root_dir=/tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3',
+gyp info spawn args '-Dnode_engine=v8',
+gyp info spawn args '--depth=.',
+gyp info spawn args '--no-parallel',
+gyp info spawn args '--generator-output',
+gyp info spawn args 'build',
+gyp info spawn args '-Goutput_dir=.'
+gyp info spawn args ]
+gyp info spawn make
+gyp info spawn args [ 'BUILDTYPE=Release', '-C', 'build', '--jobs', 2 ]
+In file included from ../src/better_sqlite3.cpp:11:
+/usr/include/node/node.h:1402:7: warning: cast between incompatible function types from ‘void (*)(v8::Local<v8::Object>, v8::Local<v8::Value>, v8::Local<v8::Context>)’ to ‘node::addon_context_register_func’ {aka ‘void (*)(v8::Local<v8::Object>, v8::Local<v8::Value>, v8::Local<v8::Context>, void*)’} [-Wcast-function-type]
+ 1402 |       (node::addon_context_register_func) (regfunc),                  \
+      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/node/node.h:1420:3: note: in expansion of macro ‘NODE_MODULE_CONTEXT_AWARE_X’
+ 1420 |   NODE_MODULE_CONTEXT_AWARE_X(modname, regfunc, NULL, 0)
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/node/node.h:1451:3: note: in expansion of macro ‘NODE_MODULE_CONTEXT_AWARE’
+ 1451 |   NODE_MODULE_CONTEXT_AWARE(NODE_GYP_MODULE_NAME,                     \
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~
+../src/better_sqlite3.cpp:48:1: note: in expansion of macro ‘NODE_MODULE_INIT’
+   48 | NODE_MODULE_INIT(/* exports, context */) {
+      | ^~~~~~~~~~~~~~~~
+In file included from ../src/better_sqlite3.cpp:26:
+../src/util/data.cpp: In function ‘v8::Local<v8::Value> Data::GetValueJS(v8::Isolate*, sqlite3_stmt*, int, bool)’:
+../src/util/data.cpp:36:17: warning: this statement may fall through [-Wimplicit-fallthrough=]
+   36 |                 if (safe_ints) {                                                       \
+      |                 ^~
+../src/util/data.cpp:73:17: note: in expansion of macro ‘SQLITE_VALUE_TO_JS’
+   73 |                 SQLITE_VALUE_TO_JS(column, isolate, safe_ints, handle, column);
+      |                 ^~~~~~~~~~~~~~~~~~
+../src/util/data.cpp:42:9: note: here
+   42 |         case SQLITE_FLOAT:                                                         \
+      |         ^~~~
+../src/util/data.cpp:73:17: note: in expansion of macro ‘SQLITE_VALUE_TO_JS’
+   73 |                 SQLITE_VALUE_TO_JS(column, isolate, safe_ints, handle, column);
+      |                 ^~~~~~~~~~~~~~~~~~
+../src/util/data.cpp: In function ‘v8::Local<v8::Value> Data::GetValueJS(v8::Isolate*, sqlite3_value*, bool)’:
+../src/util/data.cpp:36:17: warning: this statement may fall through [-Wimplicit-fallthrough=]
+   36 |                 if (safe_ints) {                                                       \
+      |                 ^~
+../src/util/data.cpp:77:17: note: in expansion of macro ‘SQLITE_VALUE_TO_JS’
+   77 |                 SQLITE_VALUE_TO_JS(value, isolate, safe_ints, value);
+      |                 ^~~~~~~~~~~~~~~~~~
+../src/util/data.cpp:42:9: note: here
+   42 |         case SQLITE_FLOAT:                                                         \
+      |         ^~~~
+../src/util/data.cpp:77:17: note: in expansion of macro ‘SQLITE_VALUE_TO_JS’
+   77 |                 SQLITE_VALUE_TO_JS(value, isolate, safe_ints, value);
+      |                 ^~~~~~~~~~~~~~~~~~
+gyp info ok 

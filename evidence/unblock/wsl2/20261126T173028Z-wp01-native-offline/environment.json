@@ -1,0 +1,24 @@
+{
+  "kernel_architecture": "Linux 6.6.114.1-microsoft-standard-WSL2 x86_64",
+  "os": "Ubuntu 24.04.5 LTS",
+  "npm": "11.19.1",
+  "python": "Python 3.12.3",
+  "gcc": "13.3.0",
+  "cycle": "core-runtime-validation",
+  "work_package": "WP-01",
+  "run_id": "20261126T173028Z-wp01-native-offline",
+  "source_commit": "146acb8a7a3a63f1dd088ead29104f58ecdd5a37",
+  "worktree_status": " M odd/tasks/core-runtime-validation.md",
+  "native_wsl2_filesystem": "ext4",
+  "node": "v24.22.3",
+  "node_abi": "137",
+  "make_package": "make\t4.3-4.1build2\tinstall ok installed",
+  "node_gyp": "12.4.0",
+  "network_policy": "No external network interface; build and smoke ran inside a separate Linux network namespace with sanitized environment.",
+  "fixture": {
+    "manifest": "../20261126T170622Z-wp01-e85b32ac/package.json",
+    "lock": "../20261126T170622Z-wp01-e85b32ac/package-lock.json",
+    "lock_sha256": "784b2200236df8f7f00a4caf439b48db29a528821b4be6128141d55d47929455",
+    "platform_source_commit": "e85b32ac3a6e332539db5a322c74aed98221c665"
+  }
+}
