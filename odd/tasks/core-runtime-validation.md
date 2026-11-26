@@ -35,9 +35,9 @@ Local WSL2 Apply on `spike/core-runtime-validation` from `2c7f74c1453474fde27658
 - [ ] T16 (S3, S4, S10, S13) — WP-03 cross-process WAL, contention and pre/post-commit crash recovery: exact public checks 4/4 at `ec7cad60` (`2e2f5a4e..ec7cad60`); see `evidence/unblock/wsl2/20261126T180310Z-wp03-recovery-ec7cad60/`. Independent check static only; high-risk RDD inspection blocked.
 - [ ] T8 (S3, S4, S10, S13) — WP-03 project-scoped retrieval and comparative raw benchmarks: 7/7 on `fce7476e` (`3fdca266..fce7476e`), both bindings; see `evidence/unblock/wsl2/20261126T181141Z-wp03-retrieval-fce7476e/`. High-risk RDD inspection blocked; separate execution unavailable.
 - [ ] T17 (S11, S13) — WP-04 protected graph with maintained saver: exact public checks 12/12 at `2e2f5a4e` (`ab399dd5..2e2f5a4e`); see `evidence/unblock/wsl2/20261126T180154Z-wp04-approval-2e2f5a4e/`. Independent check static only; high-risk RDD inspection blocked. Local approval tests establish the executable basis for T9.
-- [ ] T9 (S11, S13) — Remaining WP-04 workflow replay, races, cancellation/rework and independent failure-domain reconciliation; commit pending.
-- [ ] T6 (S12, S13) — WP-06 minimal integrated runtime, only when prerequisite evidence is sufficient; otherwise record blocker; commit pending.
-- [ ] T10 (S7, S13, S14) — Consolidate Apply deliverables and stop before Verify; commit pending.
+- [ ] T9 (S11, S13) — Local executable evidence complete: exact `76627605..0ee9d7b1`, 403 source lines, 20/20; retain all six attempts in `303a149b`. Separate static check ran zero tests. High-risk RDD due; exact INSPECT ready but START rejected `intendedUntracked`. Review and independent executable proof remain open.
+- [ ] T6 (S12, S13) — WP-06 `BLOCKED` / `NOT RUN`; component prerequisites executable, prerequisite RDD work units unresolved. See `docs/changes/core-runtime-validation/WP-06_INTEGRATION_BLOCKER.md`. Await human disposition without bypass.
+- [x] T10 (S7, S13, S14) — Consolidated Apply handoff `08cb2bab` (185 lines, nine English reports), indexed from `docs/changes/core-runtime-validation/APPLY_REPORT.md`. Structural checks passed; stopped before Verify and Archive.
 
 ## Log
 
@@ -745,3 +745,11 @@ T8 source boundary `3fdca266..fce7476e` (245 authored lines). Both pinned SQLite
 ### L11 — Pi scoped tool loop
 
 T5 (`2a53b96f..9b74837e`, 406 authored lines) ran five exact-revision tests against the real Pi runtime and simulated model, including scoped read, denied unregistered write, denied synthetic peer paths and tool error propagation. Parents observed natural exit after disposal. Historical timeout unreproduced, no equivalent controlled mounted fixture; no sandbox or race-safety claim. Exact RDD INSPECT stopped with `inspect-untracked-scope-invalid`; no lineage, consent or receipt. T5 and T8 yield local executable proof; T9 still gates the WP-06 decision. Before the T5 evidence commit the accumulated branch reached 51,970 authored changed lines (excluding lock files, including retained evidence) in 21 commits at `9b74837e`; preserve exact slice boundaries, no delivery was authorized.
+
+### L12 — WP-04 replay and the WP-06 decision
+
+T9 exact source `76627605..0ee9d7b1` (403 lines, seven files) passed 20/20 in the parent Apply run; `303a149b` retains the exact run plus five worker attempts and independent scoped checksums. The initial 0/17 was a setup failure, not per-rule RED; a subsequent behavioral RED was 16/19. The separate static checker did not execute and identified incomplete per-attempt attribution under a second crash. The exact high-risk (item 4) RDD target `sha256:06196699ffa7b038b6044ac55234a6235611c6b90c2cd5116e7c3c32d8c5a634` matched at INSPECT, but START rejected `intendedUntracked`. No lineage, consent, review, or receipt. The 64,318 authored changed lines across 24 commits as of `303a149b` include retained evidence; neither the whole branch nor the evidence commit substitutes for the exact source slice. WP-06 is held `BLOCKED` on prerequisite review governance, not for lack of local component execution. No integrated execution or SPK-020 closure.
+
+### L13 — Apply handoff and mandatory stop
+
+Documentation-only slice `303a149b..08cb2bab` adds nine English reports (185 lines), including the Apply acceptance overlay, the evidence/RDD index, and the explicit WP-06 blocker. Structural verification passed (51 relative links/anchors, 23 commit IDs and direct source boundaries, the new T9 scoped checksum manifest, and unchanged frozen Research, pins, archive, and ADR registry). No additional runtime claims are introduced by this slice. Local execution and separate static checks are attributed separately. The branch is not a review candidate or a delivery authorization. Formal Verify requires an explicit human decision; Archive and publication remain unauthorized.
