@@ -1,0 +1,48 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { createRequire } from 'node:module';
+import { Annotation, StateGraph, START, END, interrupt, Command } from '@langchain/langgraph';
+import { SqliteSaver } from '@langchain/langgraph-checkpoint-sqlite';
+import Database from 'better-sqlite3';
+import { z } from 'zod';
+
+const require = createRequire(import.meta.url);
+assert.equal(require('@langchain/langgraph/package.json').version, '1.7.5');
+assert.equal(require('@langchain/langgraph-checkpoint-sqlite/package.json').version, '1.1.1');
+const [mode, requestFile] = process.argv.slice(2);
+assert.ok(['start', 'resume', 'read'].includes(mode));
+const sha = file => createHash('sha256').update(readFileSync(file)).digest('hex');
+const State = z.strictObject({ workflow: z.literal('synthetic-T17'), phase: z.enum(['approval', 'completed']),
+  revision: z.literal('revision-1'), digest: z.string().regex(/^[a-f0-9]{64}$/),
+  outcome: z.enum(['pending', 'approved', 'rejected']), approval: z.unknown().nullable() });
+const Channels = Annotation.Root({ data: Annotation() });
+const config = { configurable: { thread_id: 'synthetic-T17' } };
+const saver = SqliteSaver.fromConnString('checkpoint.sqlite');
+const store = new Database('application.sqlite', { fileMustExist: mode !== 'start' });
+let output;
+try {
+  if (mode === 'start') store.exec('CREATE TABLE approvals (id TEXT PRIMARY KEY, record TEXT NOT NULL); CREATE TABLE actions (operation_id TEXT PRIMARY KEY, count INTEGER NOT NULL)');
+  const graph = new StateGraph(Channels).addNode('protected', async ({ data }) => {
+    const state = State.parse(data);
+    const approval = interrupt({ workflow: state.workflow, phase: state.phase, revision: state.revision, digest: state.digest });
+    store.prepare('INSERT INTO approvals VALUES (?, ?)').run(approval.id, JSON.stringify(approval));
+    store.prepare('INSERT INTO actions VALUES (?, ?)').run(approval.operationId, 1);
+    return { data: State.parse({ ...state, phase: 'completed', outcome: 'approved', approval }) };
+  }).addEdge(START, 'protected').addEdge('protected', END).compile({ checkpointer: saver });
+  if (mode === 'start') {
+    await graph.invoke({ data: State.parse({ workflow: 'synthetic-T17', phase: 'approval', revision: 'revision-1', digest: sha('artifact.txt'), outcome: 'pending', approval: null }) }, config);
+  } else if (mode === 'resume') {
+    const approval = JSON.parse(readFileSync(requestFile, 'utf8'));
+    await graph.invoke(new Command({ resume: approval }), config);
+  }
+  const snapshot = await graph.getState(config);
+  output = { status: 'ok', state: State.parse(snapshot.values.data), next: snapshot.next,
+    interrupts: snapshot.tasks.flatMap(task => task.interrupts ?? []).map(item => item.value),
+    approvals: store.prepare('SELECT record FROM approvals ORDER BY id').all().map(row => JSON.parse(row.record)),
+    protectedCount: store.prepare('SELECT coalesce(sum(count), 0) AS count FROM actions').get().count };
+} finally {
+  saver.db.close();
+  store.close();
+}
+process.stdout.write(JSON.stringify(output) + '\n');

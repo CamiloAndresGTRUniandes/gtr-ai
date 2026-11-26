@@ -1,0 +1,91 @@
+{
+  "cycle": "core-runtime-validation",
+  "scope": "T17 S11/S13 Apply self-check; not independent Verify",
+  "sourceRevision": "ab399dd5934f6ca50045efa2b6e6355b8ec33ab2",
+  "dirtyStatus": "?? ../wp02-transport/\n?? ../wp03-recovery/\n?? ./",
+  "sourceDigests": {
+    "run.sh": "42ce7cf7aac73434e6fe63441dbec24cbbddfebea3cdd2493febe91121ab914e",
+    "run.mjs": "a7ab989531c0061ad08b6c88a8146aab222d5509b5186932472589b85dfc3bf1",
+    "contract.test.mjs": "cfe457a9913479844be1489066f7ac8089822deb7391479f1e462444e7a4d840",
+    "child.mjs": "f5e2a466b1a030cadf2c6d4284c4f693ad090d87e88abb433c4bfadf3f9b8a36",
+    "supervisor.mjs": "3acb0de0886c5e9e01d7643293451fe4749886974e984ba9f9a655bb8a598395",
+    "README.md": "c77ee5a2af8efd042badc414cc0a10254b382a045c108b6020d3b9b25bfbe0db"
+  },
+  "standaloneCommand": "bash spikes/core-runtime-validation/platform/experiments/wp04-approval/run.sh",
+  "environment": {
+    "node": "v24.22.3",
+    "versions": {
+      "node": "24.22.3",
+      "acorn": "8.18.0",
+      "ada": "4.0.0",
+      "amaro": "1.1.11",
+      "ares": "1.34.9",
+      "brotli": "1.2.1",
+      "cldr": "48.0",
+      "icu": "78.3",
+      "llhttp": "9.4.4",
+      "merve": "1.2.2",
+      "modules": "137",
+      "napi": "10",
+      "nbytes": "0.1.4",
+      "ncrypto": "0.0.1",
+      "nghttp2": "1.70.0",
+      "nghttp3": "",
+      "ngtcp2": "",
+      "openssl": "3.5.9",
+      "simdjson": "4.6.11",
+      "simdutf": "6.4.0",
+      "sqlite": "3.54.1",
+      "tz": "2026e",
+      "undici": "7.30.2",
+      "unicode": "17.0",
+      "uv": "1.52.1",
+      "uvwasi": "0.0.23",
+      "v8": "13.6.233.17-node.63",
+      "zlib": "1.3.2.1-motley-285e94b",
+      "zstd": "1.5.7"
+    },
+    "os": "6.6.114.1-microsoft-standard-WSL2",
+    "workspace": "<checkout>/spikes/core-runtime-validation/platform/experiments/wp04-approval",
+    "scratch": "/tmp/gtr-crv-wp04-approval.N2Xaxv9K",
+    "filesystemType": 61267,
+    "fixture": "/tmp/gtr-crv-wp01.aATgmHbk/frozen",
+    "lockDigest": "784b2200236df8f7f00a4caf439b48db29a528821b4be6128141d55d47929455",
+    "bindingSha256": "2e5e2fc17e752c952da4c5f89b990e30909e31144e7fa22923cac756f4ffdc34",
+    "packages": {
+      "@langchain/langgraph": "1.7.5",
+      "@langchain/langgraph-checkpoint-sqlite": "1.1.1",
+      "better-sqlite3": "12.11.1",
+      "zod": "4.6.7"
+    },
+    "networkNamespace": "net:[4026532233]",
+    "env": {
+      "PATH": "/usr/bin:/bin",
+      "HOME": "/tmp/gtr-crv-wp04-approval.N2Xaxv9K/home",
+      "XDG_CONFIG_HOME": "/tmp/gtr-crv-wp04-approval.N2Xaxv9K/config",
+      "XDG_CACHE_HOME": "/tmp/gtr-crv-wp04-approval.N2Xaxv9K/cache",
+      "XDG_DATA_HOME": "/tmp/gtr-crv-wp04-approval.N2Xaxv9K/home",
+      "TMPDIR": "/tmp/gtr-crv-wp04-approval.N2Xaxv9K/tmp"
+    },
+    "limits": "Limit                     Soft Limit           Hard Limit           Units     \nMax cpu time              unlimited            unlimited            seconds   \nMax file size             unlimited            unlimited            bytes     \nMax data size             unlimited            unlimited            bytes     \nMax stack size            8388608              unlimited            bytes     \nMax core file size        0                    unlimited            bytes     \nMax resident set          unlimited            unlimited            bytes     \nMax processes             104153               104153               processes \nMax open files            1048576              1048576              files     \nMax locked memory         67108864             67108864             bytes     \nMax address space         unlimited            unlimited            bytes     \nMax file locks            unlimited            unlimited            locks     \nMax pending signals       104153               104153               signals   \nMax msgqueue size         819200               819200               bytes     \nMax nice priority         0                    0                    \nMax realtime priority     0                    0                    \nMax realtime timeout      unlimited            unlimited            us        \n"
+  },
+  "limits": {
+    "outerSeconds": 120,
+    "suiteMs": 110000,
+    "childMs": 8000,
+    "streamBytes": 1048576
+  },
+  "started": "2026-11-26T17:59:56.574Z",
+  "command": [
+    "/usr/bin/node",
+    "--test",
+    "--test-concurrency=1",
+    "/tmp/gtr-crv-wp04-approval.N2Xaxv9K/source/contract.test.mjs"
+  ],
+  "ended": "2026-11-26T18:00:07.860Z",
+  "durationMs": 12154.150787,
+  "exit": 1,
+  "signal": null,
+  "timeout": false,
+  "error": null
+}

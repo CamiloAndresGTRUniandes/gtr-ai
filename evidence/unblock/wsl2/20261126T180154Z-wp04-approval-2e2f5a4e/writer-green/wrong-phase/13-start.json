@@ -1,0 +1,25 @@
+{
+  "mode": "start",
+  "command": [
+    "/usr/bin/time",
+    "-v",
+    "-o",
+    "/tmp/gtr-crv-wp04-approval.76z4Ol9r/wrong-phase/13-start.resources.txt",
+    "/usr/bin/node",
+    "/tmp/gtr-crv-wp04-approval.76z4Ol9r/source/child.mjs",
+    "start"
+  ],
+  "cwd": "/tmp/gtr-crv-wp04-approval.76z4Ol9r/wrong-phase",
+  "pid": 32067,
+  "started": "2026-11-26T18:00:45.105Z",
+  "ended": "2026-11-26T18:00:45.412Z",
+  "durationMs": 306.09624900000017,
+  "exit": 0,
+  "signal": null,
+  "timeout": false,
+  "error": null,
+  "stdout": "{\"status\":\"ok\",\"state\":{\"workflow\":\"synthetic-T17\",\"phase\":\"approval\",\"revision\":\"revision-1\",\"digest\":\"abcec0a647f56affbef684da19e4bfcb5dacc3370caac7c0acfb20f914cae1f9\",\"outcome\":\"pending\",\"approval\":null},\"next\":[\"protected\"],\"interrupts\":[{\"workflow\":\"synthetic-T17\",\"phase\":\"approval\",\"revision\":\"revision-1\",\"digest\":\"abcec0a647f56affbef684da19e4bfcb5dacc3370caac7c0acfb20f914cae1f9\"}],\"approvals\":[],\"protectedCount\":0}\n",
+  "stderr": "",
+  "sourceSha256": "4c328241e61cd705b3da4a375b740a30b6ae3d5ae0e088d84ccafbe43e91b822",
+  "limits": "Limit                     Soft Limit           Hard Limit           Units     \nMax cpu time              unlimited            unlimited            seconds   \nMax file size             unlimited            unlimited            bytes     \nMax data size             unlimited            unlimited            bytes     \nMax stack size            8388608              unlimited            bytes     \nMax core file size        0                    unlimited            bytes     \nMax resident set          unlimited            unlimited            bytes     \nMax processes             104153               104153               processes \nMax open files            1048576              1048576              files     \nMax locked memory         67108864             67108864             bytes     \nMax address space         unlimited            unlimited            bytes     \nMax file locks            unlimited            unlimited            locks     \nMax pending signals       104153               104153               signals   \nMax msgqueue size         819200               819200               bytes     \nMax nice priority         0                    0                    \nMax realtime priority     0                    0                    \nMax realtime timeout      unlimited            unlimited            us        \n"
+}

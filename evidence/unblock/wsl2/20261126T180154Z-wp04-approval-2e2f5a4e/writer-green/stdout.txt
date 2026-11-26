@@ -1,0 +1,20 @@
+✔ independent start/resume/read: approve persists final state and exact protected count (1260.773519ms)
+✔ independent start/resume/read: reject persists final state and exact protected count (1196.124645ms)
+✔ wrong-workflow: fail closed with unchanged durable state, approvals and side-effect counter (1168.016002ms)
+✔ wrong-phase: fail closed with unchanged durable state, approvals and side-effect counter (1148.3627ms)
+✔ stale-revision: fail closed with unchanged durable state, approvals and side-effect counter (1189.454164ms)
+✔ wrong-digest: fail closed with unchanged durable state, approvals and side-effect counter (1224.950118ms)
+✔ changed-artifact: fail closed with unchanged durable state, approvals and side-effect counter (1213.570935ms)
+✔ invalid-decision: fail closed with unchanged durable state, approvals and side-effect counter (1247.313157ms)
+✔ invalid-actor: fail closed with unchanged durable state, approvals and side-effect counter (1186.206995ms)
+✔ missing-id: fail closed with unchanged durable state, approvals and side-effect counter (1167.750385ms)
+✔ invalid-timestamp: fail closed with unchanged durable state, approvals and side-effect counter (1216.796894ms)
+✔ unknown-field: fail closed with unchanged durable state, approvals and side-effect counter (1199.344302ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 14467.956151
