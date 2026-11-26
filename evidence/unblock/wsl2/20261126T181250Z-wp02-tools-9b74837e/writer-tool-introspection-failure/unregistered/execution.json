@@ -1,0 +1,169 @@
+{
+  "command": [
+    "/usr/bin/node",
+    "/tmp/gtr-wp02-tools-DcLtOH/child.mjs",
+    "unregistered",
+    "/tmp/gtr-wp02-tools-DcLtOH/unregistered/sessions"
+  ],
+  "env": {
+    "PATH": "/usr/bin:/bin",
+    "HOME": "/tmp/gtr-wp02-tools-DcLtOH/unregistered/home",
+    "PI_CODING_AGENT_DIR": "/tmp/gtr-wp02-tools-DcLtOH/unregistered/app",
+    "XDG_CONFIG_HOME": "/tmp/gtr-wp02-tools-DcLtOH/unregistered/config",
+    "XDG_CACHE_HOME": "/tmp/gtr-wp02-tools-DcLtOH/unregistered/cache",
+    "PI_OFFLINE": "1"
+  },
+  "startedAt": "2026-11-26T18:10:49.731Z",
+  "stdout": "{\"type\":\"node-startup\",\"at\":\"2026-11-26T18:10:49.752Z\",\"elapsedMs\":0.264049}\n{\"type\":\"package-resolution\",\"at\":\"2026-11-26T18:10:49.754Z\",\"elapsedMs\":1.9895400000000016,\"resolved\":\"file:///tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/@earendil-works/pi-coding-agent/dist/index.js\"}\n{\"type\":\"sdk-import\",\"at\":\"2026-11-26T18:10:50.175Z\",\"elapsedMs\":423.639884}\n{\"type\":\"session-manager\",\"at\":\"2026-11-26T18:10:50.177Z\",\"elapsedMs\":424.870458}\n{\"type\":\"session-configuration\",\"at\":\"2026-11-26T18:10:50.185Z\",\"elapsedMs\":433.431505}\n{\"type\":\"session-create\",\"at\":\"2026-11-26T18:10:50.190Z\",\"elapsedMs\":438.474138}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:10:50.194Z\",\"elapsedMs\":442.164145,\"event\":{\"type\":\"agent_start\"}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:10:50.194Z\",\"elapsedMs\":442.571982,\"event\":{\"type\":\"turn_start\"}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:10:50.194Z\",\"elapsedMs\":442.762262,\"event\":{\"type\":\"message_start\",\"message\":{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic tool policy check. Only read is registered.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-tools-DcLtOH/unregistered/work\\n</cwd>\"},\"timestamp\":1795716650193,\"toolsAdded\":[{\"name\":\"read\",\"description\":\"Read the contents of a file. Supports text files and images (jpg, png, gif, webp, bmp). Images are sent as attachments. For text files, output is truncated to 2000 lines or 50KB (whichever is hit first). Use offset/limit for large files. When you need the full file, continue with offset until complete.\",\"parameters\":{\"type\":\"object\",\"required\":[\"path\"],\"properties\":{\"path\":{\"type\":\"string\",\"description\":\"Path to the file to read (relative or absolute)\"},\"offset\":{\"type\":\"number\",\"description\":\"Line number to start reading from (1-indexed)\"},\"limit\":{\"type\":\"number\",\"description\":\"Maximum number of lines to read\"}}},\"constrainedSampling\":{\"type\":\"json_schema\",\"strict\":\"prefer\"}}]}}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:10:50.196Z\",\"elapsedMs\":444.688228,\"event\":{\"type\":\"message_end\",\"message\":{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic tool policy check. Only read is registered.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-tools-DcLtOH/unregistered/work\\n</cwd>\"},\"timestamp\":1795716650193,\"toolsAdded\":[{\"name\":\"read\",\"description\":\"Read the contents of a file. Supports text files and images (jpg, png, gif, webp, bmp). Images are sent as attachments. For text files, output is truncated to 2000 lines or 50KB (whichever is hit first). Use offset/limit for large files. When you need the full file, continue with offset until complete.\",\"parameters\":{\"type\":\"object\",\"required\":[\"path\"],\"properties\":{\"path\":{\"type\":\"string\",\"description\":\"Path to the file to read (relative or absolute)\"},\"offset\":{\"type\":\"number\",\"description\":\"Line number to start reading from (1-indexed)\"},\"limit\":{\"type\":\"number\",\"description\":\"Maximum number of lines to read\"}}},\"constrainedSampling\":{\"type\":\"json_schema\",\"strict\":\"prefer\"}}]}}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:10:50.198Z\",\"elapsedMs\":445.98600700000003,\"event\":{\"type\":\"message_start\",\"message\":{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"case\\\":\\\"unregistered\\\",\\\"operation\\\":\\\"tool-check\\\"}\"}],\"timestamp\":1795716650192}}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:10:50.198Z\",\"elapsedMs\":446.741653,\"event\":{\"type\":\"message_end\",\"message\":{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"case\\\":\\\"unregistered\\\",\\\"operation\\\":\\\"tool-check\\\"}\"}],\"timestamp\":1795716650192}}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:10:50.202Z\",\"elapsedMs\":450.461659,\"event\":{\"type\":\"message_start\",\"message\":{\"role\":\"assistant\",\"content\":[],\"api\":\"synthetic-tools\",\"provider\":\"synthetic\",\"model\":\"tools\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"stopReason\":\"error\",\"errorMessage\":\"Cannot read properties of undefined (reading 'map')\",\"timestamp\":1795716650202,\"durationMs\":0,\"thinkingLevel\":\"off\"}}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:10:50.202Z\",\"elapsedMs\":450.55789,\"event\":{\"type\":\"message_end\",\"message\":{\"role\":\"assistant\",\"content\":[],\"api\":\"synthetic-tools\",\"provider\":\"synthetic\",\"model\":\"tools\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"stopReason\":\"error\",\"errorMessage\":\"Cannot read properties of undefined (reading 'map')\",\"timestamp\":1795716650202,\"durationMs\":0,\"thinkingLevel\":\"off\"}}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:10:50.203Z\",\"elapsedMs\":450.895452,\"event\":{\"type\":\"turn_end\",\"message\":{\"role\":\"assistant\",\"content\":[],\"api\":\"synthetic-tools\",\"provider\":\"synthetic\",\"model\":\"tools\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"stopReason\":\"error\",\"errorMessage\":\"Cannot read properties of undefined (reading 'map')\",\"timestamp\":1795716650202,\"durationMs\":0,\"thinkingLevel\":\"off\"},\"toolResults\":[]}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:10:50.203Z\",\"elapsedMs\":451.099587,\"event\":{\"type\":\"agent_end\",\"messages\":[{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic tool policy check. Only read is registered.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-tools-DcLtOH/unregistered/work\\n</cwd>\"},\"timestamp\":1795716650193,\"toolsAdded\":[{\"name\":\"read\",\"description\":\"Read the contents of a file. Supports text files and images (jpg, png, gif, webp, bmp). Images are sent as attachments. For text files, output is truncated to 2000 lines or 50KB (whichever is hit first). Use offset/limit for large files. When you need the full file, continue with offset until complete.\",\"parameters\":{\"type\":\"object\",\"required\":[\"path\"],\"properties\":{\"path\":{\"type\":\"string\",\"description\":\"Path to the file to read (relative or absolute)\"},\"offset\":{\"type\":\"number\",\"description\":\"Line number to start reading from (1-indexed)\"},\"limit\":{\"type\":\"number\",\"description\":\"Maximum number of lines to read\"}}},\"constrainedSampling\":{\"type\":\"json_schema\",\"strict\":\"prefer\"}}]},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"case\\\":\\\"unregistered\\\",\\\"operation\\\":\\\"tool-check\\\"}\"}],\"timestamp\":1795716650192},{\"role\":\"assistant\",\"content\":[],\"api\":\"synthetic-tools\",\"provider\":\"synthetic\",\"model\":\"tools\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"stopReason\":\"error\",\"errorMessage\":\"Cannot read properties of undefined (reading 'map')\",\"timestamp\":1795716650202,\"durationMs\":0,\"thinkingLevel\":\"off\"}],\"willRetry\":false}}\n{\"type\":\"session-event\",\"at\":\"2026-11-26T18:10:50.204Z\",\"elapsedMs\":452.698974,\"event\":{\"type\":\"agent_settled\",\"aborted\":false}}\n{\"type\":\"session-dispose\",\"at\":\"2026-11-26T18:10:50.205Z\",\"elapsedMs\":453.044911}\n",
+  "stderr": "<anonymous_script>:1\nundefined\n^\n\nSyntaxError: \"undefined\" is not valid JSON\n    at JSON.parse (<anonymous>)\n    at file:///tmp/gtr-wp02-tools-DcLtOH/child.mjs:126:35\n\nNode.js v24.22.3\n",
+  "exitCode": 1,
+  "signal": null,
+  "timedOut": false,
+  "spawnError": null,
+  "signalsSent": [],
+  "observations": [
+    {
+      "event": "node-startup-before",
+      "at": "2026-11-26T18:10:49.731Z",
+      "elapsedMs": 0.05251100000009501
+    },
+    {
+      "event": "spawn",
+      "at": "2026-11-26T18:10:49.733Z",
+      "elapsedMs": 1.6798479999999927,
+      "pid": 37103
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:10:49.752Z",
+      "elapsedMs": 20.695110999999997,
+      "text": "{\"type\":\"node-startup\",\"at\":\"2026-11-26T18:10:49.752Z\",\"elapsedMs\":0.264049}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:10:49.754Z",
+      "elapsedMs": 22.349199999999996,
+      "text": "{\"type\":\"package-resolution\",\"at\":\"2026-11-26T18:10:49.754Z\",\"elapsedMs\":1.9895400000000016,\"resolved\":\"file:///tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/@earendil-works/pi-coding-agent/dist/index.js\"}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:10:50.175Z",
+      "elapsedMs": 444.085687,
+      "text": "{\"type\":\"sdk-import\",\"at\":\"2026-11-26T18:10:50.175Z\",\"elapsedMs\":423.639884}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:10:50.177Z",
+      "elapsedMs": 445.2192550000001,
+      "text": "{\"type\":\"session-manager\",\"at\":\"2026-11-26T18:10:50.177Z\",\"elapsedMs\":424.870458}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:10:50.185Z",
+      "elapsedMs": 453.81585900000005,
+      "text": "{\"type\":\"session-configuration\",\"at\":\"2026-11-26T18:10:50.185Z\",\"elapsedMs\":433.431505}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:10:50.190Z",
+      "elapsedMs": 458.87362500000006,
+      "text": "{\"type\":\"session-create\",\"at\":\"2026-11-26T18:10:50.190Z\",\"elapsedMs\":438.474138}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:10:50.194Z",
+      "elapsedMs": 462.56260800000007,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:10:50.194Z\",\"elapsedMs\":442.164145,\"event\":{\"type\":\"agent_start\"}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:10:50.194Z",
+      "elapsedMs": 462.9583570000001,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:10:50.194Z\",\"elapsedMs\":442.571982,\"event\":{\"type\":\"turn_start\"}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:10:50.195Z",
+      "elapsedMs": 463.086324,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:10:50.194Z\",\"elapsedMs\":442.762262,\"event\":{\"type\":\"message_start\",\"message\":{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic tool policy check. Only read is registered.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-tools-DcLtOH/unregistered/work\\n</cwd>\"},\"timestamp\":1795716650193,\"toolsAdded\":[{\"name\":\"read\",\"description\":\"Read the contents of a file. Supports text files and images (jpg, png, gif, webp, bmp). Images are sent as attachments. For text files, output is truncated to 2000 lines or 50KB (whichever is hit first). Use offset/limit for large files. When you need the full file, continue with offset until complete.\",\"parameters\":{\"type\":\"object\",\"required\":[\"path\"],\"properties\":{\"path\":{\"type\":\"string\",\"description\":\"Path to the file to read (relative or absolute)\"},\"offset\":{\"type\":\"number\",\"description\":\"Line number to start reading from (1-indexed)\"},\"limit\":{\"type\":\"number\",\"description\":\"Maximum number of lines to read\"}}},\"constrainedSampling\":{\"type\":\"json_schema\",\"strict\":\"prefer\"}}]}}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:10:50.196Z",
+      "elapsedMs": 465.0811980000001,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:10:50.196Z\",\"elapsedMs\":444.688228,\"event\":{\"type\":\"message_end\",\"message\":{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic tool policy check. Only read is registered.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-tools-DcLtOH/unregistered/work\\n</cwd>\"},\"timestamp\":1795716650193,\"toolsAdded\":[{\"name\":\"read\",\"description\":\"Read the contents of a file. Supports text files and images (jpg, png, gif, webp, bmp). Images are sent as attachments. For text files, output is truncated to 2000 lines or 50KB (whichever is hit first). Use offset/limit for large files. When you need the full file, continue with offset until complete.\",\"parameters\":{\"type\":\"object\",\"required\":[\"path\"],\"properties\":{\"path\":{\"type\":\"string\",\"description\":\"Path to the file to read (relative or absolute)\"},\"offset\":{\"type\":\"number\",\"description\":\"Line number to start reading from (1-indexed)\"},\"limit\":{\"type\":\"number\",\"description\":\"Maximum number of lines to read\"}}},\"constrainedSampling\":{\"type\":\"json_schema\",\"strict\":\"prefer\"}}]}}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:10:50.198Z",
+      "elapsedMs": 466.3173690000001,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:10:50.198Z\",\"elapsedMs\":445.98600700000003,\"event\":{\"type\":\"message_start\",\"message\":{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"case\\\":\\\"unregistered\\\",\\\"operation\\\":\\\"tool-check\\\"}\"}],\"timestamp\":1795716650192}}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:10:50.198Z",
+      "elapsedMs": 467.06981500000006,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:10:50.198Z\",\"elapsedMs\":446.741653,\"event\":{\"type\":\"message_end\",\"message\":{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"case\\\":\\\"unregistered\\\",\\\"operation\\\":\\\"tool-check\\\"}\"}],\"timestamp\":1795716650192}}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:10:50.202Z",
+      "elapsedMs": 470.82895600000006,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:10:50.202Z\",\"elapsedMs\":450.461659,\"event\":{\"type\":\"message_start\",\"message\":{\"role\":\"assistant\",\"content\":[],\"api\":\"synthetic-tools\",\"provider\":\"synthetic\",\"model\":\"tools\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"stopReason\":\"error\",\"errorMessage\":\"Cannot read properties of undefined (reading 'map')\",\"timestamp\":1795716650202,\"durationMs\":0,\"thinkingLevel\":\"off\"}}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:10:50.202Z",
+      "elapsedMs": 470.87110400000006,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:10:50.202Z\",\"elapsedMs\":450.55789,\"event\":{\"type\":\"message_end\",\"message\":{\"role\":\"assistant\",\"content\":[],\"api\":\"synthetic-tools\",\"provider\":\"synthetic\",\"model\":\"tools\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"stopReason\":\"error\",\"errorMessage\":\"Cannot read properties of undefined (reading 'map')\",\"timestamp\":1795716650202,\"durationMs\":0,\"thinkingLevel\":\"off\"}}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:10:50.203Z",
+      "elapsedMs": 471.221458,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:10:50.203Z\",\"elapsedMs\":450.895452,\"event\":{\"type\":\"turn_end\",\"message\":{\"role\":\"assistant\",\"content\":[],\"api\":\"synthetic-tools\",\"provider\":\"synthetic\",\"model\":\"tools\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"stopReason\":\"error\",\"errorMessage\":\"Cannot read properties of undefined (reading 'map')\",\"timestamp\":1795716650202,\"durationMs\":0,\"thinkingLevel\":\"off\"},\"toolResults\":[]}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:10:50.203Z",
+      "elapsedMs": 471.4245900000001,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:10:50.203Z\",\"elapsedMs\":451.099587,\"event\":{\"type\":\"agent_end\",\"messages\":[{\"role\":\"system\",\"content\":\"\",\"sections\":{\"preamble\":\"Synthetic tool policy check. Only read is registered.\",\"cwd\":\"<cwd>\\n/tmp/gtr-wp02-tools-DcLtOH/unregistered/work\\n</cwd>\"},\"timestamp\":1795716650193,\"toolsAdded\":[{\"name\":\"read\",\"description\":\"Read the contents of a file. Supports text files and images (jpg, png, gif, webp, bmp). Images are sent as attachments. For text files, output is truncated to 2000 lines or 50KB (whichever is hit first). Use offset/limit for large files. When you need the full file, continue with offset until complete.\",\"parameters\":{\"type\":\"object\",\"required\":[\"path\"],\"properties\":{\"path\":{\"type\":\"string\",\"description\":\"Path to the file to read (relative or absolute)\"},\"offset\":{\"type\":\"number\",\"description\":\"Line number to start reading from (1-indexed)\"},\"limit\":{\"type\":\"number\",\"description\":\"Maximum number of lines to read\"}}},\"constrainedSampling\":{\"type\":\"json_schema\",\"strict\":\"prefer\"}}]},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"{\\\"version\\\":1,\\\"case\\\":\\\"unregistered\\\",\\\"operation\\\":\\\"tool-check\\\"}\"}],\"timestamp\":1795716650192},{\"role\":\"assistant\",\"content\":[],\"api\":\"synthetic-tools\",\"provider\":\"synthetic\",\"model\":\"tools\",\"usage\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":0,\"cost\":{\"input\":0,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"total\":0}},\"stopReason\":\"error\",\"errorMessage\":\"Cannot read properties of undefined (reading 'map')\",\"timestamp\":1795716650202,\"durationMs\":0,\"thinkingLevel\":\"off\"}],\"willRetry\":false}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:10:50.204Z",
+      "elapsedMs": 473.02811799999995,
+      "text": "{\"type\":\"session-event\",\"at\":\"2026-11-26T18:10:50.204Z\",\"elapsedMs\":452.698974,\"event\":{\"type\":\"agent_settled\",\"aborted\":false}}\n"
+    },
+    {
+      "event": "stdout",
+      "at": "2026-11-26T18:10:50.205Z",
+      "elapsedMs": 473.38506699999994,
+      "text": "{\"type\":\"session-dispose\",\"at\":\"2026-11-26T18:10:50.205Z\",\"elapsedMs\":453.044911}\n"
+    },
+    {
+      "event": "stderr",
+      "at": "2026-11-26T18:10:50.205Z",
+      "elapsedMs": 473.7542410000001,
+      "text": "<anonymous_script>:1\nundefined\n^\n\nSyntaxError: \"undefined\" is not valid JSON\n    at JSON.parse (<anonymous>)\n    at file:///tmp/gtr-wp02-tools-DcLtOH/child.mjs:126:35\n\nNode.js v24.22.3\n"
+    },
+    {
+      "event": "exit",
+      "at": "2026-11-26T18:10:50.212Z",
+      "elapsedMs": 480.95960200000013,
+      "code": 1,
+      "signal": null
+    },
+    {
+      "event": "close",
+      "at": "2026-11-26T18:10:50.212Z",
+      "elapsedMs": 480.96944699999995,
+      "code": 1,
+      "signal": null
+    }
+  ],
+  "outputLimited": false,
+  "drainIncomplete": false,
+  "endedAt": "2026-11-26T18:10:50.212Z",
+  "durationMs": 480.99439900000016
+}

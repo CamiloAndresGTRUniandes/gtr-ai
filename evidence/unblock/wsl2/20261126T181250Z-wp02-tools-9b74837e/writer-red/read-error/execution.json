@@ -1,0 +1,61 @@
+{
+  "command": [
+    "/usr/bin/node",
+    "/tmp/gtr-wp02-tools-v0lCwR/child.mjs",
+    "read-error",
+    "/tmp/gtr-wp02-tools-v0lCwR/read-error/sessions"
+  ],
+  "env": {
+    "PATH": "/usr/bin:/bin",
+    "HOME": "/tmp/gtr-wp02-tools-v0lCwR/read-error/home",
+    "PI_CODING_AGENT_DIR": "/tmp/gtr-wp02-tools-v0lCwR/read-error/app",
+    "XDG_CONFIG_HOME": "/tmp/gtr-wp02-tools-v0lCwR/read-error/config",
+    "XDG_CACHE_HOME": "/tmp/gtr-wp02-tools-v0lCwR/read-error/cache",
+    "PI_OFFLINE": "1"
+  },
+  "startedAt": "2026-11-26T18:09:59.253Z",
+  "stdout": "",
+  "stderr": "file:///tmp/gtr-wp02-tools-v0lCwR/child.mjs:1\nthrow new Error('T5 tool-loop experiment not implemented');\n      ^\n\nError: T5 tool-loop experiment not implemented\n    at file:///tmp/gtr-wp02-tools-v0lCwR/child.mjs:1:7\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.3\n",
+  "exitCode": 1,
+  "signal": null,
+  "timedOut": false,
+  "spawnError": null,
+  "signalsSent": [],
+  "observations": [
+    {
+      "event": "node-startup-before",
+      "at": "2026-11-26T18:09:59.253Z",
+      "elapsedMs": 0.008403999999998746
+    },
+    {
+      "event": "spawn",
+      "at": "2026-11-26T18:09:59.254Z",
+      "elapsedMs": 1.2602409999999935,
+      "pid": 36602
+    },
+    {
+      "event": "stderr",
+      "at": "2026-11-26T18:09:59.272Z",
+      "elapsedMs": 18.909402999999998,
+      "text": "file:///tmp/gtr-wp02-tools-v0lCwR/child.mjs:1\nthrow new Error('T5 tool-loop experiment not implemented');\n      ^\n\nError: T5 tool-loop experiment not implemented\n    at file:///tmp/gtr-wp02-tools-v0lCwR/child.mjs:1:7\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.3\n"
+    },
+    {
+      "event": "exit",
+      "at": "2026-11-26T18:09:59.275Z",
+      "elapsedMs": 21.318031999999988,
+      "code": 1,
+      "signal": null
+    },
+    {
+      "event": "close",
+      "at": "2026-11-26T18:09:59.275Z",
+      "elapsedMs": 21.32296500000001,
+      "code": 1,
+      "signal": null
+    }
+  ],
+  "outputLimited": false,
+  "drainIncomplete": false,
+  "endedAt": "2026-11-26T18:09:59.275Z",
+  "durationMs": 21.344522000000012
+}

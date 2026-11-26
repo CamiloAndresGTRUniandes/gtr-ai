@@ -1,0 +1,9 @@
+<anonymous_script>:1
+undefined
+^
+
+SyntaxError: "undefined" is not valid JSON
+    at JSON.parse (<anonymous>)
+    at file:///tmp/gtr-wp02-tools-DcLtOH/child.mjs:126:35
+
+Node.js v24.22.3

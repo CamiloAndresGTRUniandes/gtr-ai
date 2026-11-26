@@ -1,0 +1,32 @@
+{
+  "command": [
+    "/usr/bin/node",
+    "--test",
+    "--test-concurrency=1",
+    "/tmp/gtr-wp02-tools-DcLtOH/contract.test.mjs"
+  ],
+  "startedAt": "2026-11-26T18:10:49.143Z",
+  "endedAt": "2026-11-26T18:10:51.675Z",
+  "durationMs": 2532.724876,
+  "exitCode": 1,
+  "signal": null,
+  "timedOut": false,
+  "supervisorResourceUsage": {
+    "userCPUTime": 14364,
+    "systemCPUTime": 21546,
+    "maxRSS": 55100,
+    "sharedMemorySize": 0,
+    "unsharedDataSize": 0,
+    "unsharedStackSize": 0,
+    "minorPageFault": 4261,
+    "majorPageFault": 0,
+    "swappedOut": 0,
+    "fsRead": 0,
+    "fsWrite": 88,
+    "ipcSent": 0,
+    "ipcReceived": 0,
+    "signalsCount": 0,
+    "voluntaryContextSwitches": 58,
+    "involuntaryContextSwitches": 1
+  }
+}

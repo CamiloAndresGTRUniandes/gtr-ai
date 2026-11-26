@@ -1,0 +1,13 @@
+✔ allowlisted real read preserves offset/limit and structured streaming continuation (509.741215ms)
+✔ unregistered write is denied without creating a file or invoking read (485.619268ms)
+✔ peer-relative is denied before SDK read delegation (481.380747ms)
+✔ peer-absolute is denied before SDK read delegation (482.20211ms)
+✔ real read error propagates exactly and session still settles/disposes (507.074806ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2508.4604
