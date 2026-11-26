@@ -1,0 +1,17 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .: {}
+
+  packages/consumer:
+    dependencies:
+      '@platform-fixture/value':
+        specifier: workspace:*
+        version: link:../value
+
+  packages/value: {}

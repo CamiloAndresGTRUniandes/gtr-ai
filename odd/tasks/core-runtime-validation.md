@@ -13,10 +13,11 @@ Local WSL2 Apply on `spike/core-runtime-validation` from `2c7f74c1453474fde27658
 
 ## Tasks
 
-- [x] T1 (S1, S3) — Persist and structurally check the approved Research dossier; delegated documentation worker; six section bodies verified against the frozen Research packet; commit in this work unit.
-- [ ] T2 (S2–S5) — Implement the exact-pin platform harness and focused public checks; bounded platform worker; commit pending.
-- [ ] T3 (S2–S6) — Resolve/review/install and record WP-01 results; platform execution and supply-chain verification; commit pending.
-- [ ] T4 (S5, S7) — Human review of the WP-01 checkpoint; no continuation without explicit authorization; no commit.
+- [x] T1 (S1, S3) — Persist and structurally check the approved Research dossier; delegated documentation worker; six section bodies verified against the frozen Research packet; `b7a14591` (Research slice boundary, 404 authored lines).
+- [x] T2 (S2–S5) — Exact-pin platform and public contract tests; worker RED 0/4 and GREEN 4/4; parent and independent Apply checker confirmed GREEN 4/4. Source and reviewed lock: `e85b32ac` (platform slice).
+- [ ] T3 (S2–S6) — PARTIAL at the mandatory stop: audited lock and retained WP-01 results, but the shared native binding could not load. See `docs/changes/core-runtime-validation/WP-01_PLATFORM_REPORT.md`; native follow-up depends on T7.
+- [ ] T7 (S4–S6) — Blocked on human authorization for GNU Make `4.3-4.1build2` and a bounded offline build of the pinned addon with local Node headers. Do not use the default external prebuild download.
+- [ ] T4 (S5, S7) — Human review of the WP-01 checkpoint; no continuation to other packages without explicit authorization; no commit.
 - [ ] T5 (S7) — Implement WP-02, WP-03, and WP-04 only after the checkpoint; bounded Apply delegation; commit pending.
 - [ ] T6 (S7) — Run or mark WP-06 blocked and present Apply report before Verify; bounded Apply delegation; commit pending.
 
@@ -286,3 +287,7 @@ Communicate with the human engineer in Spanish.
 Maintain all technical artifacts, source code, reports, and commits in English.
 
 Proceed with WP-01
+
+### L2 — Local platform checkpoint
+
+Research was preserved in `b7a14591`; the installed fixture used `e85b32ac` and the 224-entry verified npm lock. Script-disabled clean/frozen installs, strict TypeScript, seven ESM imports, built-in SQLite with sqlite-vec, and scoped pnpm workspace checks passed. The first inspection and pnpm bootstrap failures and the native addon failure are preserved, not replaced. The blocked native `better-sqlite3` build, missing Make, and the native review input-validation failure remain open. No WP-02, WP-03, WP-04, WP-06, CI or independent SDD Verify work started. Scope and authorization decisions remain with the human.

@@ -1,0 +1,16 @@
+
+> @gtr-ai/core-runtime-platform-lab@0.0.0 test
+> node --test test/contract.test.mjs
+
+✔ public manifest pins the reviewed toolchain and exposes only explicit commands (4.659019ms)
+✔ strict NodeNext build maps the public source entry point to dist/smoke.js (1.736903ms)
+✔ standalone pnpm fixture declares two local workspace packages and a workspace protocol edge (3.416724ms)
+✔ workspace value package public entry point returns only the synthetic value (1.00298ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 52.960933

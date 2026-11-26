@@ -1,0 +1,5 @@
+
+> @gtr-ai/core-runtime-platform-lab@0.0.0 smoke
+> node dist/smoke.js
+
+{"status":"ok","payload":{"kind":"synthetic","count":1},"nodePath":"synthetic/payload.json"}

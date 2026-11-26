@@ -1,0 +1,43 @@
+/tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/bindings/bindings.js:126
+  err = new Error(
+        ^
+
+Error: Could not locate the bindings file. Tried:
+ → /tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3/compiled/24.22.3/linux/x64/better_sqlite3.node
+ → /tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3/lib/binding/node-v137-linux-x64/better_sqlite3.node
+    at bindings (/tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/bindings/bindings.js:126:9)
+    at new Database (/tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3/lib/database.js:48:64)
+    at file:///tmp/gtr-crv-wp01.aATgmHbk/frozen/[eval1]:1:50
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:223:26
+    at async ModuleLoader.executeModuleJob (node:internal/modules/esm/loader:220:20)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  tries: [
+    '/tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3/build/better_sqlite3.node',
+    '/tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3/build/Debug/better_sqlite3.node',
+    '/tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3/build/Release/better_sqlite3.node',
+    '/tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3/out/Debug/better_sqlite3.node',
+    '/tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3/Debug/better_sqlite3.node',
+    '/tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3/out/Release/better_sqlite3.node',
+    '/tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3/Release/better_sqlite3.node',
+    '/tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3/build/default/better_sqlite3.node',
+    '/tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3/compiled/24.22.3/linux/x64/better_sqlite3.node',
+    '/tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node',
+    '/tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node',
+    '/tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node',
+    '/tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules/better-sqlite3/lib/binding/node-v137-linux-x64/better_sqlite3.node'
+  ]
+}
+
+Node.js v24.22.3

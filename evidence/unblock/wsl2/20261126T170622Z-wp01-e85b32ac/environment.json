@@ -1,0 +1,26 @@
+{
+  "cycle": "core-runtime-validation",
+  "work_package": "WP-01",
+  "run_id": "20261126T170622Z-wp01-e85b32ac",
+  "recorded_utc": "2026-11-26T17:12:38.195159+00:00",
+  "source_commit": "e85b32ac3a6e332539db5a322c74aed98221c665",
+  "working_tree_dirty_at_runtime_start": true,
+  "working_tree_start_scope": [
+    " M odd/tasks/core-runtime-validation.md"
+  ],
+  "tested_platform_paths_clean_at_runtime_start": true,
+  "repo_location": "$HOME/gtr-ai",
+  "disposable_fixture_root": "/tmp/gtr-crv-wp01.aATgmHbk",
+  "native_wsl2_filesystem": "ext4",
+  "kernel_architecture": "Linux 6.6.114.1-microsoft-standard-WSL2 x86_64",
+  "os": "Ubuntu 24.04.5 LTS",
+  "node": "v24.22.3",
+  "npm": "11.19.1",
+  "node_abi": "137",
+  "pnpm_cli_observed": "12.23.0",
+  "python": "Python 3.12.3",
+  "gcc": "13.3.0",
+  "make": null,
+  "available_cpu_threads": 16,
+  "network_policy": "Public npm only for registry review, script-disabled clean install and advisories. Frozen installation and runtime probes used a separate Linux network namespace with sanitized environment; no provider inference."
+}
