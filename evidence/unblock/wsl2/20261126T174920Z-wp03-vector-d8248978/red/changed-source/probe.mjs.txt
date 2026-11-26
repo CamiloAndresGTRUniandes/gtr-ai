@@ -1,0 +1,2 @@
+// Experimental public CLI; synthetic data only.
+console.log(JSON.stringify({ backend: process.argv[2] }));

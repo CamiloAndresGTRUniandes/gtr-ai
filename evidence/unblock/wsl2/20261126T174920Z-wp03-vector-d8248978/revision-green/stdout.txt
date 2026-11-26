@@ -1,0 +1,13 @@
+{"backend":"better-sqlite3","stdout":"{\"backend\":\"better-sqlite3\",\"bindingVersion\":\"12.11.1\",\"sqliteVersion\":\"3.53.2\",\"extensionPackageVersion\":\"0.1.9\",\"extensionVersion\":\"v0.1.9\",\"fts\":{\"positive\":[{\"rowid\":1,\"content\":\"synthetic amber archive\"}],\"negative\":[],\"count\":3},\"rowids\":[1,2,3],\"rejected\":[{\"input\":\"not-an-integer\",\"error\":\"Only integers are allows for primary key values on vectors\",\"beforeCount\":3,\"afterCount\":3,\"beforeRows\":[1,2,3],\"afterRows\":[1,2,3],\"afterNearest\":[{\"rowid\":1,\"distance\":0.141421377658844},{\"rowid\":2,\"distance\":1.2727922201156616}]},{\"input\":1.5,\"error\":\"Only integers are allows for primary key values on vectors\",\"beforeCount\":3,\"afterCount\":3,\"beforeRows\":[1,2,3],\"afterRows\":[1,2,3],\"afterNearest\":[{\"rowid\":1,\"distance\":0.141421377658844},{\"rowid\":2,\"distance\":1.2727922201156616}]}],\"nearest\":[{\"rowid\":1,\"distance\":0.141421377658844},{\"rowid\":2,\"distance\":1.2727922201156616}]}\n","stderr":"","exit":0,"signal":null}
+{"backend":"node:sqlite","stdout":"{\"backend\":\"node:sqlite\",\"bindingVersion\":\"24.22.3\",\"sqliteVersion\":\"3.54.1\",\"extensionPackageVersion\":\"0.1.9\",\"extensionVersion\":\"v0.1.9\",\"fts\":{\"positive\":[{\"rowid\":1,\"content\":\"synthetic amber archive\"}],\"negative\":[],\"count\":3},\"rowids\":[1,2,3],\"rejected\":[{\"input\":\"not-an-integer\",\"error\":\"Only integers are allows for primary key values on vectors\",\"beforeCount\":3,\"afterCount\":3,\"beforeRows\":[1,2,3],\"afterRows\":[1,2,3],\"afterNearest\":[{\"rowid\":1,\"distance\":0.141421377658844},{\"rowid\":2,\"distance\":1.2727922201156616}]},{\"input\":1.5,\"error\":\"Only integers are allows for primary key values on vectors\",\"beforeCount\":3,\"afterCount\":3,\"beforeRows\":[1,2,3],\"afterRows\":[1,2,3],\"afterNearest\":[{\"rowid\":1,\"distance\":0.141421377658844},{\"rowid\":2,\"distance\":1.2727922201156616}]}],\"nearest\":[{\"rowid\":1,\"distance\":0.141421377658844},{\"rowid\":2,\"distance\":1.2727922201156616}]}\n","stderr":"","exit":0,"signal":null}
+✔ better-sqlite3: real FTS5, rejected rowids, stable insertions and exact nearest neighbors (41.183559ms)
+✔ node:sqlite: real FTS5, rejected rowids, stable insertions and exact nearest neighbors (36.082756ms)
+✔ equivalent synthetic workload returns identical FTS and vector results across bindings (0.943706ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 123.914182

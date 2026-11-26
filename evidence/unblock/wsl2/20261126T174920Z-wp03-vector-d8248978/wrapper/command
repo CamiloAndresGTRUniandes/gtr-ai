@@ -1,0 +1,1 @@
+timeout --kill-after=2s 12s env -i PATH=/usr/bin:/bin unshare -Urn /usr/bin/node spikes/core-runtime-validation/platform/experiments/wp03-vector/run.mjs
