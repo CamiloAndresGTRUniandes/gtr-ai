@@ -1,0 +1,74 @@
+{
+  "command": [
+    "/usr/bin/node",
+    "/tmp/gtr-crv-wp03-recovery.qcyacWEB/source/actor.mjs",
+    "/tmp/gtr-crv-wp03-recovery.qcyacWEB/db-Vi8rfi/test.sqlite"
+  ],
+  "pid": 33917,
+  "started": "2026-11-26T18:03:10.752Z",
+  "stdin": "{\"op\":\"open\",\"value\":\"initialize\"}\n{\"op\":\"beginWrite\",\"value\":\"durable\"}\n",
+  "stdout": "{\"op\":\"open\",\"ok\":true,\"version\":\"12.11.1\",\"sqliteVersion\":\"3.53.2\",\"wal\":\"wal\",\"synchronous\":2,\"busyTimeout\":150,\"elapsedMs\":11.189011,\"resources\":{\"userCPUTime\":17491,\"systemCPUTime\":10494,\"maxRSS\":53180,\"sharedMemorySize\":0,\"unsharedDataSize\":0,\"unsharedStackSize\":0,\"minorPageFault\":3655,\"majorPageFault\":0,\"swappedOut\":0,\"fsRead\":0,\"fsWrite\":152,\"ipcSent\":0,\"ipcReceived\":0,\"signalsCount\":0,\"voluntaryContextSwitches\":55,\"involuntaryContextSwitches\":0}}\n{\"op\":\"beginWrite\",\"ok\":true,\"elapsedMs\":0.06029399999999896,\"resources\":{\"userCPUTime\":17929,\"systemCPUTime\":10757,\"maxRSS\":53436,\"sharedMemorySize\":0,\"unsharedDataSize\":0,\"unsharedStackSize\":0,\"minorPageFault\":3675,\"majorPageFault\":0,\"swappedOut\":0,\"fsRead\":0,\"fsWrite\":152,\"ipcSent\":0,\"ipcReceived\":0,\"signalsCount\":0,\"voluntaryContextSwitches\":56,\"involuntaryContextSwitches\":0}}\n",
+  "stderr": "",
+  "events": [
+    {
+      "op": "open",
+      "ok": true,
+      "version": "12.11.1",
+      "sqliteVersion": "3.53.2",
+      "wal": "wal",
+      "synchronous": 2,
+      "busyTimeout": 150,
+      "elapsedMs": 11.189011,
+      "resources": {
+        "userCPUTime": 17491,
+        "systemCPUTime": 10494,
+        "maxRSS": 53180,
+        "sharedMemorySize": 0,
+        "unsharedDataSize": 0,
+        "unsharedStackSize": 0,
+        "minorPageFault": 3655,
+        "majorPageFault": 0,
+        "swappedOut": 0,
+        "fsRead": 0,
+        "fsWrite": 152,
+        "ipcSent": 0,
+        "ipcReceived": 0,
+        "signalsCount": 0,
+        "voluntaryContextSwitches": 55,
+        "involuntaryContextSwitches": 0
+      }
+    },
+    {
+      "op": "beginWrite",
+      "ok": true,
+      "elapsedMs": 0.06029399999999896,
+      "resources": {
+        "userCPUTime": 17929,
+        "systemCPUTime": 10757,
+        "maxRSS": 53436,
+        "sharedMemorySize": 0,
+        "unsharedDataSize": 0,
+        "unsharedStackSize": 0,
+        "minorPageFault": 3675,
+        "majorPageFault": 0,
+        "swappedOut": 0,
+        "fsRead": 0,
+        "fsWrite": 152,
+        "ipcSent": 0,
+        "ipcReceived": 0,
+        "signalsCount": 0,
+        "voluntaryContextSwitches": 56,
+        "involuntaryContextSwitches": 0
+      }
+    }
+  ],
+  "timeout": false,
+  "beforeKill": {
+    "status": "Name:\tMainThread\nUmask:\t0022\nState:\tS (sleeping)\nTgid:\t33917\nNgid:\t0\nPid:\t33917\nPPid:\t33882\nTracerPid:\t0\nUid:\t0\t0\t0\t0\nGid:\t0\t0\t0\t0\nFDSize:\t64\nGroups:\t65534 65534 65534 65534 65534 65534 65534 65534 65534 65534 65534 0 \nNStgid:\t33917\nNSpid:\t33917\nNSpgid:\t33865\nNSsid:\t33823\nKthread:\t0\nVmPeak:\t 1411316 kB\nVmSize:\t 1411316 kB\nVmLck:\t       0 kB\nVmPin:\t       0 kB\nVmHWM:\t   53944 kB\nVmRSS:\t   53944 kB\nRssAnon:\t   11104 kB\nRssFile:\t   42840 kB\nRssShmem:\t       0 kB\nVmData:\t  575960 kB\nVmStk:\t     132 kB\nVmExe:\t   43728 kB\nVmLib:\t    6000 kB\nVmPTE:\t     596 kB\nVmSwap:\t       0 kB\nHugetlbPages:\t       0 kB\nCoreDumping:\t0\nTHP_enabled:\t1\nuntag_mask:\t0xffffffffffffffff\nThreads:\t7\nSigQ:\t1/104153\nSigPnd:\t0000000000000000\nShdPnd:\t0000000000000000\nSigBlk:\t0000000000000000\nSigIgn:\t0000000001001000\nSigCgt:\t0000000100004602\nCapInh:\t0000000000000000\nCapPrm:\t000001ffffffffff\nCapEff:\t000001ffffffffff\nCapBnd:\t000001ffffffffff\nCapAmb:\t0000000000000000\nNoNewPrivs:\t0\nSeccomp:\t0\nSeccomp_filters:\t0\nSpeculation_Store_Bypass:\tthread vulnerable\nSpeculationIndirectBranch:\tconditional enabled\nCpus_allowed:\tffff\nCpus_allowed_list:\t0-15\nMems_allowed:\t00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001\nMems_allowed_list:\t0\nvoluntary_ctxt_switches:\t18\nnonvoluntary_ctxt_switches:\t0\n",
+    "stat": "33917 (MainThread) S 33882 33865 33823 0 -1 4194304 3676 0 0 0 1 1 0 0 20 0 7 0 5551063 1445187584 13359 18446744073709551615 7655424 52430497 140724809326000 0 0 0 0 16781312 17922 0 0 0 17 14 0 0 0 0 0 112735664 112907360 568913920 140724809334364 140724809334489 140724809334489 140724809334762 0\n"
+  },
+  "exit": null,
+  "signal": "SIGKILL",
+  "ended": "2026-11-26T18:03:10.788Z",
+  "durationMs": 35.93674000000004
+}

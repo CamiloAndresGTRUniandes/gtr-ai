@@ -1,0 +1,214 @@
+{
+  "command": [
+    "/usr/bin/node",
+    "/tmp/gtr-crv-wp03-recovery.qcyacWEB/source/actor.mjs",
+    "/tmp/gtr-crv-wp03-recovery.qcyacWEB/db-68IXdN/test.sqlite"
+  ],
+  "pid": 33910,
+  "started": "2026-11-26T18:03:10.553Z",
+  "stdin": "{\"op\":\"open\"}\n{\"op\":\"read\"}\n{\"op\":\"write\",\"value\":\"rejected\"}\n{\"op\":\"read\"}\n{\"op\":\"read\"}\n{\"op\":\"write\",\"value\":\"later\"}\n{\"op\":\"stop\"}\n",
+  "stdout": "{\"op\":\"open\",\"ok\":true,\"version\":\"12.11.1\",\"sqliteVersion\":\"3.53.2\",\"wal\":\"wal\",\"synchronous\":2,\"busyTimeout\":150,\"elapsedMs\":2.022317000000001,\"resources\":{\"userCPUTime\":19137,\"systemCPUTime\":9568,\"maxRSS\":52864,\"sharedMemorySize\":0,\"unsharedDataSize\":0,\"unsharedStackSize\":0,\"minorPageFault\":3639,\"majorPageFault\":0,\"swappedOut\":0,\"fsRead\":0,\"fsWrite\":0,\"ipcSent\":0,\"ipcReceived\":0,\"signalsCount\":0,\"voluntaryContextSwitches\":42,\"involuntaryContextSwitches\":0}}\n{\"op\":\"read\",\"ok\":true,\"state\":{\"rows\":[{\"id\":1,\"value\":\"seed\"}],\"sequence\":1},\"elapsedMs\":0.07628800000000169,\"resources\":{\"userCPUTime\":19785,\"systemCPUTime\":9568,\"maxRSS\":52992,\"sharedMemorySize\":0,\"unsharedDataSize\":0,\"unsharedStackSize\":0,\"minorPageFault\":3659,\"majorPageFault\":0,\"swappedOut\":0,\"fsRead\":0,\"fsWrite\":0,\"ipcSent\":0,\"ipcReceived\":0,\"signalsCount\":0,\"voluntaryContextSwitches\":43,\"involuntaryContextSwitches\":0}}\n{\"op\":\"write\",\"ok\":false,\"code\":\"SQLITE_BUSY\",\"message\":\"database is locked\",\"elapsedMs\":155.06057700000002,\"resources\":{\"userCPUTime\":20814,\"systemCPUTime\":9568,\"maxRSS\":53120,\"sharedMemorySize\":0,\"unsharedDataSize\":0,\"unsharedStackSize\":0,\"minorPageFault\":3662,\"majorPageFault\":0,\"swappedOut\":0,\"fsRead\":0,\"fsWrite\":0,\"ipcSent\":0,\"ipcReceived\":0,\"signalsCount\":0,\"voluntaryContextSwitches\":54,\"involuntaryContextSwitches\":0}}\n{\"op\":\"read\",\"ok\":true,\"state\":{\"rows\":[{\"id\":1,\"value\":\"seed\"}],\"sequence\":1},\"elapsedMs\":0.10710300000002348,\"resources\":{\"userCPUTime\":21218,\"systemCPUTime\":9568,\"maxRSS\":53120,\"sharedMemorySize\":0,\"unsharedDataSize\":0,\"unsharedStackSize\":0,\"minorPageFault\":3663,\"majorPageFault\":0,\"swappedOut\":0,\"fsRead\":0,\"fsWrite\":0,\"ipcSent\":0,\"ipcReceived\":0,\"signalsCount\":0,\"voluntaryContextSwitches\":55,\"involuntaryContextSwitches\":0}}\n{\"op\":\"read\",\"ok\":true,\"state\":{\"rows\":[{\"id\":1,\"value\":\"seed\"}],\"sequence\":1},\"elapsedMs\":0.047989999999998645,\"resources\":{\"userCPUTime\":21669,\"systemCPUTime\":9568,\"maxRSS\":53120,\"sharedMemorySize\":0,\"unsharedDataSize\":0,\"unsharedStackSize\":0,\"minorPageFault\":3668,\"majorPageFault\":0,\"swappedOut\":0,\"fsRead\":0,\"fsWrite\":0,\"ipcSent\":0,\"ipcReceived\":0,\"signalsCount\":0,\"voluntaryContextSwitches\":57,\"involuntaryContextSwitches\":0}}\n{\"op\":\"write\",\"ok\":true,\"elapsedMs\":2.019058000000001,\"resources\":{\"userCPUTime\":22117,\"systemCPUTime\":9568,\"maxRSS\":53120,\"sharedMemorySize\":0,\"unsharedDataSize\":0,\"unsharedStackSize\":0,\"minorPageFault\":3670,\"majorPageFault\":0,\"swappedOut\":0,\"fsRead\":0,\"fsWrite\":24,\"ipcSent\":0,\"ipcReceived\":0,\"signalsCount\":0,\"voluntaryContextSwitches\":62,\"involuntaryContextSwitches\":0}}\n{\"op\":\"stop\",\"ok\":true,\"elapsedMs\":3.7870410000000163,\"resources\":{\"userCPUTime\":23225,\"systemCPUTime\":9568,\"maxRSS\":53120,\"sharedMemorySize\":0,\"unsharedDataSize\":0,\"unsharedStackSize\":0,\"minorPageFault\":3674,\"majorPageFault\":0,\"swappedOut\":0,\"fsRead\":0,\"fsWrite\":48,\"ipcSent\":0,\"ipcReceived\":0,\"signalsCount\":0,\"voluntaryContextSwitches\":67,\"involuntaryContextSwitches\":0}}\n",
+  "stderr": "",
+  "events": [
+    {
+      "op": "open",
+      "ok": true,
+      "version": "12.11.1",
+      "sqliteVersion": "3.53.2",
+      "wal": "wal",
+      "synchronous": 2,
+      "busyTimeout": 150,
+      "elapsedMs": 2.022317000000001,
+      "resources": {
+        "userCPUTime": 19137,
+        "systemCPUTime": 9568,
+        "maxRSS": 52864,
+        "sharedMemorySize": 0,
+        "unsharedDataSize": 0,
+        "unsharedStackSize": 0,
+        "minorPageFault": 3639,
+        "majorPageFault": 0,
+        "swappedOut": 0,
+        "fsRead": 0,
+        "fsWrite": 0,
+        "ipcSent": 0,
+        "ipcReceived": 0,
+        "signalsCount": 0,
+        "voluntaryContextSwitches": 42,
+        "involuntaryContextSwitches": 0
+      }
+    },
+    {
+      "op": "read",
+      "ok": true,
+      "state": {
+        "rows": [
+          {
+            "id": 1,
+            "value": "seed"
+          }
+        ],
+        "sequence": 1
+      },
+      "elapsedMs": 0.07628800000000169,
+      "resources": {
+        "userCPUTime": 19785,
+        "systemCPUTime": 9568,
+        "maxRSS": 52992,
+        "sharedMemorySize": 0,
+        "unsharedDataSize": 0,
+        "unsharedStackSize": 0,
+        "minorPageFault": 3659,
+        "majorPageFault": 0,
+        "swappedOut": 0,
+        "fsRead": 0,
+        "fsWrite": 0,
+        "ipcSent": 0,
+        "ipcReceived": 0,
+        "signalsCount": 0,
+        "voluntaryContextSwitches": 43,
+        "involuntaryContextSwitches": 0
+      }
+    },
+    {
+      "op": "write",
+      "ok": false,
+      "code": "SQLITE_BUSY",
+      "message": "database is locked",
+      "elapsedMs": 155.06057700000002,
+      "resources": {
+        "userCPUTime": 20814,
+        "systemCPUTime": 9568,
+        "maxRSS": 53120,
+        "sharedMemorySize": 0,
+        "unsharedDataSize": 0,
+        "unsharedStackSize": 0,
+        "minorPageFault": 3662,
+        "majorPageFault": 0,
+        "swappedOut": 0,
+        "fsRead": 0,
+        "fsWrite": 0,
+        "ipcSent": 0,
+        "ipcReceived": 0,
+        "signalsCount": 0,
+        "voluntaryContextSwitches": 54,
+        "involuntaryContextSwitches": 0
+      }
+    },
+    {
+      "op": "read",
+      "ok": true,
+      "state": {
+        "rows": [
+          {
+            "id": 1,
+            "value": "seed"
+          }
+        ],
+        "sequence": 1
+      },
+      "elapsedMs": 0.10710300000002348,
+      "resources": {
+        "userCPUTime": 21218,
+        "systemCPUTime": 9568,
+        "maxRSS": 53120,
+        "sharedMemorySize": 0,
+        "unsharedDataSize": 0,
+        "unsharedStackSize": 0,
+        "minorPageFault": 3663,
+        "majorPageFault": 0,
+        "swappedOut": 0,
+        "fsRead": 0,
+        "fsWrite": 0,
+        "ipcSent": 0,
+        "ipcReceived": 0,
+        "signalsCount": 0,
+        "voluntaryContextSwitches": 55,
+        "involuntaryContextSwitches": 0
+      }
+    },
+    {
+      "op": "read",
+      "ok": true,
+      "state": {
+        "rows": [
+          {
+            "id": 1,
+            "value": "seed"
+          }
+        ],
+        "sequence": 1
+      },
+      "elapsedMs": 0.047989999999998645,
+      "resources": {
+        "userCPUTime": 21669,
+        "systemCPUTime": 9568,
+        "maxRSS": 53120,
+        "sharedMemorySize": 0,
+        "unsharedDataSize": 0,
+        "unsharedStackSize": 0,
+        "minorPageFault": 3668,
+        "majorPageFault": 0,
+        "swappedOut": 0,
+        "fsRead": 0,
+        "fsWrite": 0,
+        "ipcSent": 0,
+        "ipcReceived": 0,
+        "signalsCount": 0,
+        "voluntaryContextSwitches": 57,
+        "involuntaryContextSwitches": 0
+      }
+    },
+    {
+      "op": "write",
+      "ok": true,
+      "elapsedMs": 2.019058000000001,
+      "resources": {
+        "userCPUTime": 22117,
+        "systemCPUTime": 9568,
+        "maxRSS": 53120,
+        "sharedMemorySize": 0,
+        "unsharedDataSize": 0,
+        "unsharedStackSize": 0,
+        "minorPageFault": 3670,
+        "majorPageFault": 0,
+        "swappedOut": 0,
+        "fsRead": 0,
+        "fsWrite": 24,
+        "ipcSent": 0,
+        "ipcReceived": 0,
+        "signalsCount": 0,
+        "voluntaryContextSwitches": 62,
+        "involuntaryContextSwitches": 0
+      }
+    },
+    {
+      "op": "stop",
+      "ok": true,
+      "elapsedMs": 3.7870410000000163,
+      "resources": {
+        "userCPUTime": 23225,
+        "systemCPUTime": 9568,
+        "maxRSS": 53120,
+        "sharedMemorySize": 0,
+        "unsharedDataSize": 0,
+        "unsharedStackSize": 0,
+        "minorPageFault": 3674,
+        "majorPageFault": 0,
+        "swappedOut": 0,
+        "fsRead": 0,
+        "fsWrite": 48,
+        "ipcSent": 0,
+        "ipcReceived": 0,
+        "signalsCount": 0,
+        "voluntaryContextSwitches": 67,
+        "involuntaryContextSwitches": 0
+      }
+    }
+  ],
+  "timeout": false,
+  "exit": 0,
+  "signal": null,
+  "ended": "2026-11-26T18:03:10.750Z",
+  "durationMs": 197.636523
+}

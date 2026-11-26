@@ -1,0 +1,12 @@
+✔ WAL: independent writer commit does not block an active reader snapshot; later read sees commit (85.364946ms)
+✔ independent writer busy timeout rejects atomically; same writer succeeds after lock release (236.692648ms)
+✔ SIGKILL before commit acknowledgement: independent recovery and integrity (79.310274ms)
+✔ SIGKILL after commit acknowledgement: independent recovery and integrity (76.094028ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 520.30567

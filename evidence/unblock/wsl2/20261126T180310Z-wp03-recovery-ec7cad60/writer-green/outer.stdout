@@ -1,0 +1,13 @@
+✔ WAL: independent writer commit does not block an active reader snapshot; later read sees commit (94.310525ms)
+✔ independent writer busy timeout rejects atomically; same writer succeeds after lock release (239.982231ms)
+✔ SIGKILL before commit acknowledgement: independent recovery and integrity (79.027817ms)
+✔ SIGKILL after commit acknowledgement: independent recovery and integrity (79.220609ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 535.747303
+{"root":"/tmp/gtr-crv-wp03-recovery.BkXZRGNV","exit":0,"signal":null,"timeout":false}

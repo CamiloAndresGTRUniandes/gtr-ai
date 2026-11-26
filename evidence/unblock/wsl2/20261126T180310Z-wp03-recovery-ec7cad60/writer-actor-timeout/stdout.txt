@@ -1,0 +1,30 @@
+✖ WAL: independent writer commit does not block an active reader snapshot; later read sees commit (12012.177531ms)
+✖ independent writer busy timeout rejects atomically; same writer succeeds after lock release (12010.565827ms)
+✖ SIGKILL before commit acknowledgement: independent recovery and integrity (12006.454596ms)
+✖ SIGKILL after commit acknowledgement: independent recovery and integrity (12009.513736ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 0
+ℹ fail 0
+ℹ cancelled 4
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 48079.898767
+
+✖ failing tests:
+
+test at contract.test.mjs:78:1
+✖ WAL: independent writer commit does not block an active reader snapshot; later read sees commit (12012.177531ms)
+  'test timed out after 12000ms'
+
+test at contract.test.mjs:91:1
+✖ independent writer busy timeout rejects atomically; same writer succeeds after lock release (12010.565827ms)
+  'test timed out after 12000ms'
+
+test at contract.test.mjs:107:3
+✖ SIGKILL before commit acknowledgement: independent recovery and integrity (12006.454596ms)
+  'test timed out after 12000ms'
+
+test at contract.test.mjs:107:3
+✖ SIGKILL after commit acknowledgement: independent recovery and integrity (12009.513736ms)
+  'test timed out after 12000ms'

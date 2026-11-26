@@ -1,0 +1,45 @@
+{
+  "command": [
+    "/usr/bin/node",
+    "/tmp/gtr-crv-wp03-recovery.BKgDbUgp/source/actor.mjs",
+    "/tmp/gtr-crv-wp03-recovery.BKgDbUgp/db-rprAoy/test.sqlite"
+  ],
+  "pid": 31287,
+  "started": "2026-11-26T17:59:40.186Z",
+  "stdout": "{\"op\":\"open\",\"ok\":true,\"version\":\"12.11.1\",\"wal\":\"wal\",\"synchronous\":2,\"busyTimeout\":150,\"elapsedMs\":15.478403999999998,\"resources\":{\"userCPUTime\":8284,\"systemCPUTime\":28995,\"maxRSS\":52928,\"sharedMemorySize\":0,\"unsharedDataSize\":0,\"unsharedStackSize\":0,\"minorPageFault\":3620,\"majorPageFault\":0,\"swappedOut\":0,\"fsRead\":0,\"fsWrite\":152,\"ipcSent\":0,\"ipcReceived\":0,\"signalsCount\":0,\"voluntaryContextSwitches\":59,\"involuntaryContextSwitches\":1}}\n",
+  "stderr": "",
+  "events": [
+    {
+      "op": "open",
+      "ok": true,
+      "version": "12.11.1",
+      "wal": "wal",
+      "synchronous": 2,
+      "busyTimeout": 150,
+      "elapsedMs": 15.478403999999998,
+      "resources": {
+        "userCPUTime": 8284,
+        "systemCPUTime": 28995,
+        "maxRSS": 52928,
+        "sharedMemorySize": 0,
+        "unsharedDataSize": 0,
+        "unsharedStackSize": 0,
+        "minorPageFault": 3620,
+        "majorPageFault": 0,
+        "swappedOut": 0,
+        "fsRead": 0,
+        "fsWrite": 152,
+        "ipcSent": 0,
+        "ipcReceived": 0,
+        "signalsCount": 0,
+        "voluntaryContextSwitches": 59,
+        "involuntaryContextSwitches": 1
+      }
+    }
+  ],
+  "timeout": false,
+  "exit": null,
+  "signal": "SIGKILL",
+  "ended": "2026-11-26T17:59:40.276Z",
+  "durationMs": 88.91902400000001
+}

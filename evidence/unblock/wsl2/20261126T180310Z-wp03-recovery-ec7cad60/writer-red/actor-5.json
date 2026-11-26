@@ -1,0 +1,69 @@
+{
+  "command": [
+    "/usr/bin/node",
+    "/tmp/gtr-crv-wp03-recovery.BKgDbUgp/source/actor.mjs",
+    "/tmp/gtr-crv-wp03-recovery.BKgDbUgp/db-KvwgdL/test.sqlite"
+  ],
+  "pid": 31315,
+  "started": "2026-11-26T17:59:40.355Z",
+  "stdout": "{\"op\":\"open\",\"ok\":true,\"version\":\"12.11.1\",\"wal\":\"wal\",\"synchronous\":2,\"busyTimeout\":150,\"elapsedMs\":15.375642999999997,\"resources\":{\"userCPUTime\":22166,\"systemCPUTime\":8866,\"maxRSS\":53056,\"sharedMemorySize\":0,\"unsharedDataSize\":0,\"unsharedStackSize\":0,\"minorPageFault\":3646,\"majorPageFault\":0,\"swappedOut\":0,\"fsRead\":0,\"fsWrite\":152,\"ipcSent\":0,\"ipcReceived\":0,\"signalsCount\":0,\"voluntaryContextSwitches\":53,\"involuntaryContextSwitches\":1}}\n{\"op\":\"beginWrite\",\"ok\":false,\"message\":\"transaction commands not implemented\",\"elapsedMs\":0.038210999999996886,\"resources\":{\"userCPUTime\":22676,\"systemCPUTime\":9070,\"maxRSS\":53184,\"sharedMemorySize\":0,\"unsharedDataSize\":0,\"unsharedStackSize\":0,\"minorPageFault\":3669,\"majorPageFault\":0,\"swappedOut\":0,\"fsRead\":0,\"fsWrite\":152,\"ipcSent\":0,\"ipcReceived\":0,\"signalsCount\":0,\"voluntaryContextSwitches\":53,\"involuntaryContextSwitches\":1}}\n",
+  "stderr": "",
+  "events": [
+    {
+      "op": "open",
+      "ok": true,
+      "version": "12.11.1",
+      "wal": "wal",
+      "synchronous": 2,
+      "busyTimeout": 150,
+      "elapsedMs": 15.375642999999997,
+      "resources": {
+        "userCPUTime": 22166,
+        "systemCPUTime": 8866,
+        "maxRSS": 53056,
+        "sharedMemorySize": 0,
+        "unsharedDataSize": 0,
+        "unsharedStackSize": 0,
+        "minorPageFault": 3646,
+        "majorPageFault": 0,
+        "swappedOut": 0,
+        "fsRead": 0,
+        "fsWrite": 152,
+        "ipcSent": 0,
+        "ipcReceived": 0,
+        "signalsCount": 0,
+        "voluntaryContextSwitches": 53,
+        "involuntaryContextSwitches": 1
+      }
+    },
+    {
+      "op": "beginWrite",
+      "ok": false,
+      "message": "transaction commands not implemented",
+      "elapsedMs": 0.038210999999996886,
+      "resources": {
+        "userCPUTime": 22676,
+        "systemCPUTime": 9070,
+        "maxRSS": 53184,
+        "sharedMemorySize": 0,
+        "unsharedDataSize": 0,
+        "unsharedStackSize": 0,
+        "minorPageFault": 3669,
+        "majorPageFault": 0,
+        "swappedOut": 0,
+        "fsRead": 0,
+        "fsWrite": 152,
+        "ipcSent": 0,
+        "ipcReceived": 0,
+        "signalsCount": 0,
+        "voluntaryContextSwitches": 53,
+        "involuntaryContextSwitches": 1
+      }
+    }
+  ],
+  "timeout": false,
+  "exit": null,
+  "signal": "SIGKILL",
+  "ended": "2026-11-26T17:59:40.398Z",
+  "durationMs": 43.79321899999999
+}
