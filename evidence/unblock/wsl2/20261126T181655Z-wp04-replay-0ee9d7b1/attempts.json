@@ -1,0 +1,56 @@
+[
+  {
+    "attempt": "initial-setup-failure",
+    "original_manifest_sha256": "7dd87b6c1c20d18b19efb89780c5ced1cf6880bbc986284a9b977d306a2fa9f6",
+    "original_manifest_entries": 82,
+    "child_stream_files": 51,
+    "passed": 0,
+    "total": 17,
+    "test_exit": 1
+  },
+  {
+    "attempt": "initial-green",
+    "original_manifest_sha256": "45ba9e56ba9faab3dc3d416e5b40c5500c08093d74839bb8851f8abb58fbc4ff",
+    "original_manifest_entries": 463,
+    "child_stream_files": 372,
+    "passed": 17,
+    "total": 17,
+    "test_exit": 0
+  },
+  {
+    "attempt": "behavior-red",
+    "original_manifest_sha256": "89cfdeba9ed9991843e04a531bd3e88ad049e269caf97d57bf5fcf5cd30f38a4",
+    "original_manifest_entries": 486,
+    "child_stream_files": 387,
+    "passed": 16,
+    "total": 19,
+    "test_exit": 1
+  },
+  {
+    "attempt": "expanded-green",
+    "original_manifest_sha256": "1ad13b2a99a7640050fd767cb6741cb05e818a06be5ab225e87a150acff73dda",
+    "original_manifest_entries": 536,
+    "child_stream_files": 435,
+    "passed": 19,
+    "total": 19,
+    "test_exit": 0
+  },
+  {
+    "attempt": "worker-final-green",
+    "original_manifest_sha256": "a0f43ac3e3f9f845548efa0f75a003ba5018335bec3a643f52dd50322cf54c2c",
+    "original_manifest_entries": 569,
+    "child_stream_files": 462,
+    "passed": 20,
+    "total": 20,
+    "test_exit": 0
+  },
+  {
+    "attempt": "exact-green",
+    "original_manifest_sha256": "8a7971b395ec4309c9ca20b441d82529090ea3950fc16f0a3f51bea2db602efb",
+    "original_manifest_entries": 569,
+    "child_stream_files": 462,
+    "passed": 20,
+    "total": 20,
+    "test_exit": 0
+  }
+]

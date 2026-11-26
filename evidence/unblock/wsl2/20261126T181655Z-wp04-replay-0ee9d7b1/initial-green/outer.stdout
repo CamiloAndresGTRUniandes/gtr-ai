@@ -1,0 +1,25 @@
+✔ preserve independent approve and durable final state (1377.41565ms)
+✔ preserve independent reject and durable final state (1206.54587ms)
+✔ negative workflow: exact rejection and no durable mutation (1183.838277ms)
+✔ negative phase: exact rejection and no durable mutation (1184.073849ms)
+✔ negative revision: exact rejection and no durable mutation (1233.480138ms)
+✔ negative digest: exact rejection and no durable mutation (1248.681663ms)
+✔ negative decision: exact rejection and no durable mutation (1173.156719ms)
+✔ negative extra: exact rejection and no durable mutation (1218.503522ms)
+✔ artifact bytes validated before protected execution (1241.196548ms)
+✔ duplicate approval and completed replay cannot repeat protected action (2060.704111ms)
+✔ concurrent approvals admit one decision and reject the loser exactly (1844.243893ms)
+✔ cancellation is durable and rejects subsequent approval without action (1605.10576ms)
+✔ bounded rework rejects stale revision and third rework without counters changing (3267.598995ms)
+✔ SIGKILL after independent success: reconcile before retry and fail closed (2480.644939ms)
+✔ SIGKILL after independent failure: reconcile before retry and fail closed (2374.77698ms)
+✔ SIGKILL after independent unknown: reconcile before retry and fail closed (2610.84857ms)
+✔ termination at durable interrupt resumes in independent process (1417.306958ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 28772.539936
