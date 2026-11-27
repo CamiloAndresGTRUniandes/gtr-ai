@@ -1,15 +1,19 @@
 # WP-02 direct ext4 lifecycle diagnostics (experimental Apply)
 
+For independent reproduction use the [supervised launch contract](../../RUNNER_CONTRACT.md).
+
 Scope: T11, S3/S4/S8/S13 only. This is not production code, independent Verify,
 a transport simulation, tool-policy validation, or completion of WP-02.
 
 ## Canonical bounded rerun
 
-From the repository root, with the already verified fixture present:
+From the repository root, only after separate execution authorization, with an
+already verified fixture and an existing ext4 scratch parent. Replace the absolute
+path placeholders; choose `wsl2` on WSL2 or `linux` on native Linux:
 
 ```sh
-env -i PATH=/usr/bin:/bin /usr/bin/timeout 45s /usr/bin/unshare -Urn /usr/bin/node spikes/core-runtime-validation/platform/experiments/wp02-diagnostics/run.mjs --self-test
-env -i PATH=/usr/bin:/bin /usr/bin/timeout 45s /usr/bin/unshare -Urn /usr/bin/node spikes/core-runtime-validation/platform/experiments/wp02-diagnostics/run.mjs --lifecycle
+env -i PATH=/usr/bin:/bin /usr/bin/timeout 45s /usr/bin/unshare -Urn /usr/bin/node spikes/core-runtime-validation/platform/experiments/wp02-diagnostics/run.mjs --fixture /absolute/path/to/frozen --scratch-parent /absolute/path/to/scratch --platform-profile wsl2 --self-test
+env -i PATH=/usr/bin:/bin /usr/bin/timeout 45s /usr/bin/unshare -Urn /usr/bin/node spikes/core-runtime-validation/platform/experiments/wp02-diagnostics/run.mjs --fixture /absolute/path/to/frozen --scratch-parent /absolute/path/to/scratch --platform-profile wsl2 --lifecycle
 ```
 
 Run each command in the foreground. No installation, rebuild, network access,
@@ -18,7 +22,9 @@ A missing namespace, pin, fixture or ext4 prerequisite fails closed. Do not run
 `probe.mjs` or `child.mjs` directly from the repository. No ambient environment
 variables other than PATH are accepted by the bootstrap.
 
-`run.mjs` accepts exactly one mode:
+`--fixture`, `--scratch-parent` and `--platform-profile <wsl2|linux>` are required.
+Paths must be absolute. Missing, duplicate or invalid bootstrap options print help
+and exit 2 before execution. Beyond those options, `run.mjs` accepts exactly one mode:
 
 - `--lifecycle`: real SDK import, in-memory SessionManager/settings, real
   ModelRuntime configuration, real AgentSession creation and disposal. Exit 0
@@ -34,14 +40,17 @@ Unknown/missing modes print execution help to stderr and exit 2.
 
 ## Isolation and attribution
 
-The bootstrap checks Node 24.22.3, WSL2 Linux, native ext4 magic, a single-user
+The bootstrap checks Node 24.22.3, the selected Linux/WSL2 profile, native ext4 magic, a single-user
 namespace mapping, no external interfaces or routes, the reviewed lock SHA-256
 `784b2200236df8f7f00a4caf439b48db29a528821b4be6128141d55d47929455`,
 fixture manifest equality, and every installed direct dependency/devDependency
-pin. It creates a new `/tmp/gtr-wp02-diagnostics-*` root and copies only this
-unit's executable sources. A local `node_modules` symlink resolves into
-`/tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules`; that fixture is only read,
-never installed into, edited or rebuilt. This is artifact reuse, not a fresh
+pin. The shared bootstrap validates fixture ownership, permissions, manifest/lock
+identity and canonical dependency-tree containment. It creates a new
+`gtr-wp02-diagnostics-*` root under the validated scratch parent and copies only
+this unit's executable sources. A local `node_modules` symlink resolves into the
+selected fixture; it is only read, never installed into, edited or rebuilt.
+A full fixture directory digest is checked again in `finally` after worker execution,
+including worker failure; mutation fails the runner. This is artifact reuse, not a fresh
 installation or a full transitive integrity re-verification. The symlink is not
 an OS-enforced read-only mount or a filesystem security sandbox.
 
@@ -75,7 +84,8 @@ the canonical shell command adds a final 45-second guard.
 
 The bootstrap prints `Evidence: <root>` on stderr and retains `inputs.json`
 (source revision, dirty status, per-source SHA-256, lock identity, pins,
-filesystem/OS/runtime metadata), `execution.json` (exact inner argv, UTC start/end,
+filesystem/OS/runtime metadata, selected profile, canonical scratch parent, fixture
+digest and Node/Git/timeout/unshare/time binary paths, versions and SHA-256), `execution.json` (exact inner argv, UTC start/end,
 exit/signal/error), and exact worker stdout/stderr logs. Each probe retains its
 own `results.json`, stdout/stderr, timestamps, duration, assertions, signals,
 timeouts and partial output. These disposable outputs are deliberately retained

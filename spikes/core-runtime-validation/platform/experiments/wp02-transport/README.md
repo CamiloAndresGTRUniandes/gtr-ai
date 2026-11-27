@@ -1,5 +1,7 @@
 # WP-02 deterministic transport — T15
 
+For independent reproduction use the [supervised launch contract](../../RUNNER_CONTRACT.md).
+
 Local Apply only, not independent SDD Verify. S3/S4: WSL2 native ext4 scratch,
 existing exact-pin offline fixture, no installs/builds, sanitized configuration,
 enforced `unshare -Urn`, no inference, real provider authentication or remote calls.
@@ -9,17 +11,29 @@ S13: parent retains canonical exact-revision evidence; these are private worker 
 
 ## Reproduce
 
-From the repository root, using Node 24.22.3 and the previously verified fixture:
+From the repository root, only after separate execution authorization, using Node
+24.22.3. Replace the absolute path placeholders with an already verified fixture
+and an existing ext4 scratch parent; use `linux` instead of `wsl2` on native Linux:
 
 ```sh
-env -i PATH=/usr/bin:/bin timeout 60s unshare -Urn node spikes/core-runtime-validation/platform/experiments/wp02-transport/run.mjs
+env -i PATH=/usr/bin:/bin timeout 60s unshare -Urn node spikes/core-runtime-validation/platform/experiments/wp02-transport/run.mjs --fixture /absolute/path/to/frozen --scratch-parent /absolute/path/to/scratch --platform-profile wsl2
 ```
 
+The three bootstrap options are required; no other arguments are accepted. Paths
+must be absolute and the profile must be `wsl2|linux`. Missing, duplicate or invalid
+bootstrap options print help and exit 2 before execution. The selected profile must
+match the running Linux/WSL2 kernel; Node, namespace and network guards remain enforced.
 The bootstrap checks the frozen manifest, all installed pins and lock SHA-256
 `784b2200236df8f7f00a4caf439b48db29a528821b4be6128141d55d47929455`.
-It copies this unit and the unchanged T11 supervisor to unique `/tmp/gtr-wp02-transport-*`
-scratch and resolves packages through a symlink to
-`/tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules`. It never edits that fixture.
+Shared validation also checks fixture ownership, permissions and canonical dependency-tree
+containment. It copies this unit and the unchanged T11 supervisor to unique
+`gtr-wp02-transport-*` scratch under the validated scratch parent and resolves packages
+through a symlink to the selected fixture's `node_modules`. It never edits that fixture;
+this is read-only reuse by convention, not an OS-enforced mount. A full fixture directory
+digest is checked in `finally` after worker execution, including worker failure;
+mutation fails the runner. `inputs.json` records the selected profile, canonical
+fixture/scratch paths, fixture digest and Node/Git/timeout/unshare/time binary paths,
+versions and SHA-256.
 An unavailable namespace or mismatched prerequisite fails closed before SDK execution.
 Each child has empty HOME/app/config/cache/work directories; no resource discovery.
 The resume child uses its own configuration and opens the first process's session.

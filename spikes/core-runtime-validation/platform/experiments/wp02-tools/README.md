@@ -1,25 +1,37 @@
 # WP-02 effective tool policy — T5
 
+For independent reproduction use the [supervised launch contract](../../RUNNER_CONTRACT.md).
+
 Local WSL2 Apply only, not formal SDD Verify. No production implementation,
 installation, native rebuild, dependency change, real inference, provider authentication,
 network request, mounted-filesystem access or historical evidence modification.
 
 ## Reproduce
 
-From the repository root:
+From the repository root, only after separate execution authorization. Replace
+both absolute path placeholders with an already verified fixture and an existing
+ext4 scratch parent; use `linux` instead of `wsl2` on native Linux:
 
 ```sh
-env -i PATH=/usr/bin:/bin timeout 60s unshare -Urn node spikes/core-runtime-validation/platform/experiments/wp02-tools/run.mjs
+env -i PATH=/usr/bin:/bin timeout 60s unshare -Urn node spikes/core-runtime-validation/platform/experiments/wp02-tools/run.mjs --fixture /absolute/path/to/frozen --scratch-parent /absolute/path/to/scratch --platform-profile wsl2
 ```
 
-No arguments or additional environment variables are accepted. The bootstrap requires
-Node 24.22.3, WSL2, native ext4 scratch, a single-UID user namespace and a network
+The three bootstrap options are required; no other arguments or additional environment
+variables are accepted. Paths must be absolute and the profile must be `wsl2|linux`.
+Missing, duplicate or invalid bootstrap options print help and exit 2 before execution.
+The bootstrap requires Node 24.22.3, the selected Linux/WSL2 profile, native ext4 scratch,
+a single-UID user namespace and a network
 namespace with no external interfaces/routes. It compares the exact platform manifest,
 frozen lock SHA-256 `784b2200236df8f7f00a4caf439b48db29a528821b4be6128141d55d47929455`,
-and every direct installed pin against the read-only fixture
-`/tmp/gtr-crv-wp01.aATgmHbk/frozen`. It creates its own private mkdtemp directory
-and copies these sources and the unchanged T11 supervisor. Only the frozen dependency
-tree is shared read-only. Each case has separate synthetic work/peer/session/HOME/app/
+and every direct installed pin against the selected read-only fixture. Shared validation
+also checks fixture ownership, permissions and canonical dependency-tree containment.
+It creates its own private `gtr-wp02-tools-*` mkdtemp directory under the validated
+scratch parent and copies these sources and the unchanged T11 supervisor. Only the
+frozen dependency tree is shared read-only by convention, not an OS-enforced mount.
+A full fixture directory digest is checked in `finally` after worker execution,
+including worker failure; mutation fails the runner. `inputs.json` records the selected
+profile, canonical fixture/scratch paths, fixture digest and Node/Git/timeout/unshare/time
+binary paths, versions and SHA-256. Each case has separate synthetic work/peer/session/HOME/app/
 config/cache directories. No mutable runtime state is shared between cases.
 The suite deadline is 50 seconds, each child 8 seconds, outer deadline 60 seconds.
 No existing registry reachability probe is attempted because network contact is forbidden.
