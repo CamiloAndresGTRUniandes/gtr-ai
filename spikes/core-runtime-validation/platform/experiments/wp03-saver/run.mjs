@@ -7,17 +7,25 @@ import { release } from 'node:os';
 import { execFileSync, spawnSync } from 'node:child_process';
 
 const source = dirname(fileURLToPath(import.meta.url));
-const root = realpathSync(process.argv[2]);
-const fixture = '/tmp/gtr-crv-wp01.aATgmHbk/frozen';
+import { readRunnerBootstrap, assertProfile, assertScratchFilesystem, validateFixture,
+  validateScratchParent, assertFixtureUnchanged, toolchainIdentity, assertContained, assertSeparatePaths, validateScratchRoot } from '../runner-bootstrap.mjs';
+const bootstrap = readRunnerBootstrap(process.argv.slice(2));
+assert.equal(bootstrap.runnerArgs.length, 1);
+assertProfile(bootstrap.platformProfile, { release: release() });
+if (bootstrap.platformProfile === 'wsl2') assert.match(release(), /WSL2/i);
+const scratchParent = validateScratchParent(bootstrap.scratchParent);
+const fixtureIdentity = validateFixture({ fixture: bootstrap.fixture, platformRoot: join(source, '../..'),
+  expectedLockSha256: '784b2200236df8f7f00a4caf439b48db29a528821b4be6128141d55d47929455' });
+const fixture = fixtureIdentity.realpath;
+assertSeparatePaths(fixture, scratchParent);
+const toolchain = toolchainIdentity();
+const root = validateScratchRoot(bootstrap.runnerArgs[0], scratchParent, 'gtr-crv-wp03-saver.');
 const sha = bytes => createHash('sha256').update(bytes).digest('hex');
-assert.equal(process.argv.length, 3);
-assert.match(root, /^\/tmp\/gtr-crv-wp03-saver\.[A-Za-z0-9]+$/);
 assert.equal(process.version, 'v24.22.3');
 assert.equal(process.platform, 'linux');
 assert.equal(process.arch, 'x64');
-assert.match(release(), /WSL2/i);
-assert.equal(statfsSync(root).type, 0xef53);
-assert.equal(statfsSync(source).type, 0xef53);
+assertScratchFilesystem(statfsSync(root).type);
+assertScratchFilesystem(statfsSync(source).type);
 assert.deepEqual(readFileSync('/proc/net/dev', 'utf8').trim().split('\n').slice(2).map(x => x.split(':')[0].trim()), ['lo']);
 assert.equal(readFileSync('/proc/net/route', 'utf8').trim().split('\n').length, 1);
 assert.deepEqual(Object.keys(process.env).sort(), ['HOME', 'PATH', 'TMPDIR', 'XDG_CACHE_HOME', 'XDG_CONFIG_HOME', 'XDG_DATA_HOME']);
@@ -33,10 +41,12 @@ for (const name of ['run.sh', 'run.mjs', 'contract.test.mjs', 'child.mjs', 'supe
   sourceDigests[name] = sha(readFileSync(join(source, name)));
 }
 symlinkSync(join(fixture, 'node_modules'), join(work, 'node_modules'), 'dir');
+assertContained(fixture, realpathSync(join(work, 'node_modules')));
 const git = args => execFileSync('/usr/bin/git', ['-C', source, ...args], { env: process.env, encoding: 'utf8' }).trim();
-const metadata = { cycle: 'core-runtime-validation', scope: 'T13 Apply self-check; not independent Verify',
+const metadata = { platformProfile: bootstrap.platformProfile, fixtureIdentity, toolchain, cycle: 'core-runtime-validation', scope: 'T13 Apply self-check; not independent Verify',
   sourceRevision: git(['rev-parse', 'HEAD']), dirtyStatus: git(['status', '--short']), sourceDigests,
-  standaloneCommand: 'bash spikes/core-runtime-validation/platform/experiments/wp03-saver/run.sh',
+  standaloneCommand: ['bash', 'spikes/core-runtime-validation/platform/experiments/wp03-saver/run.sh',
+    '--fixture', fixture, '--scratch-parent', scratchParent, '--platform-profile', bootstrap.platformProfile],
   environment: { node: process.version, versions: process.versions, os: release(), workspace: source,
     scratch: root, filesystemType: statfsSync(root).type, fixture, lockDigest,
     networkNamespace: readlinkSync('/proc/self/ns/net'), env: process.env,
@@ -52,6 +62,7 @@ writeFileSync(join(root, 'stdout.txt'), result.stdout ?? '');
 writeFileSync(join(root, 'stderr.txt'), result.stderr ?? '');
 Object.assign(metadata, { command: [process.execPath, ...args], ended: new Date().toISOString(), durationMs: performance.now() - start,
   exit: result.status, signal: result.signal, timeout: result.error?.code === 'ETIMEDOUT', error: result.error?.message ?? null });
+metadata.fixtureAfterDigest = assertFixtureUnchanged(fixture, fixtureIdentity.digest);
 writeFileSync(join(root, 'run.json'), JSON.stringify(metadata, null, 2) + '\n');
 process.stdout.write(result.stdout ?? '');
 process.stderr.write(result.stderr ?? '');

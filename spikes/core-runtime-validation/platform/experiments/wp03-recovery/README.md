@@ -1,5 +1,7 @@
 # WP-03 recovery / T16 — Apply experiment
 
+For independent reproduction use the [supervised launch contract](../../RUNNER_CONTRACT.md).
+
 Scope: S3 (native WSL2/ext4 metadata), S4 (offline fixture, empty environment/config,
 network namespace), S10 (cross-process WAL snapshots, independent writer contention,
 busy timeout, recovery before/after commit and integrity), S13 (pins and raw evidence).
@@ -10,19 +12,28 @@ This is not independent SDD Verify, full WP-03 validation or ADR adoption.
 From the repository root, with the already approved offline-built WP-01 fixture:
 
 ```sh
-bash spikes/core-runtime-validation/platform/experiments/wp03-recovery/run.sh
+bash spikes/core-runtime-validation/platform/experiments/wp03-recovery/run.sh \
+  --fixture /absolute/offline-fixture --scratch-parent /absolute/ext4-scratch \
+  --platform-profile wsl2
 ```
 
 No installation, build or network access. Requires Node 24.22.3 at `/usr/bin/node`,
-Linux x64 WSL2, ext4 `/tmp`, user/network namespaces, GNU time and timeout.
-The script creates a unique mode-0700 `/tmp/gtr-crv-wp03-recovery.*` directory,
+Linux x64, an existing ext4 scratch parent, user/network namespaces, GNU time and timeout.
+All three options are required; choose `wsl2` for a Microsoft WSL2 kernel or `linux`
+for native Linux. The fixture must be account-owned, not group/world-writable, and
+match the current platform manifest and pinned lock. Its canonical `node_modules`
+target and the scratch resolution symlink must stay inside the fixture. Metadata
+records profile, full fixture digest and toolchain paths/versions/SHA-256 identities;
+the runner asserts the fixture digest is unchanged after the suite.
+The script creates a unique mode-0700 `gtr-crv-wp03-recovery.*` under the validated parent,
 uses `env -i`, empty HOME/XDG directories, `unshare -Urn`, and a 60-second outer
 limit with two-second kill grace. The runner checks the platform, environment,
 loopback-only namespace and empty routing table. It checks both frozen lock digests
 (`784b2200236df8f7f00a4caf439b48db29a528821b4be6128141d55d47929455`),
 requires actual `better-sqlite3@12.11.1`, copies only this unit's sources to scratch
-and symlinks the immutable `/tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules` there.
-Do not replace that fixture or run package lifecycle scripts.
+and symlinks the selected fixture's `node_modules` there.
+Do not replace that fixture or run package lifecycle scripts. Direct `run.mjs`
+accepts only the three bootstrap options; its root remains the private `TMPDIR`.
 
 Four public process-contract tests use JSON-line stdio acknowledgements as barriers.
 No fixed sleeps determine transaction order. Each actor owns a real SQLite connection

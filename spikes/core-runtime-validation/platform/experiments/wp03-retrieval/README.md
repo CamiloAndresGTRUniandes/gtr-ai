@@ -1,10 +1,26 @@
 # WP-03 — Project-scoped SQLite retrieval
 
-Run from the checkout root on native WSL2 ext4, with the original frozen WP-01 fixture:
+For independent reproduction use the [supervised launch contract](../../RUNNER_CONTRACT.md).
+
+Run from the checkout root on Linux x64/ext4, with an existing offline WP-01 fixture:
 
 ```sh
-bash spikes/core-runtime-validation/platform/experiments/wp03-retrieval/run.sh
+bash spikes/core-runtime-validation/platform/experiments/wp03-retrieval/run.sh \
+  --fixture /absolute/offline-fixture --scratch-parent /absolute/ext4-scratch \
+  --platform-profile wsl2 [stage [pattern]]
 ```
+
+All three bootstrap options are required; replace the absolute paths above and omit
+the bracketed arguments to retain stage `green` and pattern `.*`, or supply them
+without brackets. Choose `wsl2` for a Microsoft WSL2 kernel or `linux` for native
+Linux. Direct `run.mjs` retains positional `root stage [pattern]` alongside these
+options; the canonical root must be `gtr-crv-wp03-retrieval.*` under the validated
+scratch parent. The wrapper creates that private root. Source and scratch remain
+ext4-only. The fixture must be account-owned, not group/world-writable, and match
+the current platform manifest and pinned lock. Its canonical `node_modules` target
+and the scratch dependency symlink must resolve inside the fixture. Metadata records
+profile, full fixture digest and toolchain paths/versions/SHA-256 identities; the
+runner asserts an unchanged fixture digest after the suite.
 
 The runner uses Node 24.22.3, separate file-backed databases for `better-sqlite3@12.11.1` and `node:sqlite`, and the frozen `sqlite-vec@0.1.9` binary. It installs nothing, checks the lock identity, runs with an empty inherited environment and a private network namespace, and emits a private evidence path with the source snapshot, streams, result, resources and two SHA-256 manifests.
 

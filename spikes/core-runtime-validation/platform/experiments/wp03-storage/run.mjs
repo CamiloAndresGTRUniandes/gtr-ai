@@ -8,21 +8,27 @@ import { fileURLToPath } from 'node:url';
 import { execFileSync, spawnSync } from 'node:child_process';
 
 const source = dirname(fileURLToPath(import.meta.url));
-const fixture = '/tmp/gtr-crv-wp01.aATgmHbk/frozen';
+import { readRunnerBootstrap, assertProfile, assertScratchFilesystem, validateFixture,
+  validateScratchParent, assertFixtureUnchanged, toolchainIdentity, assertContained, assertSeparatePaths, validateScratchRoot } from '../runner-bootstrap.mjs';
+const bootstrap = readRunnerBootstrap(process.argv.slice(2));
+assert.equal(bootstrap.runnerArgs.length, 0);
+assertProfile(bootstrap.platformProfile, { release: release() });
+if (bootstrap.platformProfile === 'wsl2') assert.match(release(), /microsoft.*WSL2/i);
+const scratchParent = validateScratchParent(bootstrap.scratchParent);
+const fixtureIdentity = validateFixture({ fixture: bootstrap.fixture, platformRoot: join(source, '../..'),
+  expectedLockSha256: '784b2200236df8f7f00a4caf439b48db29a528821b4be6128141d55d47929455' });
+const fixture = fixtureIdentity.realpath;
+assertSeparatePaths(fixture, scratchParent);
+const toolchain = toolchainIdentity();
 const lockDigest = '784b2200236df8f7f00a4caf439b48db29a528821b4be6128141d55d47929455';
 const sha = bytes => createHash('sha256').update(bytes).digest('hex');
-assert.equal(process.argv.length, 2);
 assert.equal(process.version, 'v24.22.3');
 assert.equal(process.platform, 'linux');
 assert.equal(arch(), 'x64');
-assert.match(release(), /microsoft.*WSL2/i);
 assert.deepEqual(Object.keys(process.env).sort(),
   ['HOME', 'PATH', 'TMPDIR', 'XDG_CACHE_HOME', 'XDG_CONFIG_HOME']);
-const root = process.env.TMPDIR;
-assert.match(root, /^\/tmp\/gtr-crv-wp03-storage\.[A-Za-z0-9]+$/);
-assert.equal(realpathSync(root), root);
-assert.equal(statSync(root).mode & 0o777, 0o700);
-assert.equal(statfsSync(root).type, 0xef53);
+const root = validateScratchRoot(process.env.TMPDIR, scratchParent, 'gtr-crv-wp03-storage.');
+assertScratchFilesystem(statfsSync(root).type);
 for (const [key, directory] of [['HOME', 'home'], ['XDG_CONFIG_HOME', 'config'], ['XDG_CACHE_HOME', 'cache']]) {
   assert.equal(process.env[key], join(root, directory));
   mkdirSync(process.env[key], { mode: 0o700 });
@@ -41,11 +47,12 @@ for (const file of ['probe.mjs', 'contract.test.mjs', 'run.mjs', 'README.md']) {
   sourceDigests[file] = sha(readFileSync(join(work, file)));
 }
 symlinkSync(join(fixture, 'node_modules'), join(work, 'node_modules'), 'dir');
+assertContained(fixture, realpathSync(join(work, 'node_modules')));
 const git = args => execFileSync('/usr/bin/git', ['-C', source, ...args],
   { encoding: 'utf8', env: process.env, timeout: 3000 }).trim();
 const command = [process.execPath, '--disable-warning=ExperimentalWarning', '--test',
   '--test-concurrency=1', join(work, 'contract.test.mjs')];
-const metadata = { cycle: 'core-runtime-validation', scope: 'T14 Apply public self-tests only',
+const metadata = { platformProfile: bootstrap.platformProfile, fixtureIdentity, toolchain, cycle: 'core-runtime-validation', scope: 'T14 Apply public self-tests only',
   sourceRevision: git(['rev-parse', 'HEAD']), dirtyStatus: git(['status', '--short']), sourceDigests,
   command, standaloneCommand: readFileSync(join(work, 'README.md'), 'utf8').split('```sh\n')[1].split('\n```')[0],
   environment: { node: process.version, versions: process.versions, os: release(), arch: arch(),
@@ -71,6 +78,7 @@ Object.assign(metadata, { ended: new Date().toISOString(),
   cleanup: 'Connections closed by probe finally blocks; all scratch and failed evidence retained; no deletion',
   limitations: ['Not independent Verify', 'No contention, crash, cross-process, saver or retrieval evidence',
     'Parent retains exact-revision evidence in canonical directories; this run uses dirty source digests'] });
+metadata.fixtureAfterDigest = assertFixtureUnchanged(fixture, fixtureIdentity.digest);
 writeFileSync(join(root, 'run.json'), JSON.stringify(metadata, null, 2) + '\n');
 writeFileSync(join(root, 'SHA256SUMS'), ['run-start.json', 'run.json', 'stdout.txt', 'stderr.txt',
   ...Object.keys(sourceDigests).map(file => `source/${file}`)]

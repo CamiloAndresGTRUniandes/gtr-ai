@@ -1,23 +1,33 @@
 # WP-03 initial corrected vector reproduction (T12)
 
+For independent reproduction use the [supervised launch contract](../../RUNNER_CONTRACT.md).
+
 Experimental Apply source and public CLI tests only. Not production, independent
 Verify, an ADR selection, or closure of SPK-007. Synthetic input only; zero inference
 calls, downloads, installs, rebuilds, or provider configuration. No npm command needed.
 
 ## Canonical bounded local rerun
 
-From the repository root on WSL2 Linux x64 with Node **24.22.3**:
+From the repository root on Linux x64 with Node **24.22.3**:
 
 ```sh
-env -i PATH=/usr/bin:/bin unshare -Urn /usr/bin/node spikes/core-runtime-validation/platform/experiments/wp03-vector/run.mjs
+env -i PATH=/usr/bin:/bin unshare -Urn /usr/bin/node spikes/core-runtime-validation/platform/experiments/wp03-vector/run.mjs \
+  --fixture /absolute/offline-fixture --scratch-parent /absolute/ext4-scratch \
+  --platform-profile wsl2
 ```
 
-No arguments are accepted. User/network namespaces must be available; failure is
-not permission to run with host networking. The runner rejects ambient environment
-variables, checks native ext4 scratch, and uses a fresh `/tmp/gtr-crv-wp03-vector-*`
-root. It copies only this unit's four source/help files, links read-only dependency
-resolution to the existing `/tmp/gtr-crv-wp01.aATgmHbk/frozen/node_modules`, and
-never installs, builds, or edits that fixture. The linkage is not a filesystem
+The three bootstrap options are required; no positional arguments are accepted.
+Choose `wsl2` for a Microsoft WSL2 kernel or `linux` for native Linux. User/network
+namespaces must be available; failure is not permission to use host networking.
+The runner rejects ambient environment variables, validates native ext4 scratch,
+and creates `gtr-crv-wp03-vector-*` under the selected existing scratch parent.
+It copies only this unit's four source/help files and links read-only dependency
+resolution to the selected fixture's `node_modules`. The fixture must be account-owned,
+not group/world-writable, and match the current platform manifest and pinned lock.
+Its canonical dependency target and the scratch symlink must resolve inside the
+fixture. Metadata records profile, full fixture digest and toolchain
+paths/versions/SHA-256 identities; the runner asserts an unchanged fixture digest
+after the suite. It never installs, builds, or edits that fixture. The linkage is not a filesystem
 security sandbox; no tested component is adversarial. No ambient HOME is inherited.
 
 The repository and fixture lock must both match SHA-256
