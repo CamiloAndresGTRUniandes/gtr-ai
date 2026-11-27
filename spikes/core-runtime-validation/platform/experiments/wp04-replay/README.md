@@ -1,16 +1,25 @@
 # WP-04 replay and reconciliation — local Apply only
 
+For independent reproduction use the [supervised launch contract](../../RUNNER_CONTRACT.md).
+
 Scope: T9, S11/S13. This directory extends, and does not modify, T13's maintained-saver evidence or T17's initial approval tests. No production component, dependency change, network service, formal Verify, or exactly-once claim is included.
 
 ## Run
 
+Supply all three required options, replacing the example paths with existing absolute paths:
+
 ```sh
-bash spikes/core-runtime-validation/platform/experiments/wp04-replay/run.sh
+bash spikes/core-runtime-validation/platform/experiments/wp04-replay/run.sh \
+  --fixture /absolute/path/to/frozen \
+  --scratch-parent /absolute/path/to/ext4-scratch \
+  --platform-profile wsl2
 ```
 
-The runner requires Node 24.22.3, WSL2 ext4, the existing frozen fixture `/tmp/gtr-crv-wp01.aATgmHbk/frozen`, its exact lock digest `784b2200236df8f7f00a4caf439b48db29a528821b4be6128141d55d47929455`, and usable `unshare -Urn`. It does not install or rebuild anything. It uses a private fresh `/tmp/gtr-crv-wp04-replay.*`, minimal environment, isolated network/user namespace, 180-second outer deadline, 165-second suite deadline, 12-second actor deadline, and 5-second external child deadline. Each test owns its own databases; only read-only dependency code is shared. Scratch is deliberately retained for evidence, not committed.
+Use `wsl2` for a Microsoft WSL2 kernel or `linux` for native Linux; mismatched profiles are rejected. No default fixture, scratch parent or profile is selected. The wrapper validates the scratch parent before creating a fresh mode-0700 `gtr-crv-wp04-replay.*` root there. It forwards the options unchanged to `node run.mjs <scratch-root> --fixture <absolute-path> --scratch-parent <absolute-path> --platform-profile <wsl2|linux>`; the entry point additionally requires the wrapper's isolated environment and network namespace, so invoke the wrapper, not a bare runner.
 
-`run.json` records source revision plus actual dirty-source digests, fixture identity, runtime/OS/filesystem, package/native-binding identity, command, timestamps, duration, exit/signal/timeout, and environment/limits. `stdout.txt` is the assertion stream; `stderr.txt`, per-process JSON and separate raw streams, external-process journals, SQLite files and outer GNU time measurements are retained. `source/` preserves the exact changed sources for that run. `SHA256SUMS` hashes observations without traversing the dependency symlink. The parent owns canonical evidence placement and revision attribution. A dirty source run is not an exact-commit result.
+The runner requires Node 24.22.3, Linux with ext4 source and scratch, an existing frozen fixture with its compiled binding, its exact lock digest `784b2200236df8f7f00a4caf439b48db29a528821b4be6128141d55d47929455`, and usable `unshare -Urn`. The fixture must belong to the current account, must not be group/world writable, must match the platform manifest and lockfile, and must contain its resolved `node_modules` target (no escaping symlink). It does not install or rebuild anything. It preserves a minimal environment, isolated network/user namespace, 180-second outer deadline, 165-second suite deadline, 12-second actor deadline, and 5-second external child deadline. Each test owns its own databases; only read-only dependency code is shared. A complete fixture digest is checked after the suite, including suite timeout/failure; mutation rejects the run. An outer forced termination can prevent this final check. Read-only reuse is a convention, not an immutable mount. Scratch is deliberately retained for evidence, not committed.
+
+`run.json` records source revision plus actual dirty-source digests, fixture identity, runtime/OS/filesystem, package/native-binding identity, command, timestamps, duration, exit/signal/timeout, and environment/limits. Its `bootstrap` field adds the selected profile, canonical scratch parent, validated fixture path/manifest/lock/full-tree digests, post-suite fixture digest, and Node/git/timeout/unshare/time executable paths, versions and SHA-256 identities. `stdout.txt` is the assertion stream; `stderr.txt`, per-process JSON and separate raw streams, external-process journals, SQLite files and outer GNU time measurements are retained. `source/` preserves the exact changed sources for that run. `SHA256SUMS` hashes observations without traversing the dependency symlink. The parent owns canonical evidence placement and revision attribution. A dirty source run is not an exact-commit result.
 
 ## Experimental command interface
 
