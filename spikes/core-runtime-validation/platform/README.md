@@ -6,9 +6,11 @@ No providers, SDK sessions, databases, file creation by the smoke source, or inf
 
 ## Public commands
 
-From this directory, `node --test test/contract.test.mjs` (or `npm test`) checks the
-manifest, strict build layout, and local fixture contracts without dependencies.
-It does not prove TypeScript compilation, workspace linking, or native loading.
+From this directory, `node --test test/*.test.mjs` checks the manifest, build layout,
+fixture guards and supervisor (synthetic processes only), without dependencies. The
+runner contracts require Linux/ext4 and GNU timeout. These checks do not prove
+TypeScript compilation, workspace linking, native loading or experiment results.
+For future authorized component runs, see the [supervised runner contract](RUNNER_CONTRACT.md).
 After the parent's dependency review and disposable installation:
 
 - `npm run typecheck`: strict NodeNext checking, no emit; expected exit 0.

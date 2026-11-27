@@ -25,7 +25,7 @@ test('public manifest pins the reviewed toolchain and exposes only explicit comm
     '@types/node': '24.19.4', typescript: '7.0.2', pnpm: '12.23.0',
   });
   assert.deepEqual(manifest.scripts, {
-    test: 'node --test test/contract.test.mjs',
+    test: 'node --test test/*.test.mjs',
     typecheck: 'tsc --noEmit',
     build: 'tsc',
     smoke: 'node dist/smoke.js',
