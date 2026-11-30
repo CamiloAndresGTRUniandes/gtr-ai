@@ -1,0 +1,4 @@
+public_path	source_path	sha256	state
+CONTRIBUTING.md	CONTRIBUTING.md	887557b9cbcccb3b6f249ad0367872bd59a21b0e7a04efc6c39f1aecd5f00078	candidate-not-cleared
+README.md	docs/changes/oss-01-licensing-and-publication-readiness/PUBLIC_README.md	0d1da94943ae3f0ca689c50876b053165b6406cddb4de24018b164bb299e0634	candidate-not-cleared
+SECURITY.md	SECURITY.md	6c5d4005e1bab91193e14545a4c7ee147aad3c4fd86cdaa42dea9de8a638c370	candidate-not-cleared
