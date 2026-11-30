@@ -113,6 +113,8 @@ for tool in node npm git python3 make gcc g++ ld unshare; do
 done
 run node 10 node --version
 [[ $(<"$evidence/node.stdout") == v24.22.3 ]]
+run node-abi 10 node -p 'process.versions.modules'
+[[ $(<"$evidence/node-abi.stdout") == 137 ]]
 run npm 10 npm --version
 [[ $(<"$evidence/npm.stdout") == 11.19.1 ]]
 run python 10 python3 --version
@@ -174,6 +176,13 @@ run node-gyp-version 10 node "$gyp" --version
 cd node_modules/better-sqlite3
 run native-build 180 /usr/bin/unshare -Urn /usr/bin/node "$gyp" rebuild --release --nodedir=/usr --python=/usr/bin/python3 --jobs=2
 cd "$work/fixture"
+# node-gyp Make may hardlink these exact outputs; materialize them before fixture admission.
+run build-output-links 30 node --input-type=module -e '
+import { pathToFileURL } from "node:url";
+const [source, fixture] = process.argv.slice(1);
+const { materializeBuildOutputs } = await import(pathToFileURL(source));
+console.log(JSON.stringify(materializeBuildOutputs(fixture)));
+' "$platform/experiments/materialize-build-outputs.mjs" "$work/fixture"
 run admission-load 15 node --input-type=commonjs -e '
 const a=require("node:assert/strict"),f=require("node:fs"),c=require("node:crypto");
 const vec=require("sqlite-vec"),Database=require("better-sqlite3");

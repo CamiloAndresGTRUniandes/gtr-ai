@@ -35,7 +35,7 @@ Before launch, independently inspect and record:
   must retain evidence even on SIGKILL, disk exhaustion or guest interruption.
   Do not start without a durable separate operator evidence destination.
 
-Provision Node v24.22.3, npm 11.19.1, working unprivileged user/network namespaces
+Provision Node v24.22.3 (module ABI 137), npm 11.19.1, working unprivileged user/network namespaces
 and the reviewed local compiler/Make/Python,
 Node headers under /usr, npm-bundled node-gyp and trusted OS tools beforehand.
 No installer, privileged operation or network configuration belongs in the script.
@@ -104,10 +104,18 @@ the supervisor's evidence as INCOMPLETE, never reinterpret absence as success.
 Preparation uses sanitized Git configuration/environment, no hooks/templates,
 rejects source symlinks/submodules, and checks an exact detached clean checkout.
 It copies package.json and package-lock.json from THAT checkout into the fixture.
-Only private npm state is used: npm ci --offline --ignore-scripts --no-audit --no-fund.
+Node API module ABI `137` is asserted before npm starts. Only private npm state is
+used: `npm ci --offline --ignore-scripts --no-audit --no-fund`. Input hashes do not
+prove offline cache completeness; any cache miss or nonzero install is a stop, with
+no network fallback or retry.
 Only better-sqlite3@12.11.1 is compiled using the local node-gyp inside `unshare -Urn`
 with a 180-second limit: `rebuild --release --nodedir=/usr --python=/usr/bin/python3 --jobs=2`.
-No lifecycle/prebuild downloads.
+No lifecycle/prebuild downloads. The pinned Make build may generate hardlinks for
+three `Release` COPY targets (the addon, the test extension, and `sqlite3.a`). The
+script records and materializes only those exact canonical output pairs when they
+share one inode with exactly two links; ordinary identical independent copies are
+left unchanged. Bytes and safe modes must match; unexpected paths, mismatches and
+extra links stop admission. The general fixture validator still rejects hardlinks.
 sqlite-vec@0.1.9 comes from the pinned lock. The bounded smoke opens in-memory
 SQLite only, loads vec on both bindings, checks vec version, records SQLite/Node/ABI
 versions, resolved paths and native hashes; it performs no experiment or model call.
@@ -120,7 +128,8 @@ for reproduction and recheck their identities without changing their permissions
 Successful script exit means PREPARED_PENDING_ADMISSION, never ADMITTED. Before
 admission, the independent operator checks all gates and raw streams, every command
 exit (including script.exit=0), clean checkout, frozen manifest/lock, npm dependency
-inventory, resolved toolchain/header hashes and native identities. Check completeness
+inventory, Node ABI `137`, resolved toolchain/header hashes, native identities and
+`build-output-links.stdout` (pair dispositions and hashes). Check completeness
 of toolchain coverage and that the installed Linux x64 vec artifact is lock-derived.
 Review compiler warnings and actual caps/usage; any timeout, kill, missing evidence,
 hash mismatch or unapproved input means INCOMPLETE/REJECTED, no retry or cleanup.
