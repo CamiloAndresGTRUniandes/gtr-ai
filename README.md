@@ -4,6 +4,12 @@ Start with [Archive report](docs/ARCHIVE_REPORT.md), [ADR registry](docs/ADR_REG
 
 No production code is included. Before merging an archive into `D:\GTR-AI`, extract it into a separate staging directory and review diffs before overwriting files. If reproducing historical experiments, follow the [reproduction instructions](verification/REPRODUCE.md) in a disposable copy: the scripts overwrite benchmark JSON. No experiments were rerun during Archive.
 
+## Licensing and contributions
+
+MIT is the intended licence for project-owned source. The root licence grant is pending confirmation of the copyright notice; this local branch is not cleared for publication. Dependency artefacts and historical third-party material are not relicensed. See [OSS-01](docs/changes/oss-01-licensing-and-publication-readiness/PROPOSAL.md) and [third-party notices](THIRD_PARTY_NOTICES.md) for what still needs review.
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing a change and [SECURITY.md](SECURITY.md) before reporting a vulnerability.
+
 ## Verify retained experimental evidence
 
 From the repository root on Linux or WSL, run:

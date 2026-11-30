@@ -1,6 +1,7 @@
 {
   "name": "@gtr-ai/core-runtime-platform-lab",
   "version": "0.0.0",
+  "license": "MIT",
   "private": true,
   "type": "module",
   "engines": { "node": "24.22.3", "npm": "11.19.1" },

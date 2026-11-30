@@ -1,0 +1,11 @@
+name	version	status	root_license_files	root_notice_files
+@earendil-works/pi-coding-agent	1.6.1	integrity-checked-cached-archive	not-observed	not-observed
+@langchain/core	1.5.1	integrity-checked-cached-archive	LICENSE:4ec67e4ca6e6721dba849b2ca82261597c86a61ee214bbf21416006b7b2d0478	not-observed
+@langchain/langgraph	1.7.5	integrity-checked-cached-archive	LICENSE:dbeab89f4ab409184f943dd1b882c3ece706b365eabc3569844e095cea247cde	not-observed
+@langchain/langgraph-checkpoint-sqlite	1.1.1	integrity-checked-cached-archive	LICENSE:dbeab89f4ab409184f943dd1b882c3ece706b365eabc3569844e095cea247cde	not-observed
+@types/node	24.19.4	integrity-checked-cached-archive	not-observed	not-observed
+better-sqlite3	12.11.1	integrity-checked-cached-archive	LICENSE:09856b52897c91ab67e7456ef43067019f31dfd3b87fda72e655736b1ebdee55	not-observed
+pnpm	12.23.0	integrity-checked-cached-archive	not-observed	not-observed
+sqlite-vec	0.1.9	integrity-checked-cached-archive	not-observed	not-observed
+typescript	7.0.2	integrity-checked-cached-archive	LICENSE:a7d00bfd54525bc694b6e32f64c7ebcf5e6b7ae3657be5cc12767bce74654a47	NOTICE.txt:f5c708b59114507b8b27b48181b6883d106bbca0c1634bbee45b5e344237b66b
+zod	4.6.7	integrity-checked-cached-archive	LICENSE:3f1189b28e3866e0d979968d466b78f813f76827cfdca1fbb124cc0a5c8841f8	not-observed

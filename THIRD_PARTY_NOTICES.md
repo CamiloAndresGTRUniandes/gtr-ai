@@ -1,0 +1,7 @@
+# Third-party notices and attribution gate
+
+**Not a final redistribution notice.** This change does not ship third-party sources, package archives, native addons, package caches, databases, or third-party documentation. Consult the [dependency inventory](docs/changes/oss-01-licensing-and-publication-readiness/DEPENDENCIES.md) for locked coordinates, publisher-declared licence strings, and verified archive evidence. Do not apply GTR-AI's intended MIT grant to dependencies, their transitive dependencies, bundled native sources, extensions, or other third-party material.
+
+Before distributing any third-party material, independently match it to the exact resolved package/version and artifact integrity; inspect the actual licence(s), copyright notices, upstream NOTICE files and bundled/native sources. Record the chosen licence for dual options and preserve required notices, disclaimers, source or attribution obligations applicable to the selected distribution. Keep any item with unresolved rights out of the allowlist. Merely referencing exact dependencies in a manifest is not redistribution of their archives or binaries.
+
+Known unresolved review includes the exact obligations carried by the Pi and LangGraph dependency graph, SQLite/vec/native sources and any bundled content; publisher metadata alone does not close these. No copyright line or upstream notice is inferred or fabricated.
