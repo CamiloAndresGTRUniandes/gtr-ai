@@ -1,22 +1,18 @@
 # OSS-01 — Licensing and publication readiness
 
-**Status:** Local implementation initiated. Publication HOLD. This SDD change is separate from the core runtime verification and does not change its frozen source or evidence.
+**Status:** Owner decisions are implemented in this local OSS-01 change. Independent source review and publication gates are tracked separately. Publication HOLD. This change does not alter the experimental runtime branch or its frozen source and evidence.
 
-## Scope and acceptance
+## Local scope
 
-| Scope | Acceptance |
+| Scope | Implementation |
 |---|---|
-| MIT for project-owned source | Confirm holders, years and authority; add the standard MIT licence at the root and a truthful README declaration. The five owned manifests are labelled MIT; the only lockfile change is the matching root package metadata. Do not modify dependency entries, pins or historical locks. |
-| Dependency licences | Inventory the 224 resolved dependency entries and local-only manifests, identify licence choices and missing evidence, and resolve applicable licence texts, notices, attribution and distribution terms before inclusion. |
-| Community documents | Describe contribution expectations and private security reporting. Confirm a monitored report route and decide on an enforceable code of conduct before publication. |
-| Clean-root publication | Review the [clean-root plan and exact candidate allowlist](PUBLICATION.md), private provenance mapping, rights and security gate. Do not import history or generated artifacts. An independent review and express owner authorization are required for an actual release. |
+| MIT for project-owned source | The [root MIT License](../../../LICENSE) uses the owner-approved notice. The README and all five owned manifests declare MIT. The only lockfile difference from the runtime baseline is the root package field `packages[""].license`, added in the earlier OSS-01 commit; no new lockfile changes were needed. |
+| Dependency licences | [Inventory and follow-up](DEPENDENCIES.md) preserve 224 resolved dependency entries and ten direct archive identities. Review verified licence texts and notices separately from declared metadata; exclude unresolved material. |
+| Community documents | [Security policy](../../../SECURITY.md) records GitHub Private Vulnerability Reporting as approved but not operational. [Public contributions](../../../CONTRIBUTING.md#public-contributions) remain closed. Code of Conduct: DEFERRED — BEFORE OPENING PUBLIC CONTRIBUTIONS. |
+| Clean-root publication | The [clean-root plan and exact candidate allowlist](PUBLICATION.md) cover documentation only. Private provenance, rights and security checks precede any authorized export. |
 
-## Boundaries
+## Remaining gates
 
-No publication, release, packaging, credentials, CI, production changes, or promotion of candidate ADRs. Raw historical evidence remains private and unchanged. Dependency metadata is not evidence that the project controls the publisher's rights.
+Actual public attribution and author/committer metadata require explicit owner approval, distinct from the approved copyright notice. Resolve applicable private security and privacy findings and approve the exact public content. Activation and validation of GitHub Private Vulnerability Reporting require separate authorization. Opening contributions later requires an appropriate Code of Conduct and a named responsible moderator.
 
-## Outstanding owner decisions
-
-- Exact copyright holder(s), year(s), contributor authority, approved attribution and disposition of uncertain owned paths. The final root LICENSE is withheld; do not infer its attribution from Git metadata.
-- Monitored private security contact and whether to adopt a code of conduct; if adopted, name an authorized moderation contact and select the text and attribution. Do not publish a non-operational policy.
-- Approve public identity metadata and the eventually reviewed file list. Review inherited credential and path findings privately; do not import historical material by copying a branch.
+No dependency publication, public repository creation, history import, credentials change, CI, formal Verify, Archive, production change, or promotion of candidate ADRs is authorized. Raw historical evidence remains private and unchanged.
