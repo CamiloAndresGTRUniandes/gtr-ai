@@ -1,7 +1,9 @@
 # Security policy
 
-GTR-AI currently contains experimental code. It is not a supported production deployment and provides no production sandbox or isolation guarantees.
+GTR-AI is experimental. It is not a supported production deployment and provides no production sandbox or isolation guarantees.
 
-Do not put a suspected secret, private log, or exploit details in public issues, discussions, or pull requests. In the private project, report through an existing direct channel to the project owner. Include the affected revision, impact and safe reproduction details, but no credentials or private artifacts. If you have no established private channel, keep the details private until the owner confirms the reporting route.
+Do not disclose vulnerabilities through public issues, discussions, or pull requests. Never post sensitive exploit details, credentials, private logs, or personal information publicly.
 
-**Publication gate:** the maintainer must approve a monitored private reporting route before this policy is published. No security address, response-time commitment, or hosted reporting feature is implied. The owner handles credential revocation or rotation and coordinates any further disclosure.
+**Approved channel: GitHub Private Vulnerability Reporting.** It has not been enabled for the intended public repository and is not currently operational for this project. Once enabled and validated, it will be the preferred private channel. Retain sensitive details privately until that channel is available. When reporting privately, describe the affected revision, impact, and safe reproduction details, omitting credentials and unnecessary personal data.
+
+**Publication-readiness gate:** after separate authorization, enable GitHub Private Vulnerability Reporting on the intended repository and verify in the reporter and authorized maintainer views that a report can be submitted privately and routed to the responsible maintainer. Record the validation without submitting real secrets or vulnerability details. Do not mark the channel operational before that check passes.

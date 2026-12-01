@@ -6,7 +6,7 @@ No production code is included. Before merging an archive into `D:\GTR-AI`, extr
 
 ## Licensing and contributions
 
-MIT is the intended licence for project-owned source. The root licence grant is pending confirmation of the copyright notice; this local branch is not cleared for publication. Dependency artefacts and historical third-party material are not relicensed. See [OSS-01](docs/changes/oss-01-licensing-and-publication-readiness/PROPOSAL.md) and [third-party notices](THIRD_PARTY_NOTICES.md) for what still needs review.
+GTR-AI is an open-source project. Project-owned source and documentation for which the project holds the necessary rights are licensed under the [MIT License](LICENSE) (SPDX: `MIT`). Dependencies and historical third-party material retain their own licences and notices. This local branch is not cleared for publication. See [OSS-01](docs/changes/oss-01-licensing-and-publication-readiness/PROPOSAL.md) and [third-party notices](THIRD_PARTY_NOTICES.md) for what still needs review.
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing a change and [SECURITY.md](SECURITY.md) before reporting a vulnerability.
 
