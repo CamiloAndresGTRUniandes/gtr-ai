@@ -1,6 +1,6 @@
 # Clean-root publication proposal — HOLD
 
-**No publishable tree has been approved.** The private experimental repository and evidence remain intact. This OSS development branch reaches legacy Git objects and is not the public source tree. No export or clean-root repository has been created.
+**No publishable tree has been approved.** The private experimental repository and evidence remain intact. This OSS development branch reaches legacy Git objects and is not the public source tree. A local, private verification evidence export was reported; it was not a public release or a clean-root repository.
 
 ## Exact candidate
 
@@ -9,7 +9,8 @@ The [candidate allowlist](PUBLICATION_CANDIDATE.tsv) lists exactly four document
 ## Publication security checklist
 
 - [ ] Approve the exact reviewed content, rights and attribution per file and the public author and committer metadata. The approved copyright notice does not approve any private email or unrelated Git attribution. Resolve applicable existing privacy and credential findings privately without testing suspected values externally.
-- [ ] Verify each allowlisted regular file and hash with an independent reviewer. Exclude all symlinks, submodules, extra files, archives, raw logs, private experimental evidence, Git bundles, generated dependencies, caches, native build outputs, runtime databases, model artifacts, credentials, private network information, personal filesystem paths and agent-owned mutable state.
+- [x] Record the independently reported match for all four candidate identities in the reviewed snapshot (V07). This does not verify a future publication tree.
+- [ ] Inspect the actual release tree, if separately authorized. Exclude all symlinks, submodules, extra files, archives, raw logs, private experimental evidence, Git bundles, generated dependencies, caches, native build outputs, runtime databases, model artifacts, credentials, private network information, personal filesystem paths and agent-owned mutable state.
 - [ ] Only after separate authorization, initialize an empty repository rather than deriving a branch from the experimental repository. Do not copy .git, historical objects, tags, reflogs, refs, notes, bundles, private history or metadata. Verify the proposed root has no parents and only the intended reviewed objects and refs; recheck every exported digest and the complete path set. Retain the private source revision/path/hash and review disposition separately.
 - [ ] Authorize the exact destination, visibility, automation and each remote action separately. Keep publication on HOLD until all applicable gates pass.
 
@@ -22,7 +23,11 @@ The [candidate allowlist](PUBLICATION_CANDIDATE.tsv) lists exactly four document
 
 ## Public contribution readiness
 
-**DEFERRED — BEFORE OPENING PUBLIC CONTRIBUTIONS.** Adopt an appropriate Code of Conduct and identify the responsible moderation contact before opening contributions. This does not block local OSS-01; it does block public contribution activation together with the operational reporting gate. No formal moderation process is active.
+**PENDING.** The Code of Conduct is deferred until the project is ready to open contributions. No formal moderation process is active.
+
+- [ ] Adopt a Code of Conduct and appoint a responsible moderation contact before opening contributions.
+- [ ] Confirm private vulnerability reporting is operational using the activation checklist above.
+- [ ] Obtain separate owner approval to open contributions. These gates do not block local OSS-01 closure.
 
 ## Private history review disposition
 
