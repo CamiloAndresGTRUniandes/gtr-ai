@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+HERE=$(dirname -- "$(readlink -f -- "${BASH_SOURCE[0]}")")
+NODE="${GTR_NODE_BIN:-$HOME/gtr-ai-engineering/toolchains/node-v24.22.3-linux-x64/bin/node}"
+[[ -x "$NODE" ]] || { echo 'Set GTR_NODE_BIN to the frozen Node executable.' >&2; exit 1; }
+[[ $("$NODE" --version) == v24.22.3 && $("$NODE" -p 'process.versions.modules') == 137 ]] || { echo 'Incorrect GTR-AI Node toolchain.' >&2; exit 1; }
+[[ -f "$HERE/.wp06-build/cli.js" ]] || { echo 'Run build-cli.sh first.' >&2; exit 1; }
+exec "$NODE" "$HERE/.wp06-build/cli.js" "$@"
